@@ -1,0 +1,6033 @@
+.FILETYPE DRCFILE
+.VERSION "EE2007.4"
+.DATE "August 25, 2023"
+.TIME "12:31:08"
+.COMPONENT_HZD
+..OBJECT
+...CMP "XS3"
+....XY (42000000, 145500000)
+....LYR 0
+....ROT 2700000
+....REF_DES "XS3"
+..OBJECT
+...CMP "XS4"
+....XY (42000000, 145500000)
+....LYR 0
+....ROT 900000
+....REF_DES "XS4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 01:56 PM Thursday, July 06, 2023"
+..PERP_PID (0, 917945)
+..PERP_TYPE 34
+..VIC_PID (0, 914018)
+..VIC_TYPE 34
+.COMPONENT_HZD
+..OBJECT
+...CMP "XS4"
+....XY (42000000, 145500000)
+....LYR 0
+....ROT 900000
+....REF_DES "XS4"
+..OBJECT
+...CMP "XS3"
+....XY (42000000, 145500000)
+....LYR 0
+....ROT 2700000
+....REF_DES "XS3"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 01:56 PM Thursday, July 06, 2023"
+..PERP_PID (0, 914018)
+..PERP_TYPE 34
+..VIC_PID (0, 917945)
+..VIC_TYPE 34
+.COMPONENT_HZD
+..OBJECT
+...CMP "XS5"
+....XY (42000000, 85500000)
+....LYR 0
+....ROT 2700000
+....REF_DES "XS5"
+..OBJECT
+...CMP "XS6"
+....XY (42000000, 85500000)
+....LYR 0
+....ROT 900000
+....REF_DES "XS6"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 01:56 PM Thursday, July 06, 2023"
+..PERP_PID (0, 918002)
+..PERP_TYPE 34
+..VIC_PID (0, 914011)
+..VIC_TYPE 34
+.COMPONENT_HZD
+..OBJECT
+...CMP "XS6"
+....XY (42000000, 85500000)
+....LYR 0
+....ROT 900000
+....REF_DES "XS6"
+..OBJECT
+...CMP "XS5"
+....XY (42000000, 85500000)
+....LYR 0
+....ROT 2700000
+....REF_DES "XS5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 01:56 PM Thursday, July 06, 2023"
+..PERP_PID (0, 914011)
+..PERP_TYPE 34
+..VIC_PID (0, 918002)
+..VIC_TYPE 34
+.COMPONENT_HZD
+..OBJECT
+...CMP "XP1"
+....XY (307060000, 196600000)
+....LYR 0
+....ROT 900000
+....REF_DES "XP1"
+..OBJECT
+...TRACE REGULAR
+....XY (310000000, 38700000) (310000000, 38700000)
+....LYR 253
+....NET "UnConnected_Net"
+....WDT 0
+....NETCLASS "(Default)"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 04:33 PM Friday, August 04, 2023"
+..PERP_PID (0, 4)
+..PERP_TYPE 19
+..VIC_PID (0, 880841)
+..VIC_TYPE 34
+.COMPONENT_HZD
+..OBJECT
+...CMP "XP1"
+....XY (307060000, 196600000)
+....LYR 0
+....ROT 900000
+....REF_DES "XP1"
+..OBJECT
+...TRACE REGULAR
+....XY (310000000, 38700000) (310000000, 38700000)
+....LYR 253
+....NET "UnConnected_Net"
+....WDT 0
+....NETCLASS "(Default)"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 04:33 PM Friday, August 04, 2023"
+..PERP_PID (0, 4)
+..PERP_TYPE 19
+..VIC_PID (0, 880840)
+..VIC_TYPE 34
+.COMPONENT_HZD
+..OBJECT
+...CMP "XP2"
+....XY (305300000, 59710000)
+....LYR 0
+....ROT 900000
+....REF_DES "XP2"
+..OBJECT
+...TRACE REGULAR
+....XY (310000000, 38700000) (310000000, 38700000)
+....LYR 253
+....NET "UnConnected_Net"
+....WDT 0
+....NETCLASS "(Default)"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 04:33 PM Friday, August 04, 2023"
+..PERP_PID (0, 4)
+..PERP_TYPE 19
+..VIC_PID (0, 918309)
+..VIC_TYPE 34
+.COMPONENT_HZD
+..OBJECT
+...CMP "XP2"
+....XY (305300000, 59710000)
+....LYR 0
+....ROT 900000
+....REF_DES "XP2"
+..OBJECT
+...TRACE REGULAR
+....XY (310000000, 38700000) (310000000, 38700000)
+....LYR 253
+....NET "UnConnected_Net"
+....WDT 0
+....NETCLASS "(Default)"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 04:33 PM Friday, August 04, 2023"
+..PERP_PID (0, 4)
+..PERP_TYPE 19
+..VIC_PID (0, 918308)
+..VIC_TYPE 34
+.COMPONENT_HZD
+..OBJECT
+...CMP "X9"
+....XY (296900000, 224500000)
+....LYR 0
+....ROT 900000
+....REF_DES "X9"
+..OBJECT
+...TRACE REGULAR
+....XY (310000000, 38700000) (310000000, 38700000)
+....LYR 253
+....NET "UnConnected_Net"
+....WDT 0
+....NETCLASS "(Default)"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 01:56 PM Thursday, July 06, 2023"
+..PERP_PID (0, 4)
+..PERP_TYPE 19
+..VIC_PID (0, 917438)
+..VIC_TYPE 34
+.COMPONENT_HZD
+..OBJECT
+...CMP "X9"
+....XY (296900000, 224500000)
+....LYR 0
+....ROT 900000
+....REF_DES "X9"
+..OBJECT
+...TRACE REGULAR
+....XY (310000000, 38700000) (310000000, 38700000)
+....LYR 253
+....NET "UnConnected_Net"
+....WDT 0
+....NETCLASS "(Default)"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 01:56 PM Thursday, July 06, 2023"
+..PERP_PID (0, 4)
+..PERP_TYPE 19
+..VIC_PID (0, 917437)
+..VIC_TYPE 34
+.ONLINE_TRACE_WIDTH
+..OBJECT
+...TRACE REGULAR
+....XY (275900002, 183299998) (274660000, 183300000)
+....LYR 0
+....NET "P_5V0"
+....WDT 300000
+....NETCLASS "(Default)"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 04:37 PM Friday, August 04, 2023"
+.ONLINE_TRACE_WIDTH
+..OBJECT
+...TRACE REGULAR
+....XY (275900002, 183299998) (276000000, 183200000)
+....LYR 0
+....NET "P_5V0"
+....WDT 300000
+....NETCLASS "(Default)"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 04:37 PM Friday, August 04, 2023"
+.ONLINE_TRACE_WIDTH
+..OBJECT
+...TRACE REGULAR
+....XY (266960000, 178200000) (262600000, 180000000)
+....LYR 0
+....NET "P_5V0"
+....WDT 500000
+....NETCLASS "(Default)"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 04:37 PM Friday, August 04, 2023"
+.ONLINE_TRACE_WIDTH
+..OBJECT
+...TRACE REGULAR
+....XY (275950000, 184675000) (275900002, 183299998)
+....LYR 0
+....NET "P_5V0"
+....WDT 500000
+....NETCLASS "(Default)"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 04:37 PM Friday, August 04, 2023"
+.ONLINE_TRACE_WIDTH
+..OBJECT
+...TRACE REGULAR
+....XY (267000000, 178200000) (276000000, 183200000)
+....LYR 0
+....NET "P_5V0"
+....WDT 500000
+....NETCLASS "(Default)"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 04:37 PM Friday, August 04, 2023"
+.PAD_ENTRY
+..OBJECT
+...PIN "7"
+....XY (138240000, 201000000)
+....NET "GND"
+....CMP_NAME "XP3"
+....NETCLASS "nc_power"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 04:37 PM Friday, August 04, 2023"
+..HZD_CODE 2
+..LYR 8
+.PROXIMITY
+..VIO_XY (38950254, 136350254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (45100000, 155100000)
+.....SIDE TOP
+.....HGT 16000000
+.....UNDER_HGT 0
+.....REF_DES "XS4"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (40310000, 135900000)
+.....SIDE TOP
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS3"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:13 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (49600000, 135900254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (55500000, 135000000)
+.....SIDE TOP
+.....HGT 16000000
+.....UNDER_HGT 0
+.....REF_DES "XS4"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (40310000, 135900000)
+.....SIDE TOP
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS3"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:13 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (38950254, 76350254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (45100000, 95100000)
+.....SIDE TOP
+.....HGT 16000000
+.....UNDER_HGT 0
+.....REF_DES "XS6"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (40310000, 75900000)
+.....SIDE TOP
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:13 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (49600000, 75900254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (55500000, 75000000)
+.....SIDE TOP
+.....HGT 16000000
+.....UNDER_HGT 0
+.....REF_DES "XS6"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (40310000, 75900000)
+.....SIDE TOP
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:13 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (306999995, 192850254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307000000, 191000000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (279210000, 192850000)
+.....SIDE TOP
+.....HGT 25910000
+.....UNDER_HGT 0
+.....REF_DES "XP2"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:13 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (306999995, 192536254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307000000, 191000000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (278866000, 192536000)
+.....SIDE TOP
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "XP2"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:13 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (307799995, 40152254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307800000, 39700000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (296156000, 40152000)
+.....SIDE TOP
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "XP3"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:13 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (307799995, 40650254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307800000, 39700000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (315460000, 40650000)
+.....SIDE TOP
+.....HGT 9440000
+.....UNDER_HGT 0
+.....REF_DES "XP3"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:13 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (309999995, 218380254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (310000000, 203000000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (293830000, 218380000)
+.....SIDE TOP
+.....HGT 11000000
+.....UNDER_HGT 0
+.....REF_DES "X9"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:13 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (309999995, 218180254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (310000000, 203000000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (293640000, 218180000)
+.....SIDE TOP
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "X9"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:13 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (82450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (272450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 02:14 PM Thursday, July 06, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (82450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (272450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (84700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (86291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (82450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (83109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276950254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (272450254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (273109264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (274700254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (276291244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:01 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (306999995, 192850254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307000000, 191000000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (279210000, 192850000)
+.....SIDE TOP
+.....HGT 25910000
+.....UNDER_HGT 0
+.....REF_DES "XP1"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:00 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (306999995, 192536254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307000000, 191000000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (278866000, 192536000)
+.....SIDE TOP
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "XP1"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:00 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (307799995, 40152254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307800000, 39700000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (296156000, 40152000)
+.....SIDE TOP
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "XP2"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:00 PM Friday, August 04, 2023"
+.PROXIMITY
+..VIO_XY (307799995, 40650254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307800000, 39700000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (315460000, 40650000)
+.....SIDE TOP
+.....HGT 9440000
+.....UNDER_HGT 0
+.....REF_DES "XP2"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 05:00 PM Friday, August 04, 2023"
+.PARTIAL_NET
+..OBJECT
+...PAD PART
+....XY (45100000, 95000000)
+....LYR 1
+....NET "CHASSIS"
+....NAME "c165h105m175_Tol 0.05"
+....NETCLASS "nc_chassis"
+....REF_DES "XS6"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 12:24 PM Friday, August 25, 2023"
+..XY (45100000, 95000000)
+.PARTIAL_NET
+..OBJECT
+...PAD PART
+....XY (45100000, 155000000)
+....LYR 1
+....NET "CHASSIS"
+....NAME "c165h105m175_Tol 0.05"
+....NETCLASS "nc_chassis"
+....REF_DES "XS4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 12:24 PM Friday, August 25, 2023"
+..XY (45100000, 155000000)
+.PARTIAL_NET
+..OBJECT
+...PAD PART
+....XY (49600000, 76000000)
+....LYR 1
+....NET "CHASSIS"
+....NAME "c165h105m175_Tol 0.05"
+....NETCLASS "nc_chassis"
+....REF_DES "XS6"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 12:24 PM Friday, August 25, 2023"
+..XY (49600000, 76000000)
+.PARTIAL_NET
+..OBJECT
+...PAD PART
+....XY (49600000, 136000000)
+....LYR 1
+....NET "CHASSIS"
+....NAME "c165h105m175_Tol 0.05"
+....NETCLASS "nc_chassis"
+....REF_DES "XS4"
+..ACCEPT_USERDATE "a.kondratenko@PC-0013 - 12:24 PM Friday, August 25, 2023"
+..XY (49600000, 136000000)

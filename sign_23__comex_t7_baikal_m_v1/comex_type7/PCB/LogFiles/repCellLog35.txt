@@ -1,0 +1,23 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+
+
+Job Directory:  C:\WDIR\xped-come-t7-baikal-m-v1\Project\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog35.txt
+
+Thu Mar 30 16:41:14 2023
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+R397                            RC0402_own_round                  RC0402_own_nominal              
+
+
+---------------    Thu Mar 30 16:41:14 2023  ---------------
+
+

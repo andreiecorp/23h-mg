@@ -1,0 +1,20 @@
+
+                       PCB Design Data to Cell Library Log
+                       -----------------------------------
+
+                         06:43 PM Friday, March 10, 2023
+                         Job Name: L:\Work\data file.lmc
+
+
+
+Current Units : MM
+
+Processing cell 'PQFN50P700X700X90-45N'
+    Line 403 :  Ignoring this PLACEMENT_OUTLINE.
+
+    Line 403 :  Ignoring this PLACEMENT_OUTLINE.
+
+
+Successfully converted 1 cell.
+CellDB file 'L:\Work\CellDBLibs\data file.cel' was created successfully.
+

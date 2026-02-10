@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                        01:46 PM Monday, August 28, 2023
+       Job Name: U:\mg\sign_23_comex_xped__comex_mb_v1\PCB\comex_mb_v1.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                        02:01 PM Monday, August 28, 2023
+       Job Name: U:\mg\sign_23_comex_xped__comex_mb_v1\PCB\comex_mb_v1.pcb
+

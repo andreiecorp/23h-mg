@@ -1,0 +1,6 @@
+		-----Replace Padstack Log-----
+		------------------------------
+		10:20:44 AM Jun 23, 2023
+
+The following Padstacks were replaced because the local padstack DB was updated.
+

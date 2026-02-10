@@ -1,0 +1,40 @@
+
+                              SILKSCREEN GENERATOR
+                              --------------------
+
+                        05:32 PM Friday, August 11, 2023
+       Job Name: C:\Work_project\LMM\Exp_ver_LMM\LMM_v1_exp\PCB\LMM_v1.pcb
+
+
+    Silkscreen Side To Process           : BOTH
+
+    Process All Cell Types               : YES
+
+    Top Silkscreen For Selected Cells    : Silkscreen Reference Designator Top
+                                         : Silkscreen Part Number Top
+                                         : Silkscreen Outline Top
+
+    Bottom Silkscreen For Selected Cells : Silkscreen Reference Designator Bottom
+                                         : Silkscreen Part Number Bottom
+                                         : Silkscreen Outline Bottom
+
+    Break Silkscreen Using               : Conductive Pads
+
+    Break Graphics Pad Clearance         : 0mm
+
+    Break Graphics Via Clearance         : NA
+
+    Break Text Pad Clearance             : 0mm
+
+    Break Text Via Clearance             : NA
+
+    Broken Graphics Line Width           : 0.2mm
+
+    Broken Text Line Width               : 0.15mm
+    
+
+
+    TOP Silkscreen Data Created Successfully (2614 Geometries).
+
+
+    BOTTOM Silkscreen Data Created Successfully (373 Geometries).

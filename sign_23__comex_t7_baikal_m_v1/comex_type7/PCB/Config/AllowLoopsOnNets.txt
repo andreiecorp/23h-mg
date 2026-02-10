@@ -1,0 +1,4 @@
+GND
+P_0V95
+P_12V
+DDR0_CK1

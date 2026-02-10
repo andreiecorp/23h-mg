@@ -1,0 +1,758 @@
+[2023.07.18 13:07:51] [0000m.00s.148ms] [0] WELCOME
+[2023.07.18 13:07:51] [0000m.00s.148ms] [1] iCDB Diagnostic ver.2.208, 5rMF46BATRyLeSytL5vq7A, build:17676445 created 2020-12-09 20:38:56, sources stamp:5rMF46BATRyLeSytL5vq7A
+[2023.07.18 13:07:51] [0000m.00s.148ms] [1] Copyright Siemens 2020\r\n\r\nTHIS WORK CONTAINS TRADE SECRET AND CONFIDENTIAL\r\nINFORMATION WHICH ARE THE PROPERTY OF MENTOR\r\nGRAPHICS CORPORATION OR ITS LICENSORS AND IS\r\nSUBJECT TO LICENSE TERMS.
+[2023.07.18 13:07:51] [0000m.00s.148ms] [1] Base flow version [VX.2.8]
+[2023.07.18 13:07:51] [0000m.00s.148ms] [1] Install Id [2255194], Flow Id [X-ENTP VX.2.8], Full Flow Name [Xpedition Enterprise X-ENTP VX.2.8], Exact Access Date [2020/10/01]
+[2023.07.18 13:07:51] [0000m.00s.148ms] [1] UPDATE Install Info, Install Id [2286898], UPDATE Name [Xpedition Enterprise X-ENTP VX.2.8 - Update 2]
+[2023.07.18 13:07:51] [0000m.00s.149ms] [1] Machine [PC-0060]  IP [10.210.25.58,127.0.0.1]  User [eipatova]  PID [11800]
+[2023.07.18 13:07:51] [0000m.00s.149ms] [1] Operating system [Microsoft Windows 10 Business Edition, 64-bit (build 19045)]
+[2023.07.18 13:07:51] [0000m.00s.149ms] [1] Current working dir [C:\Users\eipatova\Desktop\Projects\lbxg_v1]
+[2023.07.18 13:07:51] [0000m.00s.149ms] [1] PATH [C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\jre\default\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win32\lib;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\eipatova\AppData\Local\Microsoft\WindowsApps;]
+[2023.07.18 13:07:51] [0000m.00s.149ms] [1] SDD_HOME [C:\MentorGraphics\EEVX.2.8\SDD_HOME] on file system [NTFS]
+[2023.07.18 13:07:51] [0000m.00s.149ms] [1] SDD_PLATFORM [win64]
+[2023.07.18 13:07:51] [0000m.00s.149ms] [1] WDIR [C:\WDIR\EEVX.2.8;C:\MentorGraphics\EEVX.2.8\SDD_HOME\standard;]
+[2023.07.18 13:07:51] [0000m.00s.149ms] [1] Local iCDB working dir [C:\WDIR\EEVX.2.8\iCDB] on file system [NTFS]
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: Snapshot: DxD
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: SnapshotCheck: DxDCompView (regular)
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.07.18 13:07:51] [0000m.00s.201ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 13:07:51] [0000m.00s.201ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.07.18 13:07:51] [0000m.00s.202ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 13:07:51] [0000m.00s.202ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 13:07:51] [0000m.00s.202ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 13:07:51] [0000m.00s.202ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 13:07:51] [0000m.00s.202ms] [1] Diagnostic: Check failed on Snapshot: DxD
+[2023.07.18 13:07:51] [0000m.00s.202ms] [2] Diagnostic: Block: main
+[2023.07.18 13:07:51] [0000m.00s.203ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.203ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 13:07:51] [0000m.00s.203ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.204ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 13:07:51] [0000m.00s.204ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.205ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 13:07:51] [0000m.00s.205ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.07.18 13:07:51] [0000m.00s.205ms] [1] Diagnostic: Warning: {[BlockViewDxD] [xtra_graphical_props] [713-1-68] [59] } --> does not exist in ICDB
+[2023.07.18 13:07:51] [0000m.00s.206ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.07.18 13:07:51] [0000m.00s.206ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.07.18 13:07:51] [0000m.00s.206ms] [1] Diagnostic: Check failed on Block: main
+[2023.07.18 13:07:51] [0000m.00s.206ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 13:07:51] [0000m.00s.206ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-54-22] [174] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.206ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-58-22] [178] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.206ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-104-22] [224] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.206ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-108-22] [228] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-202-22] [322] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-206-22] [326] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-255-22] [375] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-259-22] [379] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-308-22] [428] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-312-22] [432] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-361-22] [481] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-365-22] [485] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-39-22] [746] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-43-22] [750] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-46-22] [753] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-50-22] [757] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-53-22] [760] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-57-22] [764] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-60-22] [767] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-64-22] [771] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-67-22] [774] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-71-22] [778] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-74-22] [781] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-78-22] [785] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-81-22] [788] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-85-22] [792] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-88-22] [795] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-92-22] [799] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [4] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-95-22] [802] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [4] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.207ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-99-22] [806] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.208ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-108-22] [1516] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.208ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-122-22] [1549] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.208ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-129-22] [1555] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.208ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-150-22] [1580] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.209ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-375-22] [4160] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.209ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-379-22] [4164] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.209ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-382-22] [4167] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.209ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-386-22] [4171] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.209ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [12] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.209ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-389-22] [4174] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.209ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [12] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.209ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-393-22] [4178] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.210ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 13:07:51] [0000m.00s.211ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 13:07:51] [0000m.00s.211ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 13:07:51] [0000m.00s.212ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 13:07:51] [0000m.00s.212ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 13:07:51] [0000m.00s.213ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 13:07:51] [0000m.00s.213ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 13:07:51] [0000m.00s.213ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 13:07:51] [0000m.00s.214ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.215ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.215ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.215ms] [2] Diagnostic: Block: Schematic1
+[2023.07.18 13:07:51] [0000m.00s.215ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.216ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 13:07:51] [0000m.00s.216ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.216ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 13:07:51] [0000m.00s.216ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.216ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 13:07:51] [0000m.00s.216ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.07.18 13:07:51] [0000m.00s.217ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.07.18 13:07:51] [0000m.00s.217ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.07.18 13:07:51] [0000m.00s.217ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 13:07:51] [0000m.00s.217ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 13:07:51] [0000m.00s.217ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 13:07:51] [0000m.00s.218ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 13:07:51] [0000m.00s.219ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 13:07:51] [0000m.00s.219ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 13:07:51] [0000m.00s.219ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.219ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.219ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.219ms] [2] Diagnostic: Snapshot: DxD check finished.
+[2023.07.18 13:07:51] [0000m.00s.231ms] [2] Diagnostic: Snapshot: __ise_DxD
+[2023.07.18 13:07:51] [0000m.00s.231ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 13:07:51] [0000m.00s.231ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.231ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 13:07:51] [0000m.00s.231ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 13:07:51] [0000m.00s.231ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 13:07:51] [0000m.00s.231ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 13:07:51] [0000m.00s.231ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 13:07:51] [0000m.00s.231ms] [2] Diagnostic: Snapshot: __ise_DxD check finished.
+[2023.07.18 13:07:51] [0000m.00s.247ms] [2] Diagnostic: Snapshot: xped-sys-lbxg-v1_layout_temp
+[2023.07.18 13:07:51] [0000m.00s.247ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 13:07:51] [0000m.00s.247ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.248ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 13:07:51] [0000m.00s.248ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.07.18 13:07:51] [0000m.00s.248ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 13:07:51] [0000m.00s.248ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 13:07:51] [0000m.00s.248ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 13:07:51] [0000m.00s.248ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 13:07:51] [0000m.00s.248ms] [1] Diagnostic: Check failed on Snapshot: xped-sys-lbxg-v1_layout_temp
+[2023.07.18 13:07:51] [0000m.00s.249ms] [2] Diagnostic: Block: main
+[2023.07.18 13:07:51] [0000m.00s.249ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.249ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 13:07:51] [0000m.00s.249ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.250ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 13:07:51] [0000m.00s.250ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.251ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 13:07:51] [0000m.00s.251ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-54-22] [174] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-58-22] [178] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-104-22] [224] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-108-22] [228] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-202-22] [322] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-206-22] [326] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-255-22] [375] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-259-22] [379] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-308-22] [428] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-312-22] [432] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-361-22] [481] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-365-22] [485] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-39-22] [746] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-43-22] [750] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-46-22] [753] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-50-22] [757] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-53-22] [760] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-57-22] [764] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-60-22] [767] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-64-22] [771] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-67-22] [774] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.251ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-71-22] [778] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-74-22] [781] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-78-22] [785] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-81-22] [788] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-85-22] [792] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-88-22] [795] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-92-22] [799] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [4] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-95-22] [802] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [4] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-99-22] [806] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-108-22] [1516] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-122-22] [1549] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-129-22] [1555] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.252ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-150-22] [1580] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.253ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-375-22] [4160] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.253ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-379-22] [4164] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.253ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-382-22] [4167] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.253ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-386-22] [4171] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.253ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [12] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.253ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-389-22] [4174] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.253ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [12] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.253ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-393-22] [4178] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.254ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 13:07:51] [0000m.00s.255ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 13:07:51] [0000m.00s.255ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 13:07:51] [0000m.00s.256ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 13:07:51] [0000m.00s.257ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 13:07:51] [0000m.00s.257ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 13:07:51] [0000m.00s.257ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 13:07:51] [0000m.00s.257ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 13:07:51] [0000m.00s.258ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.259ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.259ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.260ms] [2] Diagnostic: Block: Schematic1
+[2023.07.18 13:07:51] [0000m.00s.260ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.260ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 13:07:51] [0000m.00s.260ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.260ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 13:07:51] [0000m.00s.260ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.260ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 13:07:51] [0000m.00s.260ms] [2] Diagnostic: Snapshot: xped-sys-lbxg-v1_layout_temp check finished.
+[2023.07.18 13:07:51] [0000m.00s.279ms] [2] Diagnostic: Snapshot: xped-sys-lbxg-v1
+[2023.07.18 13:07:51] [0000m.00s.279ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 13:07:51] [0000m.00s.279ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.280ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 13:07:51] [0000m.00s.280ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.07.18 13:07:51] [0000m.00s.280ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 13:07:51] [0000m.00s.280ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 13:07:51] [0000m.00s.280ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 13:07:51] [0000m.00s.280ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 13:07:51] [0000m.00s.281ms] [1] Diagnostic: Check failed on Snapshot: xped-sys-lbxg-v1
+[2023.07.18 13:07:51] [0000m.00s.281ms] [2] Diagnostic: Block: main
+[2023.07.18 13:07:51] [0000m.00s.281ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.281ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 13:07:51] [0000m.00s.281ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.282ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 13:07:51] [0000m.00s.282ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.283ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 13:07:51] [0000m.00s.283ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-54-22] [174] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-58-22] [178] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-104-22] [224] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-108-22] [228] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-202-22] [322] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-206-22] [326] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-255-22] [375] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-259-22] [379] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-308-22] [428] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-312-22] [432] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-361-22] [481] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-365-22] [485] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-39-22] [746] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-43-22] [750] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-46-22] [753] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-50-22] [757] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-53-22] [760] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-57-22] [764] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-60-22] [767] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-64-22] [771] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-67-22] [774] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-71-22] [778] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-74-22] [781] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-78-22] [785] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.283ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-81-22] [788] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.284ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-85-22] [792] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.284ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-88-22] [795] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.284ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-92-22] [799] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.284ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [4] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.284ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-95-22] [802] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.284ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [4] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.284ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-99-22] [806] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.284ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-108-22] [1516] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.284ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-122-22] [1549] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.284ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-129-22] [1555] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.284ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-150-22] [1580] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.285ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-375-22] [4160] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.285ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-379-22] [4164] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.285ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-382-22] [4167] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.285ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-386-22] [4171] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.285ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [12] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.285ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-389-22] [4174] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.285ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [12] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.285ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-393-22] [4178] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.286ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 13:07:51] [0000m.00s.287ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 13:07:51] [0000m.00s.287ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 13:07:51] [0000m.00s.288ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 13:07:51] [0000m.00s.288ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 13:07:51] [0000m.00s.289ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 13:07:51] [0000m.00s.289ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 13:07:51] [0000m.00s.289ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 13:07:51] [0000m.00s.290ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.291ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.291ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.291ms] [2] Diagnostic: Block: Schematic1
+[2023.07.18 13:07:51] [0000m.00s.291ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.291ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 13:07:51] [0000m.00s.291ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.292ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 13:07:51] [0000m.00s.292ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.292ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 13:07:51] [0000m.00s.292ms] [2] Diagnostic: Snapshot: xped-sys-lbxg-v1 check finished.
+[2023.07.18 13:07:51] [0000m.00s.346ms] [2] Diagnostic: Snapshot: xped-sys-lbxg-v1_RefSync
+[2023.07.18 13:07:51] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 13:07:51] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: DxDCompView (regular)
+[2023.07.18 13:07:51] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.07.18 13:07:51] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.07.18 13:07:51] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.07.18 13:07:51] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.07.18 13:07:51] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.07.18 13:07:51] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.07.18 13:07:51] [0000m.00s.347ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.07.18 13:07:51] [0000m.00s.347ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.07.18 13:07:51] [0000m.00s.347ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.07.18 13:07:51] [0000m.00s.347ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.07.18 13:07:51] [0000m.00s.347ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.07.18 13:07:51] [0000m.00s.347ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 13:07:51] [0000m.00s.347ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.07.18 13:07:51] [0000m.00s.348ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 13:07:51] [0000m.00s.348ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 13:07:51] [0000m.00s.348ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 13:07:51] [0000m.00s.348ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 13:07:51] [0000m.00s.348ms] [1] Diagnostic: Check failed on Snapshot: xped-sys-lbxg-v1_RefSync
+[2023.07.18 13:07:51] [0000m.00s.348ms] [2] Diagnostic: Block: main
+[2023.07.18 13:07:51] [0000m.00s.348ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.348ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 13:07:51] [0000m.00s.348ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.349ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 13:07:51] [0000m.00s.349ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.350ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 13:07:51] [0000m.00s.350ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.07.18 13:07:51] [0000m.00s.350ms] [1] Diagnostic: Warning: {[BlockViewDxD] [xtra_graphical_props] [713-1-68] [59] } --> does not exist in ICDB
+[2023.07.18 13:07:51] [0000m.00s.351ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.07.18 13:07:51] [0000m.00s.352ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Check failed on Block: main
+[2023.07.18 13:07:51] [0000m.00s.352ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-54-22] [174] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-58-22] [178] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-104-22] [224] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-108-22] [228] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-202-22] [322] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-206-22] [326] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-255-22] [375] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-259-22] [379] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-308-22] [428] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-312-22] [432] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-361-22] [481] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-365-22] [485] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-39-22] [746] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-43-22] [750] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-46-22] [753] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-50-22] [757] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-53-22] [760] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-57-22] [764] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-60-22] [767] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-64-22] [771] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-67-22] [774] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-71-22] [778] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.352ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-74-22] [781] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-78-22] [785] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-81-22] [788] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-85-22] [792] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-88-22] [795] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-92-22] [799] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [4] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-95-22] [802] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [4] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-99-22] [806] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-108-22] [1516] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-122-22] [1549] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-129-22] [1555] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.353ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-150-22] [1580] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.354ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-375-22] [4160] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.354ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-379-22] [4164] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.354ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-382-22] [4167] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.354ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-386-22] [4171] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.354ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [12] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.354ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-389-22] [4174] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.354ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [12] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.354ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-393-22] [4178] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.355ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 13:07:51] [0000m.00s.356ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 13:07:51] [0000m.00s.356ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 13:07:51] [0000m.00s.358ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 13:07:51] [0000m.00s.358ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 13:07:51] [0000m.00s.358ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 13:07:51] [0000m.00s.358ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 13:07:51] [0000m.00s.359ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.360ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.360ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.361ms] [2] Diagnostic: Block: Schematic1
+[2023.07.18 13:07:51] [0000m.00s.361ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.361ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 13:07:51] [0000m.00s.361ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.361ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 13:07:51] [0000m.00s.361ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.361ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 13:07:51] [0000m.00s.362ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.07.18 13:07:51] [0000m.00s.362ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.07.18 13:07:51] [0000m.00s.362ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.07.18 13:07:51] [0000m.00s.362ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 13:07:51] [0000m.00s.363ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 13:07:51] [0000m.00s.363ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 13:07:51] [0000m.00s.363ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 13:07:51] [0000m.00s.363ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 13:07:51] [0000m.00s.363ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 13:07:51] [0000m.00s.363ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 13:07:51] [0000m.00s.363ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 13:07:51] [0000m.00s.363ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.364ms] [2] Diagnostic: Snapshot: xped-sys-lbxg-v1_RefSync check finished.
+[2023.07.18 13:07:51] [0000m.00s.426ms] [2] Diagnostic: Snapshot: xped-sys-lbxg-v1_LDDTemp
+[2023.07.18 13:07:51] [0000m.00s.426ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 13:07:51] [0000m.00s.426ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: SnapshotCheck: DxDCompView (regular)
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.07.18 13:07:51] [0000m.00s.427ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 13:07:51] [0000m.00s.427ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.07.18 13:07:51] [0000m.00s.428ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 13:07:51] [0000m.00s.428ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 13:07:51] [0000m.00s.428ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 13:07:51] [0000m.00s.428ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 13:07:51] [0000m.00s.428ms] [1] Diagnostic: Check failed on Snapshot: xped-sys-lbxg-v1_LDDTemp
+[2023.07.18 13:07:51] [0000m.00s.428ms] [2] Diagnostic: Block: main
+[2023.07.18 13:07:51] [0000m.00s.428ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.428ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 13:07:51] [0000m.00s.428ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.429ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 13:07:51] [0000m.00s.429ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.430ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 13:07:51] [0000m.00s.430ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.07.18 13:07:51] [0000m.00s.430ms] [1] Diagnostic: Warning: {[BlockViewDxD] [xtra_graphical_props] [713-1-68] [59] } --> does not exist in ICDB
+[2023.07.18 13:07:51] [0000m.00s.431ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.07.18 13:07:51] [0000m.00s.432ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Check failed on Block: main
+[2023.07.18 13:07:51] [0000m.00s.432ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-54-22] [174] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-58-22] [178] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-104-22] [224] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-108-22] [228] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-202-22] [322] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-206-22] [326] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-255-22] [375] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-259-22] [379] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-308-22] [428] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-312-22] [432] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [5-361-22] [481] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [5-365-22] [485] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-39-22] [746] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-43-22] [750] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-46-22] [753] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-50-22] [757] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-53-22] [760] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-57-22] [764] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-60-22] [767] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-64-22] [771] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-67-22] [774] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-71-22] [778] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-74-22] [781] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-78-22] [785] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.432ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-81-22] [788] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.433ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-85-22] [792] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.433ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-88-22] [795] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.433ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-92-22] [799] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.433ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [4] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.433ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [140-95-22] [802] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.433ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [4] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.433ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [140-99-22] [806] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.433ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-108-22] [1516] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.433ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-122-22] [1549] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.433ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-129-22] [1555] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.433ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [150-150-22] [1580] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.434ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-375-22] [4160] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.434ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-379-22] [4164] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.434ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-382-22] [4167] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.434ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-386-22] [4171] } --> CesConstraint has not connection to parent's object
+[2023.07.18 13:07:51] [0000m.00s.434ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [12] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.434ms] [1] Diagnostic: Warning: {[CesConstraint] [DIFF_VIA_SPACING] [735-389-22] [4174] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.434ms] [1] Diagnostic: Warning: {[CesSchemaNetClassRule] [?] [12] } --> UID does not exist
+[2023.07.18 13:07:51] [0000m.00s.434ms] [1] Diagnostic: Warning: {[CesConstraint] [TYP_IMPEDANCE] [735-393-22] [4178] } --> is an orphan object
+[2023.07.18 13:07:51] [0000m.00s.435ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 13:07:51] [0000m.00s.436ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 13:07:51] [0000m.00s.436ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 13:07:51] [0000m.00s.438ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 13:07:51] [0000m.00s.438ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 13:07:51] [0000m.00s.438ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 13:07:51] [0000m.00s.438ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 13:07:51] [0000m.00s.439ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.440ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.440ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.441ms] [2] Diagnostic: Block: Schematic1
+[2023.07.18 13:07:51] [0000m.00s.441ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.441ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 13:07:51] [0000m.00s.441ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.441ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 13:07:51] [0000m.00s.441ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.442ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 13:07:51] [0000m.00s.442ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.07.18 13:07:51] [0000m.00s.442ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.07.18 13:07:51] [0000m.00s.442ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.07.18 13:07:51] [0000m.00s.442ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 13:07:51] [0000m.00s.443ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 13:07:51] [0000m.00s.443ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 13:07:51] [0000m.00s.443ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 13:07:51] [0000m.00s.443ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 13:07:51] [0000m.00s.443ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 13:07:51] [0000m.00s.443ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 13:07:51] [0000m.00s.443ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 13:07:51] [0000m.00s.444ms] [2] Diagnostic: Snapshot: xped-sys-lbxg-v1_LDDTemp check finished.
+[2023.07.18 13:07:51] [0000m.00s.455ms] [0] Diagnostic: FINISH
+[2023.07.18 13:07:51] [0000m.00s.455ms] [0] .

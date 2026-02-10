@@ -1,0 +1,11 @@
+
+                          Read Graphics Scheme Log File
+                          -----------------------------
+
+                       11:39 AM Monday, September 05, 2022
+                                   Job Name: 
+
+
+Attempting to read Graphics Scheme file <C:\Work_project\BYPASS\CONTROL_PASS_v2.2\PCB\Drawing\Board1\Config\Min Contents.dcs>
+
+The scheme file specified does not exist.

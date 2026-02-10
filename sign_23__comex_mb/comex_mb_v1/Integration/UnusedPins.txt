@@ -1,0 +1,134 @@
+
+Schematic unused pins from : Packager  17-Aug-2023  14:19
+
+------------------------------------------------------------------------
+            Part/Reference             |          Unused pins
+                                       |  (G) - Gate, (P) - Partial Gate
+------------------------------------------------------------------------
+ Part AAA-PCI-165-K01                  |
+  XS7                                  | (P)  A5 A6 A7 A8 A19 A32 A33
+  XS7                                  | (P)  B9 B30 B12
+ Part APT1608CGCK                      |
+ Part APT1608SRCPRV                    |
+ Part BAT54A,215                       |
+  VD13                                 | (P)  2
+ Part BAT54S,215                       |
+  VD11                                 | (P)  1
+  VD31                                 | (P)  1
+ Part BLM18PG121SN1                    |
+ Part BSS138                           |
+ Part BZX84-B3V3,215                   |
+ Part CR0402-FX-49R9-G                 |
+ Part CR0402-FX-1000-G                 |
+ Part CR0402-FX-2102-G                 |
+ Part CR0402-FX-2211-G                 |
+ Part CR0402-FX-2491-G                 |
+ Part CR0402-FX-3092-G                 |
+ Part CR0402-FX-4701-G                 |
+ Part CR0402-FX-4750-G                 |
+ Part CR0402-FX-5100-G                 |
+ Part CR0402-FX-8251-G                 |
+ Part CR0402-JW-000-G                  |
+ Part CR0402-JW-102-G                  |
+ Part CR0402-JW-103-G                  |
+ Part CR0402-JW-330-G                  |
+ Part CR0603-FX-4701-E                 |
+ Part DLW21SN900SQ2L                   |
+ Part EEF-CD1C4R7R                     |
+ Part ESD5V3U2U-03LRH E6327            |
+ Part FT232RQ-REEL                     |
+  DD1                                  | (P)  28 22 27 31 21 6 7 32 3
+                                       |  8 9 10 11
+  DD2                                  | (P)  28 22 27 31 21 6 7 32 3
+                                       |  8 9 10 11
+ Part GRM32ER61C226ME20K               |
+ Part GRM32ER71E226KE15L               |
+ Part GRM155R60J105KE19                |
+ Part GRM155R61A474KE15                |
+ Part GRM155R61H104KE19                |
+ Part GRM188R60J106ME47                |
+ Part GRM188R71E103MA01                |
+ Part IN-S63ASG                        |
+ Part IN-S63AS5Y                       |
+ Part LQH32PN4R7NN0                    |
+ Part LTST-C190KGKT                    |
+ Part MT25QU128ABA1EW7-0SIT            |
+ Part NB3L204KMNG                      |
+  DD4                                  | (P)  8 9
+ Part NCP380HSNAJAAT1G                 |
+ Part NC7SZ14P5X                       |
+ Part NSR0530HT1G                      |
+ Part NTJD4001NT1G                     |
+  VT2                                  | (G)  5 3 4
+ Part NUP2114UPXV5T1G                  |
+  VD25                                 | (P)  3
+  VD26                                 | (P)  3
+  VD27                                 | (P)  3
+  VD28                                 | (P)  3
+ Part OVZ271M1CTR-0812                 |
+ Part OVZ331M0JTR-0608                 |
+ Part PCA9554PW                        |
+  DD6                                  | (P)  11 12
+  DD7                                  | (P)  11 12
+  DD8                                  | (P)  13 11 10 9 12
+ Part PI3PCIE3242AZLEX                 |
+  DD3                                  | (P)  12 27 14
+ Part PLD-10                           |
+  XP1                                  | (P)  2 4
+ Part PLD-10_Modify_nc10pin            |
+  XP5                                  | (P)  4
+ Part PLS-2                            |
+ Part S8401-46                         |
+ Part TestPin                          |
+ Part TPS7A8101DRBT                    |
+ Part 1-2199230-6                      |
+  XS3                                  | (P)  6 8 10 20 22 24 26 28 30
+                                       |  32 34 36 46 48 52 67 69 56 58
+                                       |  68
+  XS4                                  | (P)  6 8 10 20 22 24 26 28 30
+                                       |  32 34 36 46 48 52 67 56 58 68
+ Part 3-1827233-6                      |
+  XS1                                  | (P)  A4 A27 A29 A30 A32 A33
+                                       |  A35 A48 A49 A84 A86 A87 A96
+                                       |  A103
+  XS1                                  | (P)  B27 B28 B29 B30 B48 B67
+                                       |  B89 B91 B92 B93 B94 B95 B96
+                                       |  B98 B99
+  XS1                                  | (P)  C9 C10 C12 C13 C15 C16
+                                       |  C17 C24 C26 C27 C29 C30 C32
+                                       |  C33 C34 C36 C37 C52 C53 C54
+                                       |  C55 C56 C58 C59 C61 C62 C63
+                                       |  C64 C65 C66 C68 C69 C71 C72
+                                       |  C74 C75 C77 C78 C79 C81 C82
+                                       |  C83 C85 C86 C88 C89 C91 C92
+                                       |  C94 C95 C97 C98 C99 C101 C102
+  XS1                                  | (P)  D9 D10 D12 D13 D15 D16
+                                       |  D17 D24 D26 D27 D29 D30 D32
+                                       |  D33 D34 D52 D53 D55 D56 D58
+                                       |  D59 D61 D62 D63 D64 D65 D66
+                                       |  D67 D68 D69 D71 D72 D74 D75
+                                       |  D77 D78 D79 D81 D82 D83 D85
+                                       |  D86 D88 D89 D91 D92 D94 D95
+                                       |  D97 D98 D99 D101 D102
+  XS1                                  | (G)  P1
+ Part 24LC04B-I/SN                     |
+ Part 39-29-9202                       |
+  XP2                                  | (P)  12 18
+ Part 47053-1000                       |
+ Part 67800-8025                       |
+ Part 67803-8020                       |
+ Part 67997-414HLF                     |
+  XP7                                  | (P)  1 3 2 4 13 14
+ Part 74441-0010                       |
+ Part 85793-1001                       |
+ Part 87715-9106                       |
+  XS15                                 | (P)  A5 A6 A7 A8 A9 A11 A14
+                                       |  A17 A30 A19 A10 A22 A25 A26
+                                       |  A16 A29 A32 A21 A13
+  XS15                                 | (P)  B5 B6 B8 B9 B11 B17 B30
+                                       |  B10 B12
+ Part 1825910-2                        |
+  SB3                                  | (P)  4
+ Part 5787617-1                        |
+ Part 747370002                        |
+ Part 692141030100                     |

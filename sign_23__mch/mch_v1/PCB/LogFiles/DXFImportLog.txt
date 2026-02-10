@@ -1,0 +1,11 @@
+
+                                    DXFImport
+                                    ---------
+
+                        12:32 PM Tuesday, August 01, 2023
+                   Job Name: C:\WDIR\MCH23\PRJ\PCB\MCH_v.1.pcb
+
+    DXFile "C:\WDIR\MCH23\signaltec_logo.dxf" загружен успешно.
+    
+    DXFile "C:\WDIR\MCH23\signaltec_logo.dxf" импортирован успешно.
+    

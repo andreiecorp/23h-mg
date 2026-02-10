@@ -1,0 +1,362 @@
+.FILETYPE DRCFILE
+.VERSION "2002"
+.DATE "May 18, 2023"
+.TIME "11:33:24"
+.PROXIMITY
+..VIO_XY (147900000, 49500254)  ! (147.9mm, 49.5mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (159890000, 49600001)  ! (159.89mm, 49.6mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS9"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (144700000, 50500000)  ! (144.7mm, 50.5mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS10"
+.PROXIMITY
+..VIO_XY (159900254, 30850001)  ! (159.9mm, 30.85mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (159890000, 49600001)  ! (159.89mm, 49.6mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS9"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (155100000, 30400000)  ! (155.1mm, 30.4mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS10"
+.PROXIMITY
+..VIO_XY (49400254, 10400000)  ! (49.4mm, 10.4mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (40110000, 10400000)  ! (40.11mm, 10.4mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS12"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (55300000, 9500000)  ! (55.3mm, 9.5mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS11"
+.PROXIMITY
+..VIO_XY (38750000, 10850000)  ! (38.75mm, 10.85mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (40110000, 10400000)  ! (40.11mm, 10.4mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS12"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (44900000, 29600000)  ! (44.9mm, 29.6mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS11"
+.PROXIMITY
+..VIO_XY (49400000, 130400255)  ! (49.4mm, 130.4mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (55300000, 129500000)  ! (55.3mm, 129.5mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS2"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (40110000, 130400001)  ! (40.11mm, 130.4mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+.PROXIMITY
+..VIO_XY (38750254, 130850255)  ! (38.75mm, 130.85mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (44900000, 149600000)  ! (44.9mm, 149.6mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS2"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (40110000, 130400001)  ! (40.11mm, 130.4mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+.PROXIMITY
+..VIO_XY (159900000, 110850255)  ! (159.9mm, 110.85mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (155100000, 110400000)  ! (155.1mm, 110.4mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS4"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (159890000, 129600001)  ! (159.89mm, 129.6mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS3"
+.PROXIMITY
+..VIO_XY (147900254, 129500000)  ! (147.9mm, 129.5mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (144700000, 130500000)  ! (144.7mm, 130.5mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS4"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (159890000, 129600001)  ! (159.89mm, 129.6mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS3"
+.PROXIMITY
+..VIO_XY (38750254, 90850255)  ! (38.75mm, 90.85mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (44900000, 109600000)  ! (44.9mm, 109.6mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS6"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (40110000, 90400001)  ! (40.11mm, 90.4mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS5"
+.PROXIMITY
+..VIO_XY (49400000, 90400255)  ! (49.4mm, 90.4mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (55300000, 89500000)  ! (55.3mm, 89.5mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS6"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (40110000, 90400001)  ! (40.11mm, 90.4mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS5"
+.PROXIMITY
+..VIO_XY (38750254, 50850255)  ! (38.75mm, 50.85mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (44900000, 69600000)  ! (44.9mm, 69.6mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS8"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (40110000, 50400001)  ! (40.11mm, 50.4mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS7"
+.PROXIMITY
+..VIO_XY (49400000, 50400255)  ! (49.4mm, 50.4mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (55300000, 49500000)  ! (55.3mm, 49.5mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS8"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (40110000, 50400001)  ! (40.11mm, 50.4mm)
+.....HGT 6100000
+.....UNDER_HGT 0
+.....REF_DES "XS7"
+.PROXIMITY
+..VIO_XY (156300000, 139775254)  ! (156.3mm, 139.775mm)
+..CLEARANCE 100000  ! 0.1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=$3N208, NetName2=P_3V3, Clearance=0.1mm   "
+..OBJECT_1
+...OBJECT
+....PAD SMD
+.....LYR 1
+.....NET "$3N208"
+.....NETCLASS "(Default)"
+.....NAME "KP_CLOSED_02"
+.....REF_DES "P1"
+.....XY (156400000, 139275000)  ! (156.4mm, 139.275mm)
+..OBJECT_2
+...OBJECT
+....PAD SMD
+.....LYR 1
+.....NET "P_3V3"
+.....NETCLASS "nc_power"
+.....NAME "KP_CLOSED_02"
+.....REF_DES "P1"
+.....XY (156400000, 140525000)  ! (156.4mm, 140.525mm)
+.PROXIMITY
+..VIO_XY (199999995, 29500254)  ! (200mm, 29.5mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (200000000, 160000000)  ! (200mm, 160mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (155100000, 30400000)  ! (155.1mm, 30.4mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS10"
+.PROXIMITY
+..VIO_XY (-5, 9500254)  ! (0mm, 9.5mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (0, 0)  ! (0mm, 0mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (44900000, 29600000)  ! (44.9mm, 29.6mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS11"
+.PROXIMITY
+..VIO_XY (-5, 129500254)  ! (0mm, 129.5mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (0, 0)  ! (0mm, 0mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (44900000, 149600000)  ! (44.9mm, 149.6mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS2"
+.PROXIMITY
+..VIO_XY (199999995, 109500254)  ! (200mm, 109.5mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (200000000, 160000000)  ! (200mm, 160mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (155100000, 110400000)  ! (155.1mm, 110.4mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS4"
+.PROXIMITY
+..VIO_XY (-5, 89500254)  ! (0mm, 89.5mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (0, 0)  ! (0mm, 0mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (44900000, 109600000)  ! (44.9mm, 109.6mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS6"
+.PROXIMITY
+..VIO_XY (-5, 49500254)  ! (0mm, 49.5mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (0, 0)  ! (0mm, 0mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (44900000, 69600000)  ! (44.9mm, 69.6mm)
+.....HGT 9000000
+.....UNDER_HGT 0
+.....REF_DES "XS8"

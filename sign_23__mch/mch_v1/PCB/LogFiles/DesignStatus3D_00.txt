@@ -1,0 +1,90 @@
+==============================================================================
+Xpedition Layout - Version 10.2.8.17862348
+==============================================================================
+Job Name:                  D:\Xpedition\Xpediton_MCH\Project\PCB\MCH_v.1.pcb
+
+3D Design Status Report:   D:\Xpedition\Xpediton_MCH\Project\PCB\LogFiles\DesignStatus3D_00.txt
+
+06:55:43 PM Wednesday, July 05, 2023
+
+==============================================================================
+3D DESIGN STATUS
+==============================================================================
+
+Design Z Extents ......... -1.52 mm to 14.326 mm
+
+Part models found ........ 1
+   Part Number                            3D Model
+   U77-A461M-2081_with_4xUE76-A20-3000T   D:\Xpedition\Xpediton_MCH\Project\PCB\Layout\3D\ImportedPartModels\smu77-a461m-x081.STEP
+
+Part models not found .... 64
+   Part Number
+   1206GC102KAT1A
+   ABM8-25.000MHZ-B2-T
+   AP62600SJ-7
+   APT1608SRCPRV
+   ASDMB-125.000MHZ-XY-T
+   BAT54C,215
+   BLM15PD800SN1
+   BLM18HE102SN1
+   BLM21PG121SN1
+   BMRA00040420R68MA1
+   CL31A226KOHNNNE
+   CR0402-FX-1002-G
+   CR0402-FX-2001-G
+   CR0402-FX-2200-G
+   CR0402-FX-4532-G
+   CR0402-FX-4701-G
+   CR0402-FX-5101-G
+   CR0402-FX-6191-G
+   CR0402-FX-6200-G
+   CR0402-FX-6651-G
+   CR0402-FX-9100-G
+   CR0402-JW-000-G
+   CR0402-JW-101-G
+   CR0402-JW-102-G
+   CR0402-JW-103-G
+   CR0402-JW-202-G
+   CR0402-JW-222-G
+   CR0402-JW-301-G
+   CR0402-JW-331-G
+   CR0402-JW-332-G
+   CR0402-JX-000GAS
+   CR0603-JW-106-E
+   DSX321G-8MHZ
+   GRM1555C1H150FZ01
+   GRM155R60J106ME47D
+   GRM155R61C103KA01
+   GRM155R61C105KA12
+   GRM155R61H104KE19
+   GRM155R70J105KA12
+   GRM155R71C104KA88
+   GRM188R61C225KAAD
+   GRM188R61C475KAAJ
+   GRM21BR60J226ME39L
+   GRM31CR61A476ME15L
+   GRM32ER71E226KE15L
+   HDT0001
+   IN-S63AS5A
+   IN-S63AS5B
+   IN-S63AS5Y
+   IN-S63ASG
+   IP101GR
+   LQH32PN4R7NN0
+   NTJD4001NT1G
+   PCA9554PW
+   PLS-10
+   RC0402JR-070RL
+   SEAF-50-065-S-08-2-A-K-TR
+   SN74AXC8T245RJWR
+   SRP5030T-1R2M
+   STM32F439ZGT6
+   TestPin
+   TPS7A8400ARGRR
+   VSC7425XJG-02
+   VSC8244XHG
+
+Assemblies
+   Filename: "C:\Users\User\Desktop\ST\Free-Models1.stp", Scale: 1.00
+      Instance: Type=Mechanical 	"Temp name 1", Rotate(X, Y, Z in degrees): (0, 0, 270), Translate(X, Y, Z in mm): (-0.2, 180.5, 3.7) (saved with design)
+

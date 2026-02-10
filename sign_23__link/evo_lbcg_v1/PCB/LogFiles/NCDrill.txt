@@ -1,0 +1,36 @@
+ ----------------------------
+|      Drill Engine Log      |
+|          Started           |
+|  Fri May 19 10:15:59 2023  |
+ ----------------------------
+
+Removing Output/NCDrill/ThruHoleNonPlated.ncd
+Removing Output/NCDrill/ThruHolePlated.ncd
+
+Created drill file "Output\NCDrill\ThruHolePlated.ncd" for span from 1 to 6
+Total holes, contours in this file 1517, 0
+
+    Tool   Size (MM)    Tolerance (MM)     Plated   Count
+    ----   ---------   -----------------   ------   -----
+     06     0.2000        +/- 0.0750        YES     1068
+     05     0.2800        +/- 0.0500        YES     303
+     02     0.4000        +/- 0.0750        YES     64
+     01     1.0500        +/- 0.0500        YES     60
+     04     1.1100        +/- 0.0750        YES     10
+     03     1.4000        +/- 0.0500        YES     4
+     08     3.2000        +/- 0.0750        YES     8
+
+
+Created drill file "Output\NCDrill\ThruHoleNonPlated.ncd" for span from 1 to 6
+Total holes, contours in this file 12, 0
+
+    Tool   Size (MM)    Tolerance (MM)     Plated   Count
+    ----   ---------   -----------------   ------   -----
+     07     1.5500        +/- 0.0500        NO      12
+
+
+ ----------------------------
+|      Drill Engine Log      |
+|          Finished          |
+|  Fri May 19 10:16:00 2023  |
+ ----------------------------

@@ -1,0 +1,39 @@
+.FILETYPE DRAWING_VIEWS
+.VERSION "3.0"
+.SCHEMA_VERSION 1
+.DATE "03.08.2023 16:58:55"
+.DRAWING_TEMPLATE_FILE "C:\\WDIR\\Xpedition_Lib_Sig\\Templates\\Drawing\\4 Layer Template\\template.mdf"
+.DRAWINGS "Default"
+	..ANYINCLUDES YES
+	..OLDNAME "Default"
+		...INCLUDES NO
+	..PLACE_FMT_CELL 0
+	..DRAWING_NUMBER ""
+	..HEADER_TEXT ""
+	..FOOTER_TEXT ""
+	..PROCESS_SHEET YES
+	..USE_LAYERING NO
+	..MIRROR NO
+	..PROCESS_DXF_SHEET YES
+	..NEW_VIEWS "Default"
+		...ANYINCLUDES YES
+		...RENAMED 0
+			....ANYINCLUDES NO
+			....OLDNAME "Default"
+				.....INCLUDES NO
+		...INSTANCE_NAME "All Instances"
+			....ANYINCLUDES YES
+			....ASSOC_SCHEME ""
+				.....INCLUDES NO
+		...INSTANCE_NAME "Sheet"
+			....ANYINCLUDES YES
+			....ASSOC_SCHEME "Loc: Min Contents"
+				.....INCLUDES NO
+		...INSTANCE_NAME "MCH_v.1_pcb_1"
+			....ANYINCLUDES YES
+			....ASSOC_SCHEME "Sys: Assembly Top"
+				.....INCLUDES NO
+		...INSTANCE_NAME "MCH_v.1_pcb_2"
+			....ANYINCLUDES YES
+			....ASSOC_SCHEME "Sys: Assembly Bottom"
+				.....INCLUDES NO

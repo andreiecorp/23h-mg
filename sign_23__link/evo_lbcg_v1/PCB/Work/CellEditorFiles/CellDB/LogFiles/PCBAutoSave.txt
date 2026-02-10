@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                         05:29 PM Thursday, May 18, 2023
+ Job Name: U:\git\LBCG\xped-lbcg-v1\PCB\Work\CellEditorFiles\CellDB\DXF_logo.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                         05:29 PM Thursday, May 18, 2023
+ Job Name: U:\git\LBCG\xped-lbcg-v1\PCB\Work\CellEditorFiles\CellDB\DXF_logo.pcb
+

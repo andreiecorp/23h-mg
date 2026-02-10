@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generiert durch Microsoft Visio, SVG Export BD_NAT-MCH-Base.svg Base -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="8.26772in" height="11.6929in"
+		viewBox="0 0 595.276 841.89" xml:space="preserve" color-interpolation-filters="sRGB" class="st24">
+	<v:documentProperties v:langID="1031" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(1):26"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#c4d6a0;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st2 {fill:#ffcc00;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st3 {fill:#c6d8f0;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st4 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st5 {fill:#000000;font-family:Segoe UI;font-size:0.499992em;font-weight:bold}
+		.st6 {font-size:1em}
+		.st7 {fill:#f2dcda;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st8 {fill:#612621;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st9 {fill:#923931;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st10 {fill:#d9958f;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st11 {fill:#000000;font-family:Segoe UI;font-size:0.75em;font-weight:bold}
+		.st12 {marker-end:url(#mrkr13-112);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st13 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.28409090909091}
+		.st14 {marker-end:url(#mrkr13-112);marker-start:url(#mrkr13-119);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st15 {fill:#ffffcc;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st16 {fill:#ccc2d9;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st17 {fill:#f9c499;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st18 {fill:#ffffcc}
+		.st19 {stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st20 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st21 {fill:#ffffcc;stroke:#ffffcc;stroke-linecap:round;stroke-linejoin:round;stroke-width:1;visibility:hidden}
+		.st22 {fill:#ff0000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st23 {fill:#ffffcc;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st24 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend13">
+			<path d="M 3 1 L 0 0 L 3 -1 L 3 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr13-112" class="st13" v:arrowType="13" v:arrowSize="2" v:setback="10.56" refX="-10.56" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-3.52,-3.52) "/>
+		</marker>
+		<marker id="mrkr13-119" class="st13" v:arrowType="13" v:arrowSize="2" v:setback="10.2" refX="10.2" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(3.52) "/>
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Base</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<g id="group168-1" transform="translate(29.7666,-340.157)" v:mID="168" v:groupContext="group">
+			<title>Block AMC Single.24</title>
+			<g id="shape169-2" v:mID="169" v:groupContext="shape">
+				<title>Tabelle.169</title>
+				<path d="M501.36 625.03 L8.5 625.04 A8.50394 8.50394 -180 0 0 0 633.54 L0 833.39 A8.50394 8.50394 -180 0 0 8.5 841.89
+							 L502.01 841.89 A7.08661 7.08661 -180 0 0 509.1 834.8 L509.1 834.8 A7.08661 7.08661 0 0 1 516.18 827.72
+							 L528.94 827.72 A8.50394 8.50394 -180 0 0 537.44 819.21 L537.44 649.13 A8.50394 8.50394 -180 0 0 528.94
+							 640.63 L516.9 640.63 A7.77037 7.77037 0 0 1 509.13 632.83 L509.13 632.83 A7.77024 7.77024 -180 0 0 501.36
+							 625.03 Z" class="st1"/>
+			</g>
+			<g id="group170-4" transform="translate(519.018,-21.2598)" v:mID="170" v:groupContext="group">
+				<title>Tabelle.170</title>
+				<g id="shape171-5" v:mID="171" v:groupContext="shape" transform="translate(0,-170.079)">
+					<title>Tabelle.171</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape172-7" v:mID="172" v:groupContext="shape" transform="translate(0,-162.992)">
+					<title>Tabelle.172</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape173-9" v:mID="173" v:groupContext="shape" transform="translate(0,-155.906)">
+					<title>Tabelle.173</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape174-11" v:mID="174" v:groupContext="shape" transform="translate(0,-148.819)">
+					<title>Tabelle.174</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape175-13" v:mID="175" v:groupContext="shape" transform="translate(0,-141.732)">
+					<title>Tabelle.175</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape176-15" v:mID="176" v:groupContext="shape" transform="translate(0,-134.646)">
+					<title>Tabelle.176</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape177-17" v:mID="177" v:groupContext="shape" transform="translate(0,-127.559)">
+					<title>Tabelle.177</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape178-19" v:mID="178" v:groupContext="shape" transform="translate(0,-120.472)">
+					<title>Tabelle.178</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape179-21" v:mID="179" v:groupContext="shape" transform="translate(0,-113.386)">
+					<title>Tabelle.179</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape180-23" v:mID="180" v:groupContext="shape" transform="translate(0,-106.299)">
+					<title>Tabelle.180</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape181-25" v:mID="181" v:groupContext="shape" transform="translate(0,-99.2126)">
+					<title>Tabelle.181</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape182-27" v:mID="182" v:groupContext="shape" transform="translate(0,-92.126)">
+					<title>Tabelle.182</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape183-29" v:mID="183" v:groupContext="shape" transform="translate(0,-85.0394)">
+					<title>Tabelle.183</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape184-31" v:mID="184" v:groupContext="shape" transform="translate(0,-77.9528)">
+					<title>Tabelle.184</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape185-33" v:mID="185" v:groupContext="shape" transform="translate(0,-70.8661)">
+					<title>Tabelle.185</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape186-35" v:mID="186" v:groupContext="shape" transform="translate(0,-63.7795)">
+					<title>Tabelle.186</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape187-37" v:mID="187" v:groupContext="shape" transform="translate(0,-56.6929)">
+					<title>Tabelle.187</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape188-39" v:mID="188" v:groupContext="shape" transform="translate(0,-49.6063)">
+					<title>Tabelle.188</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape189-41" v:mID="189" v:groupContext="shape" transform="translate(0,-42.5197)">
+					<title>Tabelle.189</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape190-43" v:mID="190" v:groupContext="shape" transform="translate(0,-35.4331)">
+					<title>Tabelle.190</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape191-45" v:mID="191" v:groupContext="shape" transform="translate(0,-28.3465)">
+					<title>Tabelle.191</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape192-47" v:mID="192" v:groupContext="shape" transform="translate(0,-21.2598)">
+					<title>Tabelle.192</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape193-49" v:mID="193" v:groupContext="shape" transform="translate(0,-14.1732)">
+					<title>Tabelle.193</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape194-51" v:mID="194" v:groupContext="shape" transform="translate(0,-7.08661)">
+					<title>Tabelle.194</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+				<g id="shape195-53" v:mID="195" v:groupContext="shape">
+					<title>Tabelle.195</title>
+					<rect x="0" y="837.638" width="14.1732" height="4.25197" class="st2"/>
+				</g>
+			</g>
+		</g>
+		<g id="shape225-55" v:mID="225" v:groupContext="shape" transform="translate(30.0444,-524.419)">
+			<title>Tabelle.225</title>
+			<rect x="0" y="813.543" width="39.685" height="28.3465" class="st3"/>
+		</g>
+		<g id="shape226-57" v:mID="226" v:groupContext="shape" transform="translate(30.0444,-488.986)">
+			<title>Tabelle.226</title>
+			<rect x="0" y="813.543" width="39.685" height="28.3465" class="st3"/>
+		</g>
+		<g id="shape228-59" v:mID="228" v:groupContext="shape" transform="translate(30.0444,-418.119)">
+			<title>Tabelle.228</title>
+			<rect x="0" y="813.543" width="39.685" height="28.3465" class="st3"/>
+		</g>
+		<g id="shape229-61" v:mID="229" v:groupContext="shape" transform="translate(30.0444,-382.686)">
+			<title>Tabelle.229</title>
+			<rect x="0" y="813.543" width="39.685" height="28.3465" class="st3"/>
+		</g>
+		<g id="shape232-63" v:mID="232" v:groupContext="shape" transform="translate(30.0444,-527.962)">
+			<title>Tabelle.232</title>
+			<desc>Indicator LEDs</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="19.8425" cy="831.26" width="39.69" height="21.2598"/>
+			<rect x="0" y="820.63" width="39.685" height="21.2598" class="st4"/>
+			<text x="7.12" y="829.46" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Indicator <tspan
+						x="13.18" dy="1.2em" class="st6">LEDs</tspan></text>		</g>
+		<g id="shape233-67" v:mID="233" v:groupContext="shape" transform="translate(30.0444,-492.529)">
+			<title>Tabelle.233</title>
+			<desc>USB Console</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="19.8425" cy="831.26" width="39.69" height="21.2598"/>
+			<rect x="0" y="820.63" width="39.685" height="21.2598" class="st4"/>
+			<text x="14.07" y="829.46" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>USB<v:lf/><tspan
+						x="8.69" dy="1.2em" class="st6">Console</tspan></text>		</g>
+		<g id="shape235-71" v:mID="235" v:groupContext="shape" transform="translate(30.0444,-421.663)">
+			<title>Tabelle.235</title>
+			<desc>RJ45 1000BaseT - Mng - - Uplink -</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="19.8425" cy="831.26" width="39.69" height="21.2598"/>
+			<rect x="0" y="820.63" width="39.685" height="21.2598" class="st4"/>
+			<text x="13.1" y="822.26" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>RJ45<v:lf/><tspan
+						x="4.7" dy="1.2em" class="st6">1000</tspan>BaseT<v:lf/><tspan x="8.39" dy="1.2em" class="st6"> </tspan>- Mng -<v:newlineChar/><tspan
+						x="6.53" dy="1.2em" class="st6">-</tspan> Uplink -</text>		</g>
+		<g id="shape236-77" v:mID="236" v:groupContext="shape" transform="translate(30.0444,-386.23)">
+			<title>Tabelle.236</title>
+			<desc>RJ45 1000BaseT - Uplink -</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="19.8425" cy="831.26" width="39.69" height="21.2598"/>
+			<rect x="0" y="820.63" width="39.685" height="21.2598" class="st4"/>
+			<text x="13.1" y="825.86" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>RJ45<v:lf/><tspan
+						x="4.7" dy="1.2em" class="st6">1000</tspan>BaseT<v:lf/><tspan x="6.53" dy="1.2em" class="st6">-</tspan> Uplink -</text>		</g>
+		<g id="shape239-82" v:mID="239" v:groupContext="shape" transform="translate(187.367,-453.553)">
+			<title>Tabelle.239</title>
+			<rect x="0" y="742.677" width="127.559" height="99.2126" class="st7"/>
+		</g>
+		<g id="shape240-84" v:mID="240" v:groupContext="shape" transform="translate(192.909,-459.222)">
+			<title>Tabelle.240</title>
+			<rect x="0" y="824.882" width="116.476" height="17.0079" class="st8"/>
+		</g>
+		<g id="shape241-86" v:mID="241" v:groupContext="shape" transform="translate(192.909,-479.064)">
+			<title>Tabelle.241</title>
+			<rect x="0" y="824.882" width="116.476" height="17.0079" class="st9"/>
+		</g>
+		<g id="shape242-88" v:mID="242" v:groupContext="shape" transform="translate(192.909,-498.907)">
+			<title>Tabelle.242</title>
+			<rect x="0" y="824.882" width="116.476" height="17.0079" class="st10"/>
+		</g>
+		<g id="shape243-90" v:mID="243" v:groupContext="shape" transform="translate(192.909,-518.749)">
+			<title>Tabelle.243</title>
+			<rect x="0" y="824.882" width="116.476" height="17.0079" class="st10"/>
+		</g>
+		<g id="shape244-92" v:mID="244" v:groupContext="shape" transform="translate(231.588,-531.505)">
+			<title>Tabelle.244</title>
+			<desc>CPU</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="19.8425" cy="831.26" width="39.69" height="21.2598"/>
+			<rect x="0" y="820.63" width="39.685" height="21.2598" class="st4"/>
+			<text x="11.02" y="833.96" class="st11" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>CPU</text>		</g>
+		<g id="shape245-95" v:mID="245" v:groupContext="shape" transform="translate(215.43,-515.915)">
+			<title>Tabelle.245</title>
+			<desc>Carrier Manager</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="35.4331" cy="831.26" width="70.87" height="21.2598"/>
+			<rect x="0" y="820.63" width="70.8661" height="21.2598" class="st4"/>
+			<text x="12.47" y="833.06" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Carrier Manager</text>		</g>
+		<g id="shape246-98" v:mID="246" v:groupContext="shape" transform="translate(215.714,-494.655)">
+			<title>Tabelle.246</title>
+			<desc>Shelf Manager (opt.)</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="35.4331" cy="831.26" width="70.87" height="21.2598"/>
+			<rect x="0" y="820.63" width="70.8661" height="21.2598" class="st4"/>
+			<text x="6.19" y="833.06" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Shelf Manager (opt.)</text>		</g>
+		<g id="shape247-101" v:mID="247" v:groupContext="shape" transform="translate(214.013,-476.23)">
+			<title>Tabelle.247</title>
+			<desc>System Manager (opt.)</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="37.1339" cy="831.26" width="74.27" height="21.2598"/>
+			<rect x="0" y="820.63" width="74.2677" height="21.2598" class="st4"/>
+			<text x="4.85" y="833.06" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>System Manager (opt.)</text>		</g>
+		<g id="shape248-104" v:mID="248" v:groupContext="shape" transform="translate(215.714,-456.387)">
+			<title>Tabelle.248</title>
+			<desc>OS</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="35.4331" cy="831.26" width="70.87" height="21.2598"/>
+			<rect x="0" y="820.63" width="70.8661" height="21.2598" class="st4"/>
+			<text x="31.48" y="833.06" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>OS</text>		</g>
+		<g id="shape249-107" v:mID="249" v:groupContext="shape" transform="translate(187.367,1145.19) rotate(180)">
+			<title>Tabelle.249</title>
+			<path d="M0 841.89 L107.08 841.89" class="st12"/>
+		</g>
+		<g id="shape250-113" v:mID="250" v:groupContext="shape" transform="translate(187.367,1180.62) rotate(180)">
+			<title>Tabelle.250</title>
+			<path d="M10.2 841.89 L10.56 841.89 L107.08 841.89" class="st14"/>
+		</g>
+		<g id="shape252-121" v:mID="252" v:groupContext="shape" transform="translate(314.926,-523.71)">
+			<title>1D- Doppelpfeil</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(14):26"/>
+			</v:userDefs>
+			<path d="M4.25 829.13 L4.25 824.88 L0 833.39 L4.25 841.89 L4.25 837.64 L74.06 837.64 L74.06 841.89 L78.31 833.39 L74.06
+						 824.88 L74.06 829.13 L4.25 829.13 Z" class="st15"/>
+		</g>
+		<g id="shape253-123" v:mID="253" v:groupContext="shape" transform="translate(393.588,-430.167)">
+			<title>Tabelle.253</title>
+			<rect x="0" y="795.118" width="46.7717" height="46.7717" class="st16"/>
+		</g>
+		<g id="shape254-125" v:mID="254" v:groupContext="shape" transform="translate(392.879,-503.159)">
+			<title>Tabelle.254</title>
+			<rect x="0" y="795.118" width="46.7717" height="46.7717" class="st17"/>
+		</g>
+		<g id="shape255-127" v:mID="255" v:groupContext="shape" transform="translate(335.477,-520.875)">
+			<title>Tabelle.255</title>
+			<desc>Local Bus</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="17.7165" cy="831.26" width="35.44" height="21.2598"/>
+			<rect x="0" y="820.63" width="35.4331" height="21.2598" class="st4"/>
+			<text x="4.56" y="833.06" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Local Bus</text>		</g>
+		<g id="shape256-130" v:mID="256" v:groupContext="shape" transform="translate(314.926,-459.93)">
+			<title>1D- Doppelpfeil.64</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(14):26"/>
+			</v:userDefs>
+			<path d="M4.25 829.13 L4.25 824.88 L0 833.39 L4.25 841.89 L4.25 837.64 L74.06 837.64 L74.06 841.89 L78.31 833.39 L74.06
+						 824.88 L74.06 829.13 L4.25 829.13 Z" class="st15"/>
+		</g>
+		<g id="shape257-132" v:mID="257" v:groupContext="shape" transform="translate(335.477,-457.096)">
+			<title>Tabelle.257</title>
+			<desc>MII</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="17.7165" cy="831.26" width="35.44" height="21.2598"/>
+			<rect x="0" y="820.63" width="35.4331" height="21.2598" class="st4"/>
+			<text x="12.94" y="833.06" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>MII</text>		</g>
+		<g id="shape258-135" v:mID="258" v:groupContext="shape" transform="translate(397.131,-515.915)">
+			<title>Tabelle.258</title>
+			<desc>FPGA</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="19.1339" cy="831.26" width="38.27" height="21.2598"/>
+			<rect x="0" y="820.63" width="38.2677" height="21.2598" class="st4"/>
+			<text x="11.49" y="833.06" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>FPGA</text>		</g>
+		<g id="shape259-138" v:mID="259" v:groupContext="shape" transform="translate(397.131,-442.923)">
+			<title>Tabelle.259</title>
+			<desc>GigEth Switch</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="19.1339" cy="831.26" width="38.27" height="21.2598"/>
+			<rect x="0" y="820.63" width="38.2677" height="21.2598" class="st4"/>
+			<text x="9.72" y="829.46" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>GigEth<v:lf/><tspan
+						x="9.79" dy="1.2em" class="st6">Switch</tspan></text>		</g>
+		<g id="group260-142" transform="translate(116.501,-388.356) scale(-1,1)" v:mID="260" v:groupContext="group">
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(14):26"/>
+			</v:userDefs>
+			<title>2D-Pfeil</title>
+			<g id="shape261-143" v:mID="261" v:groupContext="shape">
+				<title>Tabelle.261</title>
+				<path d="M0 837.64 L42.52 837.64 L42.52 841.89 L46.77 833.39 L42.52 824.88 L42.52 829.13 L0 829.13 L0 837.64 Z"
+						class="st18"/>
+				<path d="M0 837.64 L42.52 837.64 L42.52 841.89 L46.77 833.39 L42.52 824.88 L42.52 829.13 L0 829.13" class="st19"/>
+			</g>
+			<g id="shape262-146" v:mID="262" v:groupContext="shape">
+				<title>Tabelle.262</title>
+				<path d="M0 837.64 L42.52 837.64 L42.52 841.89 L46.77 833.39 L42.52 824.88 L42.52 829.13 L0 829.13 L0 837.64"
+						class="st20"/>
+			</g>
+			<g id="shape263-149" v:mID="263" v:groupContext="shape" transform="translate(-1.64961,-5.25197)">
+				<title>Tabelle.263</title>
+				<rect x="0" y="835.386" width="2" height="6.50394" class="st21"/>
+			</g>
+		</g>
+		<g id="shape264-151" v:mID="264" v:groupContext="shape" transform="translate(958.391,409.597) rotate(90)">
+			<title>Tabelle.264</title>
+			<path d="M0 841.89 L31.46 841.89" class="st20"/>
+		</g>
+		<g id="shape265-154" v:mID="265" v:groupContext="shape" transform="translate(949.88,406.118) rotate(89.7632)">
+			<title>Tabelle.265</title>
+			<path d="M0 841.89 L31.18 841.89" class="st20"/>
+		</g>
+		<g id="group266-157" transform="translate(440.785,-503.723)" v:mID="266" v:groupContext="group">
+			<title>Tabelle.266</title>
+			<g id="shape267-158" v:mID="267" v:groupContext="shape" transform="translate(6.39488E-014,-2.27028)">
+				<title>1D- Doppelpfeil.77</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(14):26"/>
+				</v:userDefs>
+				<path d="M4.25 829.13 L4.25 824.88 L0 833.39 L4.25 841.89 L4.25 837.64 L75.12 837.64 L75.12 841.89 L79.37 833.39
+							 L75.12 824.88 L75.12 829.13 L4.25 829.13 Z" class="st15"/>
+			</g>
+			<g id="shape268-160" v:mID="268" v:groupContext="shape" transform="translate(20.8302,0)">
+				<title>Tabelle.268</title>
+				<desc>IPMI</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="17.957" cy="831.116" width="35.92" height="21.5484"/>
+				<rect x="0" y="820.341" width="35.9141" height="21.5484" class="st4"/>
+				<text x="11.34" y="832.92" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>IPMI</text>			</g>
+		</g>
+		<g id="group269-163" transform="translate(441.351,-456.32)" v:mID="269" v:groupContext="group">
+			<title>Tabelle.269</title>
+			<g id="shape270-164" v:mID="270" v:groupContext="shape" transform="translate(6.39488E-014,-2.90647)">
+				<title>1D- Doppelpfeil.79</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(14):26"/>
+				</v:userDefs>
+				<path d="M4.25 829.13 L4.25 824.88 L0 833.39 L4.25 841.89 L4.25 837.64 L74.55 837.64 L74.55 841.89 L78.8 833.39 L74.55
+							 824.88 L74.55 829.13 L4.25 829.13 Z" class="st15"/>
+			</g>
+			<g id="shape271-166" v:mID="271" v:groupContext="shape" transform="translate(19.9682,0)">
+				<title>Tabelle.271</title>
+				<desc>Fabric A</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="17.8288" cy="831.193" width="35.66" height="21.3945"/>
+				<rect x="0" y="820.495" width="35.6575" height="21.3945" class="st4"/>
+				<text x="6.37" y="832.99" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Fabric A</text>			</g>
+		</g>
+		<g id="group278-169" transform="translate(515.95,-453.553)" v:mID="278" v:groupContext="group">
+			<title>Tabelle.278</title>
+			<g id="shape279-170" v:mID="279" v:groupContext="shape" transform="translate(4.96063,0)">
+				<title>Tabelle.279</title>
+				<rect x="0" y="766.772" width="11.3386" height="75.1181" class="st22"/>
+			</g>
+			<g id="shape280-172" v:mID="280" v:groupContext="shape" transform="translate(-820.63,822.047) rotate(-90)">
+				<title>Tabelle.280</title>
+				<desc>Tongue 1</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="17.7165" cy="831.26" width="35.44" height="21.2598"/>
+				<rect x="0" y="820.63" width="35.4331" height="21.2598" class="st4"/>
+				<text x="4.46" y="833.06" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Tongue 1</text>			</g>
+		</g>
+		<g id="shape321-175" v:mID="321" v:groupContext="shape" transform="translate(70.5798,-428.041)">
+			<title>1D- Doppelpfeil.68</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(14):26"/>
+			</v:userDefs>
+			<path d="M4.25 829.13 L4.25 824.88 L0 833.39 L4.25 841.89 L4.25 837.64 L318.76 837.64 L318.76 841.89 L323.01 833.39 L318.76
+						 824.88 L318.76 829.13 L4.25 829.13 Z" class="st15"/>
+		</g>
+		<g id="shape322-177" v:mID="322" v:groupContext="shape" transform="translate(208.627,-425.915)">
+			<title>Tabelle.322</title>
+			<desc>Gigabit Ethernet Uplink</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.5197" cy="831.26" width="85.04" height="21.2598"/>
+			<rect x="0" y="820.63" width="85.0394" height="21.2598" class="st4"/>
+			<text x="9.31" y="833.06" class="st5" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Gigabit Ethernet Uplink</text>		</g>
+		<g id="shape331-180" v:mID="331" v:groupContext="shape" transform="translate(108.21,-400.403)">
+			<title>Tabelle.331</title>
+			<rect x="0" y="809.291" width="7.79528" height="32.5984" class="st23"/>
+		</g>
+	</g>
+</svg>

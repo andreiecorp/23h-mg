@@ -1,0 +1,38 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+RELOAD CELLS
+
+Job Directory:  C:\Users\eipatova\Desktop\Projects\lbxg_v1\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog00.txt
+
+Fri Jul 14 15:22:43 2023
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RELOAD CELLS  Fri Jul 14 15:22:43 2023  ---------------
+
+
+
+
+---------------  RELOAD CELLS TMP  Fri Jul 14 15:22:43 2023  ---------------
+
+
+VD3                             LEDC1608X75N                      LEDC1608X75N                    
+
+
+---------------    Fri Jul 14 15:22:43 2023  ---------------
+
+
+
+
+---------------    Fri Jul 14 15:22:43 2023  ---------------
+
+

@@ -1,0 +1,1685 @@
+
+                               Forward Annotation
+                               ------------------
+
+                         03:01 PM Friday, July 28, 2023
+      Job Name: C:\Users\eipatova\Desktop\Projects\lbxg_v1\PCB\lbxg_v1.pcb
+
+
+Version:  01.01.00
+
+     A new Target PDB will be created from the Central Library to satisfy the parts
+      requirements of the iCDB.
+
+     The schematic source is a Common Data Base.
+
+     The AllowAlphaRefDes status indicates that reference
+      designators containing all alpha characters should be deleted
+      and the relevant symbols repackaged.
+
+
+
+     Common Data Base has been read
+
+     Target PDB Name: Work\Layout_Temp\PartsDB.pdb
+
+     Number of Part Numbers: 42
+          Part Numb: AOZ2369QI-11 -> Vend Part: AOZ2369QI-11 
+          Part Numb: APT1608CGCK -> Vend Part: APT1608CGCK 
+          Part Numb: BLM18PG121SN1 -> Vend Part: BLM18PG121SN1 
+          Part Numb: BMMA00080840R47MV1 -> Vend Part: BMMA00080840R47MV1 
+          Part Numb: CR0402-FX-1001-G -> Vend Part: CR0402-FX-1001-G 
+          Part Numb: CR0402-FX-1002-G -> Vend Part: CR0402-FX-1002-G 
+          Part Numb: CR0402-FX-3012-G -> Vend Part: CR0402-FX-3012-G 
+          Part Numb: CR0402-FX-4531-G -> Vend Part: CR0402-FX-4531-G 
+          Part Numb: CR0402-FX-4701-G -> Vend Part: CR0402-FX-4701-G 
+          Part Numb: CR0402-FX-5100-G -> Vend Part: CR0402-FX-5100-G 
+          Part Numb: CR0402-JW-000-G -> Vend Part: CR0402-JW-000-G 
+          Part Numb: CR0402-JW-222-G -> Vend Part: CR0402-JW-222-G 
+          Part Numb: CR0402-JW-244-G -> Vend Part: CR0402-JW-244-G 
+          Part Numb: CR0402-JW-330-G -> Vend Part: CR0402-JW-330-G 
+          Part Numb: DS280DF810AB -> Vend Part: DS280DF810AB 
+          Part Numb: ECS-250-12-33-AGN-TR3 -> Vend Part: ECS-250-12-33-AGN-TR3 
+          Part Numb: ESD9M5.0ST5G -> Vend Part: ESD9M5.0ST5G 
+          Part Numb: GRM15XR71H102KA86 -> Vend Part: GRM15XR71H102KA86 
+          Part Numb: GRM31CR60J107ME39L -> Vend Part: GRM31CR60J107ME39L 
+          Part Numb: GRM31CR61A476ME15L -> Vend Part: GRM31CR61A476ME15L 
+          Part Numb: GRM32ER71E226KE15L -> Vend Part: GRM32ER71E226KE15L 
+          Part Numb: GRM155R61H104KE19 -> Vend Part: GRM155R61H104KE19 
+          Part Numb: GRM155R71H103KA88 -> Vend Part: GRM155R71H103KA88 
+          Part Numb: GRM185R61E105KA12 -> Vend Part: GRM185R61E105KA12 
+          Part Numb: GRM188R60J106ME47 -> Vend Part: GRM188R60J106ME47 
+          Part Numb: GRM1555C1H150FZ01 -> Vend Part: GRM1555C1H150FZ01 
+          Part Numb: LQH32PN4R7NN0 -> Vend Part: LQH32PN4R7NN0 
+          Part Numb: MAX3051ESA+T -> Vend Part: MAX3051ESA+T 
+          Part Numb: MIC5235-5.0YM5 TR -> Vend Part: MIC5235-5.0YM5 TR 
+          Part Numb: PCA9548APW,118 -> Vend Part: PCA9548APW,118 
+          Part Numb: PCA9554PW -> Vend Part: PCA9554PW 
+          Part Numb: PLS-10 -> Vend Part: PLS-10 
+          Part Numb: SG-8018CG25.0000M-TJHPA3 -> Vend Part: SG-8018CG25.0000M-TJHPA3 
+          Part Numb: STM32F103VET6TR -> Vend Part: STM32F103VET6TR 
+          Part Numb: TestPin -> Vend Part: TestPin 
+          Part Numb: TPS7A8400ARGRR -> Vend Part: TPS7A8400ARGRR 
+          Part Numb: 60R32MH_8via -> Vend Part: 60R32MH_8via 
+          Part Numb: 75561-1500 -> Vend Part: 75561-1500 
+          Part Numb: 76153-1002 -> Vend Part: 76153-1002 
+          Part Numb: 76850-5038 -> Vend Part: 76850-5038 
+          Part Numb: 0760485001 -> Vend Part: 0760485001 
+          Part Numb: 09251306921 -> Vend Part: 09251306921 
+
+     Number of Part Names: 0
+
+     Number of Part Labels: 0
+
+
+     Checking for value differences between symbol properties and PartsDB properties
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21786:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21749:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21779:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21754:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21773:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21766:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12522:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21762:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21782:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21753:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21770:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21761:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21757:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21769:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21774:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21781:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21752:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21780:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12523:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21790:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12524:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21758:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21751:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12458:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12459:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21765:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21789:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21750:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I21785:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-JW-222-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,2Kohms
+
+    WARNING: Block main, Page MUX Power, Symbol $6I5383:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13762:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13740:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13718:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page Power, Symbol $3I6548:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page Power, Symbol $3I6140:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14241:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14240:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14238:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14229:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14225:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14228:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14230:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14242:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I17960:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I17958:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I17962:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I17874:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I17872:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I17863:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I17865:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I17819:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I17817:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I17724:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page I2C EXPAND, Symbol $11I17721:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19243:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19246:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19245:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19219:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19217:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19232:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19220:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19233:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19230:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19206:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19204:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19178:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19180:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19193:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19191:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19181:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19207:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19194:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18854:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18853:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18851:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18708:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18710:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18711:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18567:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18565:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18568:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18425:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page Power, Symbol $3I4387:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13960:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13961:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13962:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13958:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14588:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page EC, Symbol $5I12492:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13942:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13940:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13938:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18240:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page EC, Symbol $5I12510:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18220:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18198:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13933:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13801:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13793:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13799:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13797:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14509:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18422:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page EC, Symbol $5I12455:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18424:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18282:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18281:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18279:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page Power, Symbol $3I2276:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14586:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14553:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page EC, Symbol $5I155:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page EC, Symbol $5I6910:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page EC, Symbol $5I6891:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page EC, Symbol $5I6872:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page EC, Symbol $5I6853:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page EC, Symbol $5I6834:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page EC, Symbol $5I6815:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61H104KE19
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0,1uF
+
+    WARNING: Block main, Page EC, Symbol $5I14514:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I14504:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I14508:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I14506:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I14512:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I14510:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12566:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12568:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12564:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12560:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12562:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9269:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9278:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9273:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9268:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9277:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9276:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9275:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9274:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10471:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10469:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10474:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10473:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10472:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10475:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10467:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9272:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10468:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10477:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10458:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10470:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10476:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10466:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10457:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10459:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10456:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10455:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10454:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10453:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10452:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10451:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10450:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10449:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10448:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12532:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10424:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10421:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10420:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10423:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10417:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10425:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10419:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10422:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10415:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10418:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10414:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9271:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I10416:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9270:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9290:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9283:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9286:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9292:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9287:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9281:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9279:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9288:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9282:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9291:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9289:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9284:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page SFP, Symbol $8I9285:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12467:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12468:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12464:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12480:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12488:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12473:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12469:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12482:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12474:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12475:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page EC, Symbol $5I12593:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,7Kohms
+
+    WARNING: Block main, Page Power, Symbol $3I6559:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71H103KA88
+      Symbol Property: Value = 0.01uF
+     PartsDB Property: Value = 0,01uF
+
+    WARNING: Block main, Page Power, Symbol $3I6151:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71H103KA88
+      Symbol Property: Value = 0.01uF
+     PartsDB Property: Value = 0,01uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I13316:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71H103KA88
+      Symbol Property: Value = 0.01uF
+     PartsDB Property: Value = 0,01uF
+
+    WARNING: Block main, Page MUX Power, Symbol $6I14576:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71H103KA88
+      Symbol Property: Value = 0.01uF
+     PartsDB Property: Value = 0,01uF
+
+    WARNING: Block main, Page Power, Symbol $3I2287:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71H103KA88
+      Symbol Property: Value = 0.01uF
+     PartsDB Property: Value = 0,01uF
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19240:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19226:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19239:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19213:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19214:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19227:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19201:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19200:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19174:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19188:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19187:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I19175:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18848:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18847:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18705:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18704:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18562:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18561:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18418:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18419:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18159:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18143:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18276:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page SFP Power; LED, Symbol $10I18275:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 4,7uH
+
+    WARNING: Block main, Page Power, Symbol $3I4391:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = BMMA00080840R47MV1
+      Symbol Property: CURRENT = 25A
+     PartsDB Property: CURRENT = 25
+
+    WARNING: Block main, Page Power, Symbol $3I4377:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-3012-G
+      Symbol Property: Value = 30.1Kohms
+     PartsDB Property: Value = 30,1Kohms
+
+    WARNING: Block main, Page Power, Symbol $3I4404:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4531-G
+      Symbol Property: Value = 4.53Kohms
+     PartsDB Property: Value = 4,53Kohms
+
+     Checking the validity of the packaging of prepackaged schematic
+      symbols.  Only the first error in symbols having the same
+      Reference Designator will be reported.
+
+     The packaging of all prepackaged schematic symbols is consistent
+      with the Parts DataBase data for the cross mapping of
+      symbol pin names to Part Number pin numbers.
+      Symbols that were not prepackaged will now be packaged correctly.
+      
+     No errors in Existing Schematic Packaging.
+
+     WARNING: Unable to find the following cell(s) in central library
+	(_VB_DRILL_DRAWING_)THRU
+	(_VB_DRILL_SYMBOLS_)THRU
+	DXF_top view
+	Test_Pin_05R025
+	Test_Pin_10R6
+	Test_Pin_11R6
+	Test_Pin_12R7
+	Test_Pin_15R10
+	Test_Pin_21R15
+	Test_Pin_8R5
+	Test_Pin_r2.0
+	Test_Pin_r3.0
+	Test_Pin_r4.0
+	Test_Pin_s10R6
+	Test_Pin_s12R7
+	
+
+
+     The Common DataBase has been read and will be packaged.
+     Clustering 497 Symbols:
+             497  **********************************************
+             450  **************************************************
+             400  **************************************************
+             350  **************************************************
+             300  **************************************************
+             250  **************************************************
+             200  **************************************************
+             150  **************************************************
+             100  **************************************************
+              50  **************************************************
+     Clustering is Complete
+
+     Packager Assignments successfully completed
+
+
+
+     445 nets were found containing 2366 pins
+     477 components were found
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_s12R7 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_s10R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_12R7 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_10R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_05R025 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_11R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_21R15 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_15R10 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r2.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r4.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r3.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_8R5 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     Creating a formatted Schematic Netlist (LogFiles\SchematicNetlist.txt)...
+     A formatted Schematic Netlist has been created.
+
+     The Logic DataBase has been compiled from the Schematic Design.
+      Use Netload to bring the Component Design into sync.
+
+     This Logic Data was Compiled with 246 warnings.
+      Erroneous results may occur if not fixed.
+
+                                     NetLoad
+                                     -------
+
+                         03:01 PM Friday, July 28, 2023
+      Job Name: C:\Users\eipatova\Desktop\Projects\lbxg_v1\PCB\lbxg_v1.pcb
+
+
+Version:  02.11.12
+
+	Netloading the Layout.  Unused components will be deleted.
+
+	Unconnected pins will be set to net "(Net0)".
+
+	Schematic reference designator changes will be forward annotated.
+
+
+     "X4" is being converted from a spare to a "60R32MH_8via" part.
+
+     "X5" is being converted from a spare to a "60R32MH_8via" part.
+
+	WARNING:  "R25" is being forward annotated to "R39".
+
+	WARNING:  "R26" is being forward annotated to "R40".
+
+	WARNING:  "R27" is being forward annotated to "R206".
+
+	WARNING:  "R28" is being forward annotated to "R207".
+
+	WARNING:  "R30" is being forward annotated to "R209".
+
+	WARNING:  "R29" is being forward annotated to "R208".
+
+     The following 19 components have not been placed:
+
+        P1
+        P2
+        P3
+        P4
+        P5
+        P6
+        P7
+        P8
+        P9
+        P10
+        P11
+        P12
+        P13
+        R25
+        R26
+        R27
+        R28
+        R29
+        R30
+
+     Netload completed successfully with 6 warning(s).
+     
+     Back Annotating...
+
+  Updating Logic Database...
+
+     Version:  99.00.05
+
+     No changes made to Existing Schematic Packaging.
+
+
+     There is no symbol data to be back annotated to the schematic source.
+
+
+     The Logic DataBase has been updated and the Common DataBase has
+      automatically been brought into sync with the Logic DataBase.
+      Please proceed with your design.
+
+     Finished updating the Logic Database.
+
+     Creating a formatted Schematic Netlist (LogFiles\AfterBakAnnoNetlist.txt)...
+     A formatted Schematic Netlist has been created.
+
+            Creating a new netlist text file (LogFiles\KeyinNetList.txt)
+            from the Logic Database (Work\Layout_Temp\LogicDB.lgc)...
+  A new netlist text file has been generated.
+
+
+
+                 Beginning Netload on the Layout Design.
+           ---------------------------------------------------
+
+Forward-Annotation on the Layout Design has been successfully completed.
+
+There were 0 reassignments of nets.
+There were 0 traces broken back.
+There were 0 nets removed from the Layout Design.

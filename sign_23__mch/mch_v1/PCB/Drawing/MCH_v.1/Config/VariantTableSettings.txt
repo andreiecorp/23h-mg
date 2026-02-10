@@ -1,0 +1,35 @@
+.FILETYPE VARIANT_TABLE_SETTINGS
+.VERSION "WG2004"
+.CREATOR "Mentor Graphics Corporation"
+.DATE "Thursday August 03 12:27:35 2023"
+
+! This file contains settings for the most recent Place Variant Table
+
+.DesignUnit           mm
+
+.Tables
+ ..Table
+  ...Design           "MCH_v.1"
+  ...Sheet            "Default"
+  ...Layer            "User Layer 60"
+  ...Variants          "Main Variant" 
+  ...Location         250.000000, 155.000000
+  ...Header           "DNP components"
+
+.Settings
+ ..FontName            "GOST type A"
+ ..FontSize            2.500000
+ ..PenWidth            0.250000
+ ..LineSpacing         0.150000
+ ..LineSeparatorH      1
+ ..LineSeparatorV      1
+ ..ColumnAlignment     Left
+ ..SortColumn          Reference
+ ..DoNotPopulateText   ""
+ ..EliminateEmptyRows  1
+
+.LastScheme
+ ..SchemeName          ""
+ ..SchemeLocation      
+
+.UserSchemes

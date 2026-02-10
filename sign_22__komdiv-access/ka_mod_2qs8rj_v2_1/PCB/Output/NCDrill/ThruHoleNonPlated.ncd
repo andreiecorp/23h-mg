@@ -1,0 +1,20 @@
+; Version : LOCAL
+; Job     : C:\Work_project\KA_RJ\pads-ka-mod-2qs8rj-v2-1\PCB\pads-ka-mod-2qs8rj-v2-1.pcb
+; User    : VTRM-6:pmaerovskaya
+; Date    : Wed May 31 14:32:17 2023
+; Format  : 3.3 / Absolute / MM / Leading
+; Contents: Thru / Drill / Non-Plated
+M48
+METRIC,TZ
+FMAT,2
+ICI,OFF
+T07C3.2500
+%
+M71
+G90
+G93X0Y0
+T07
+X65670Y108220
+X12330
+T00
+M30

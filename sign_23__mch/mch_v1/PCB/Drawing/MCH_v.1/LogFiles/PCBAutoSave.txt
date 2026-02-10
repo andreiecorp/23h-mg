@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                       04:56 PM Thursday, August 03, 2023
+           Job Name: C:\WDIR\MCH23\PRJ\PCB\Drawing\MCH_v.1\MCH_v.1.mdf
+
+
+                               Autosave log closed
+                               -------------------
+
+                       04:59 PM Thursday, August 03, 2023
+           Job Name: C:\WDIR\MCH23\PRJ\PCB\Drawing\MCH_v.1\MCH_v.1.mdf
+

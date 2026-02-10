@@ -1,0 +1,45 @@
+
+                                Library Services
+                                ----------------
+
+                      10:57 AM Tuesday, September 06, 2022
+Job Name: C:\Work_project\BYPASS\CONTROL_PASS_v2.2\PCB\Drawing\Board1\Work\Layout_Temp\Design.llm
+
+
+
+Operation: Import Cells from ASCII file
+Source:    C:\Work_project\MG_formats\ESKD.hkp
+Target:    C:\Work_project\BYPASS\CONTROL_PASS_v2.2\PCB\Drawing\Board1\Work\Layout_Temp\Design.llm,
+         Cell partition 'CellDB'
+The following Cells will not be copied to the target library because they are the same:
+
+    A0_DWG_Page_1
+    A0_DWG_Page_1_Auto
+    A0_DWG_Page_2
+    A0_DWG_Page_2_Auto
+    A1_DWG_Page_1
+    A1_DWG_Page_1_Auto
+    A1_DWG_Page_2
+    A1_DWG_Page_2_Auto
+    A2_DWG_Page_1
+    A2_DWG_Page_1_Auto
+    A2_DWG_Page_2
+    A2_DWG_Page_2_Auto
+    A3_DWG_Page_1
+    A3_DWG_Page_1_Auto
+    A3_DWG_Page_2
+    A3_DWG_Page_2_Auto
+    A4H_DWG_Page_1
+    A4H_DWG_Page_1_Auto
+    A4H_DWG_Page_2
+    A4H_DWG_Page_2_Auto
+    A4V_DWG_Page_1
+    A4V_DWG_Page_1_Auto
+    A4V_DWG_Page_2
+    A4V_DWG_Page_2_Auto
+
+
+No Cells were copied to the target library.
+
+Operation completed successfully.
+---------------------------------

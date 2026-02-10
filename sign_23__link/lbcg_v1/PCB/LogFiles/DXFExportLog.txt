@@ -1,0 +1,35 @@
+
+                                   DXF Export
+                                   ----------
+
+                         04:38 PM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+
+    DXF File: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\Output\xped-sys-lbcg-v1.dxf
+
+
+    Total - Export Element
+    ----------------------------------------------------------------------
+       108 - Assembly Outlines Top
+
+         1 - Board Outline
+
+         1 - Manufacturing Outlines
+
+        27 - Mounting Holes Layer 1
+
+        27 - Mounting Holes Layer 2
+
+       320 - Part Holes Layer 1
+
+       320 - Part Holes Layer 2
+
+
+
+    Successful Completion.
+
+
+
+                        04:38 PM Friday, March 31, 2023

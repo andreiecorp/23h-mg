@@ -1,0 +1,22 @@
+
+------------------------------------------------------------------------
+            Part/Reference             | Pin | Augmented Net Name
+------------------------------------------------------------------------
+ Part NC7SZ14P5X                       |
+       DD12                            |    1| <unconnected pin>
+       DD11                            |    1| <unconnected pin>
+ Part FT232RQ-REEL                     |
+       DD2                             |    5| <unconnected pin>
+       DD2                             |   12| <unconnected pin>
+       DD2                             |   13| <unconnected pin>
+       DD2                             |   23| <unconnected pin>
+       DD2                             |   25| <unconnected pin>
+       DD2                             |   29| <unconnected pin>
+       DD1                             |    5| <unconnected pin>
+       DD1                             |   12| <unconnected pin>
+       DD1                             |   13| <unconnected pin>
+       DD1                             |   23| <unconnected pin>
+       DD1                             |   25| <unconnected pin>
+       DD1                             |   29| <unconnected pin>
+ Part BZX84-B3V3,215                   |
+       VD29                            |    2| <unconnected pin>

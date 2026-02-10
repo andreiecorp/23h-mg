@@ -1,0 +1,58 @@
+[2023.08.11 10:21:09] [0000m.06s.636ms] [0] WELCOME
+[2023.08.11 10:21:09] [0000m.06s.636ms] [1] iCDB Database ver.2.208, 5rMF46BATRyLeSytL5vq7A, build:17676445 created 2020-12-09 20:38:56, sources stamp:5rMF46BATRyLeSytL5vq7A
+[2023.08.11 10:21:09] [0000m.06s.636ms] [1] Copyright Siemens 2020\r\n\r\nTHIS WORK CONTAINS TRADE SECRET AND CONFIDENTIAL\r\nINFORMATION WHICH ARE THE PROPERTY OF MENTOR\r\nGRAPHICS CORPORATION OR ITS LICENSORS AND IS\r\nSUBJECT TO LICENSE TERMS.
+[2023.08.11 10:21:09] [0000m.06s.636ms] [1] Base flow version [VX.2.8]
+[2023.08.11 10:21:09] [0000m.06s.636ms] [1] Install Id [2255194], Flow Id [X-ENTP VX.2.8], Full Flow Name [Xpedition Enterprise X-ENTP VX.2.8], Exact Access Date [2020/10/01]
+[2023.08.11 10:21:09] [0000m.06s.636ms] [1] UPDATE Install Info, Install Id [2286898], UPDATE Name [Xpedition Enterprise X-ENTP VX.2.8 - Update 2]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [1] Machine [VTRM-6]  IP [10.210.26.88,127.0.0.1,192.168.56.1]  User [pmaerovskaya]  PID [14648]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [1] Operating system [Microsoft Windows 8 Business Edition, 64-bit (build 9200)]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [1] Current working dir [C:\Work_project\LMM\Exp_ver_LMM\LMM_v1_exp]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [1] PATH [C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\jre\default\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win32\lib;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;C:\Program Files (x86)\HP\IdrsOCR_15.3.1129.0\;C:\Users\pmayarkovskaya\AppData\Local\Microsoft\WindowsApps;C:\Users\pmayarkovskaya\AppData\Local\Programs\Git\cmd]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [1] SDD_HOME [C:\MentorGraphics\EEVX.2.8\SDD_HOME] on file system [NTFS]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [1] SDD_PLATFORM [win64]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [1] WDIR [C:\WDIR\EEVX.2.8;C:\MentorGraphics\EEVX.2.8\SDD_HOME\standard;]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [1] Local iCDB working dir [C:\WDIR\EEVX.2.8\iCDB] on file system [NTFS]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] File change time:        [2023-08-11 10.20.50]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] File modification time:  [2023-08-11 10.20.50]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] Last change time:        [2023-08-11 10.20.50]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] Last database open information:
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] Time:             [2023-08-11 10.03.49]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] Location:         [W:\LMM\Exp_ver_LMM\LMM_v1_exp\database\icdb.dat]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] Machine:          [VTRM-6]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] User:             [pmaerovskaya]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] PID:              [10924]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] Application:      [iCDB Server]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] Operating system: [Microsoft Windows 10 Business Edition, 64-bit (build 19045)]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] Database GUID must be regenerated
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] Previous database GUID [f7a0-9d08-2a26-f413-55dd-5d4b-5dd5-d460-19d5-0554-0cac-69e8]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [3] Current database GUID  [9ea7-6a27-753b-473f-561e-5d4b-61e5-d460-1da8-0554-0cac-69e8]
+[2023.08.11 10:21:09] [0000m.06s.637ms] [0] .
+[2023.08.11 14:43:12] [0262m.10s.253ms] [0] WELCOME
+[2023.08.11 14:43:12] [0262m.10s.253ms] [1] iCDB Database ver.2.208, 5rMF46BATRyLeSytL5vq7A, build:17676445 created 2020-12-09 20:38:56, sources stamp:5rMF46BATRyLeSytL5vq7A
+[2023.08.11 14:43:12] [0262m.10s.253ms] [1] Copyright Siemens 2020\r\n\r\nTHIS WORK CONTAINS TRADE SECRET AND CONFIDENTIAL\r\nINFORMATION WHICH ARE THE PROPERTY OF MENTOR\r\nGRAPHICS CORPORATION OR ITS LICENSORS AND IS\r\nSUBJECT TO LICENSE TERMS.
+[2023.08.11 14:43:12] [0262m.10s.253ms] [1] Base flow version [VX.2.8]
+[2023.08.11 14:43:12] [0262m.10s.253ms] [1] Install Id [2255194], Flow Id [X-ENTP VX.2.8], Full Flow Name [Xpedition Enterprise X-ENTP VX.2.8], Exact Access Date [2020/10/01]
+[2023.08.11 14:43:12] [0262m.10s.253ms] [1] UPDATE Install Info, Install Id [2286898], UPDATE Name [Xpedition Enterprise X-ENTP VX.2.8 - Update 2]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [1] Machine [VTRM-6]  IP [10.210.26.88,127.0.0.1,192.168.56.1]  User [pmaerovskaya]  PID [14648]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [1] Operating system [Microsoft Windows 8 Business Edition, 64-bit (build 9200)]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [1] Current working dir [C:\Work_project\LMM\Exp_ver_LMM\LMM_v1_exp]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [1] PATH [C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\jre\default\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win32\lib;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;C:\Program Files (x86)\HP\IdrsOCR_15.3.1129.0\;C:\Users\pmayarkovskaya\AppData\Local\Microsoft\WindowsApps;C:\Users\pmayarkovskaya\AppData\Local\Programs\Git\cmd]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [1] SDD_HOME [C:\MentorGraphics\EEVX.2.8\SDD_HOME] on file system [NTFS]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [1] SDD_PLATFORM [win64]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [1] WDIR [C:\WDIR\EEVX.2.8;C:\MentorGraphics\EEVX.2.8\SDD_HOME\standard;]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [1] Local iCDB working dir [C:\WDIR\EEVX.2.8\iCDB] on file system [NTFS]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] File change time:        [2023-08-11 14.21.22]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] File modification time:  [2023-08-11 14.21.22]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] Last change time:        [2023-08-11 14.21.22]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] Last database open information:
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] Time:             [2023-08-11 10.21.09]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] Location:         [W:\LMM\Exp_ver_LMM\LMM_v1_exp\database\icdb.dat]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] Machine:          [VTRM-6]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] User:             [pmaerovskaya]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] PID:              [3600]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] Application:      [iCDB Server]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] Operating system: [Microsoft Windows 10 Business Edition, 64-bit (build 19045)]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] Database GUID must be regenerated
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] Previous database GUID [9ea7-6a27-753b-473f-561e-5d4b-61e5-d460-1da8-0554-0cac-69e8]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [3] Current database GUID  [3ff5-65c8-6951-914e-0de1-6d46-de16-d460-1da8-0554-0cac-69e8]
+[2023.08.11 14:43:12] [0262m.10s.254ms] [0] .

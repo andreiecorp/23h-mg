@@ -1,0 +1,12 @@
+=======================================================================
+Xpedition Layout PCB Hazards Report
+=======================================================================
+Hangers
+File : U:\git\LBCG\xped-lbxg-v1\PCB\LogFiles\Hangers.txt
+Wed Apr 26 14:46:21 2023
+
+
+Net Name Layer Net Class Constraint Class 
+======== ===== ========= ================ 
+GND      1     Power     Power            
+GND      1     Power     Power            

@@ -1,0 +1,723 @@
+
+DRC PROXIMITY COMPONENT TYPE CHECKS
+===================================
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD14
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD14
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD24
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD24
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD15
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD15
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD25
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD25
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD16
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD16
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD26
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD26
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD17
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD17
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD3
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD3
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD4
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD4
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD5
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD5
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD6
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD6
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD7
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD7
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD8
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD8
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD9
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD9
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD10
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD10
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD20
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD20
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD18
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD18
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD11
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD11
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD21
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD21
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD19
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD19
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD12
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD12
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD22
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD22
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD13
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD13
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD23
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_0760485001
+Component2CellName = LEDC1608X75N
+Component1RefDes   = XS3
+Component2RefDes   = VD23
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).

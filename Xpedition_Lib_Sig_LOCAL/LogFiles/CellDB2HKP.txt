@@ -1,0 +1,18 @@
+
+                       PCB Cell Library to Design Data Log
+                       -----------------------------------
+
+                      12:36 PM Thursday, December 08, 2022
+                                   Job Name: 
+
+
+Overwriting existing Cell Design Data file 'C:\Users\User\Desktop\COnn.hkp'.
+
+
+The following cells use these units : MM
+
+    Processing Cell "samtec_mec1-108-02-f-d-ra1-sl_edge-finger"
+
+Processed '1' cells.
+
+Cell Design Data file 'C:\Users\User\Desktop\COnn.hkp' was created successfully.

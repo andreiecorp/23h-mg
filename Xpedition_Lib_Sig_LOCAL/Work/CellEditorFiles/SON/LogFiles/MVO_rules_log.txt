@@ -1,0 +1,6 @@
+
+Can not open Multiple Via Rules file. File doesn't exist:
+       'D:\Xpedition\Xpedition_Lib_Sig\Work\CellEditorFiles\SON\Config\MultiViaRules.txt'
+
+Can not open Multiple Via Rules file. File doesn't exist:
+       'D:\Xpedition\Xpedition_Lib_Sig\Work\CellEditorFiles\SON\Layout\MVO_Rules.txt'

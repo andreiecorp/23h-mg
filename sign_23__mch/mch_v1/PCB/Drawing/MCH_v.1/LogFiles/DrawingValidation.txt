@@ -1,0 +1,13 @@
+=======================================================================
+Xpedition FabLink: Drawing Editor - Version 121.0.1786.2348
+=======================================================================
+
+Job Directory:        C:\WDIR\MCH23\PRJ\PCB\Drawing\MCH_v.1\
+
+ Drawing Validation Log: C:\WDIR\MCH23\PRJ\PCB\Drawing\MCH_v.1\LogFiles\DrawingValidation.txt
+
+Thu Aug  3 12:57:43 2023
+
+==============================================================================================================================================
+
+Validating design: ..\..\MCH_v.1.pcb [UP-TO-DATE]

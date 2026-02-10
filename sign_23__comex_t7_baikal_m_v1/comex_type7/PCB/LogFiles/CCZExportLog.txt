@@ -1,0 +1,17 @@
+
+				----------
+				CCZ Export
+				----------
+
+11:07:56 AM Thursday, April 06, 2023
+
+Job name:    C:\WDIR\xped-come-t7-baikal-m-v1\Project\PCB\Board1.pcb
+Output file: C:\WDIR\xped-come-t7-baikal-m-v1\Project\PCB\HighSpeed\vparubin\HyperLynx\Board1.cce
+
+Info:	Begin export
+Info:	Exported variants
+Info:	Extracted additional part properties from Parts Database.
+Info:	CCZ export completed successfully.
+Info:	End export
+
+11:08:00 AM Thursday, April 06, 2023

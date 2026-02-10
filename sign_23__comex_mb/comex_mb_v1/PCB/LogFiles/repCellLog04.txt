@@ -1,0 +1,27 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+RELOAD CELLS
+
+Job Directory:  U:\mg\sign_23_comex_xped__comex_mb_v1\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog04.txt
+
+Thu Aug 17 14:19:41 2023
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RELOAD CELLS  Thu Aug 17 14:19:41 2023  ---------------
+
+
+
+
+---------------    Thu Aug 17 14:19:41 2023  ---------------
+
+

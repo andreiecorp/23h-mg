@@ -1,0 +1,10 @@
+
+------------------------------------------------------------------------
+            Part/Reference             | Pin | Augmented Net Name
+------------------------------------------------------------------------
+ Part 1825027-8                        |
+       SB1                             |   T3| GND
+ Part KSZ9897STXC                      |
+       DD3                             |   73| <unconnected pin>
+       DD3                             |   74| <unconnected pin>
+       DD3                             |  108| <unconnected pin>

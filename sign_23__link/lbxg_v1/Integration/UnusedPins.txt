@@ -1,0 +1,78 @@
+
+Schematic unused pins from : Packager  28-Jul-2023  15:01
+
+------------------------------------------------------------------------
+            Part/Reference             |          Unused pins
+                                       |  (G) - Gate, (P) - Partial Gate
+------------------------------------------------------------------------
+ Part AOZ2369QI-11                     |
+  DD21                                 | (P)  24 28
+ Part APT1608CGCK                      |
+ Part BLM18PG121SN1                    |
+ Part BMMA00080840R47MV1               |
+ Part CR0402-FX-1001-G                 |
+ Part CR0402-FX-1002-G                 |
+ Part CR0402-FX-3012-G                 |
+ Part CR0402-FX-4531-G                 |
+ Part CR0402-FX-4701-G                 |
+ Part CR0402-FX-5100-G                 |
+ Part CR0402-JW-000-G                  |
+ Part CR0402-JW-222-G                  |
+ Part CR0402-JW-244-G                  |
+ Part CR0402-JW-330-G                  |
+ Part DS280DF810AB                     |
+  DD14                                 | (P)  A13 B13 A9 B9 A5 B5 B1
+                                       |  C1 D3 E2 E14 F4 E4 D4 D12
+  DD15                                 | (P)  J13 H13 J9 H9 J5 H5 H1
+                                       |  G1 D3 E2 E14 F4 E4 D4 D12
+  DD16                                 | (P)  A13 B13 A9 B9 A5 B5 B1
+                                       |  C1 D3 E2 E14 F4 E4 D4 D12
+  DD17                                 | (P)  J13 H13 J9 H9 J5 H5 H1
+                                       |  G1 D3 E2 E14 F4 E4 D4 D12
+  DD18                                 | (P)  A13 B13 A9 B9 A5 B5 B1
+                                       |  C1 D3 E2 E14 F4 E4 D4 D12
+  DD19                                 | (P)  J13 H13 J9 H9 J5 H5 H1
+                                       |  G1 D3 E2 E14 F4 E4 D4 D12
+ Part ECS-250-12-33-AGN-TR3            |
+ Part ESD9M5.0ST5G                     |
+ Part GRM15XR71H102KA86                |
+ Part GRM31CR60J107ME39L               |
+ Part GRM31CR61A476ME15L               |
+ Part GRM32ER71E226KE15L               |
+ Part GRM155R61H104KE19                |
+ Part GRM155R71H103KA88                |
+ Part GRM185R61E105KA12                |
+ Part GRM188R60J106ME47                |
+ Part GRM1555C1H150FZ01                |
+ Part LQH32PN4R7NN0                    |
+ Part MAX3051ESA+T                     |
+ Part MIC5235-5.0YM5 TR                |
+ Part PCA9548APW,118                   |
+  DD4                                  | (P)  13 15 17 19 14 16 18 20
+ Part PCA9554PW                        |
+ Part PLS-10                           |
+  XP3                                  | (P)  4 10
+ Part SG-8018CG25.0000M-TJHPA3         |
+ Part STM32F103VET6TR                  |
+  DD1                                  | (P)  55 56 57 58 59 60 63 64
+                                       |  8 9 36 23 24 32 67 77
+ Part TestPin                          |
+ Part TPS7A8400ARGRR                   |
+  DD22                                 | (P)  10 9 7 5
+  DD23                                 | (P)  10 9 7 5
+  DD24                                 | (P)  10 9 7 5
+ Part 60R32MH_8via                     |
+  X4                                   | (G)  1
+  X5                                   | (G)  1
+ Part 75561-1500                       |
+ Part 76153-1002                       |
+ Part 76850-5038                       |
+  XS1                                  | (P)  A6 B6 H6 G6 D6 E6 K6 L6
+                                       |  A8 B8 H8 G8 D8 E8 K8 L8
+  XS2                                  | (P)  A6 B6 H6 G6 D6 E6 K6 L6
+                                       |  A8 B8 H8 G8 D8 E8 K8 L8
+ Part 0760485001                       |
+ Part 09251306921                      |
+  XP2                                  | (P)  A10
+  XP2                                  | (P)  B1 B3 B9 B5 B2 B6 B8 B10
+  XP2                                  | (P)  C1 C3 C5 C2 C6 C8

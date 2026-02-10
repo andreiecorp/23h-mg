@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                       04:28 PM Thursday, January 12, 2023
+         Job Name: L:\Work\CellEditorFiles\Capacitors\CAPMP7343X200N.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                       04:33 PM Thursday, January 12, 2023
+         Job Name: L:\Work\CellEditorFiles\Capacitors\CAPMP7343X200N.pcb
+

@@ -1,0 +1,12 @@
+#
+#Units
+#
+U MM
+#
+#Feature symbol names
+#
+$0 rect800x300
+#
+#Layer features
+#
+P 0.25 0 0 P 0 0

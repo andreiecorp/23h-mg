@@ -1,0 +1,5624 @@
+.FILETYPE DRCFILE
+.VERSION "2002"
+.DATE "August 22, 2023"
+.TIME "11:10:37"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)  ! (84,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84550254, 113250000)  ! (84,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86141244, 117090990)  ! (86,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86800254, 115500000)  ! (86,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86141244, 113909010)  ! (86,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (82959264, 117090990)  ! (82,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82300254, 115500000)  ! (82,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (82959264, 113909010)  ! (82,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276800254, 115500000)  ! (276,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276141244, 117090990)  ! (276,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274550254, 117750000)  ! (274,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (272959264, 117090990)  ! (272,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272300254, 115500000)  ! (272,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (272959264, 113909010)  ! (272,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274550254, 113250000)  ! (274,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276141244, 113909010)  ! (276,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84600254, 117750000)  ! (84,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84600254, 113250000)  ! (84,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86191244, 117090990)  ! (86,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86850254, 115500000)  ! (86,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86191244, 113909010)  ! (86,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (83009264, 117090990)  ! (83,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82350254, 115500000)  ! (82,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (83009264, 113909010)  ! (83,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276850254, 115500000)  ! (276,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276191244, 117090990)  ! (276,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274600254, 117750000)  ! (274,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (273009264, 117090990)  ! (273,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272350254, 115500000)  ! (272,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (273009264, 113909010)  ! (273,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274600254, 113250000)  ! (274,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276191244, 113909010)  ! (276,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=1, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84550254, 117750000)  ! (84,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84550254, 113250000)  ! (84,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86141244, 117090990)  ! (86,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86800254, 115500000)  ! (86,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86141244, 113909010)  ! (86,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (82959264, 117090990)  ! (82,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82300254, 115500000)  ! (82,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (82959264, 113909010)  ! (82,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276800254, 115500000)  ! (276,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276141244, 117090990)  ! (276,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274550254, 117750000)  ! (274,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (272959264, 117090990)  ! (272,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272300254, 115500000)  ! (272,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (272959264, 113909010)  ! (272,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274550254, 113250000)  ! (274,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276141244, 113909010)  ! (276,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84600254, 117750000)  ! (84,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84600254, 113250000)  ! (84,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86191244, 117090990)  ! (86,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86850254, 115500000)  ! (86,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86191244, 113909010)  ! (86,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (83009264, 117090990)  ! (83,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82350254, 115500000)  ! (82,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (83009264, 113909010)  ! (83,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276850254, 115500000)  ! (276,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276191244, 117090990)  ! (276,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274600254, 117750000)  ! (274,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (273009264, 117090990)  ! (273,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272350254, 115500000)  ! (272,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (273009264, 113909010)  ! (273,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274600254, 113250000)  ! (274,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276191244, 113909010)  ! (276,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=2, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (45900787, 91246512)  ! (45,9mm, 91,25mm)
+..CLEARANCE 600000  ! 0,6mm
+!..CLEARANCE_STRING "NetClass Trace-To-Trace : Scheme=(Master), Layer=3, NetName1=SFP_08_TX_DIS, NetClass1Override=(null), NetName2=SFP_08_TX_P, NetClass2Override=(null), Clearance=0,6mm   "
+..OBJECT_1
+...OBJECT
+....TRACE REGULAR
+.....LYR 3
+.....WDT 150000
+.....NET "SFP_08_TX_DIS"
+.....NETCLASS "(Default)"
+.....XY (47625000, 91860000)  ! (47,63mm, 91,86mm)
+..OBJECT_2
+...OBJECT
+....TRACE DIFF_PAIR
+.....LYR 3
+.....WDT 120000
+.....NET "SFP_08_TX_P"
+.....NETCLASS "nc_z100"
+.....XY (45895735, 90700735)  ! (45,9mm, 90,7mm)
+.PROXIMITY
+..VIO_XY (84550254, 117750000)  ! (84,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84550254, 113250000)  ! (84,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86141244, 117090990)  ! (86,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86800254, 115500000)  ! (86,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86141244, 113909010)  ! (86,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (82959264, 117090990)  ! (82,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82300254, 115500000)  ! (82,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (82959264, 113909010)  ! (82,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276800254, 115500000)  ! (276,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276141244, 117090990)  ! (276,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274550254, 117750000)  ! (274,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (272959264, 117090990)  ! (272,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272300254, 115500000)  ! (272,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (272959264, 113909010)  ! (272,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274550254, 113250000)  ! (274,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276141244, 113909010)  ! (276,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84600254, 117750000)  ! (84,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84600254, 113250000)  ! (84,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86191244, 117090990)  ! (86,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86850254, 115500000)  ! (86,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86191244, 113909010)  ! (86,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (83009264, 117090990)  ! (83,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82350254, 115500000)  ! (82,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (83009264, 113909010)  ! (83,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276850254, 115500000)  ! (276,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276191244, 117090990)  ! (276,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274600254, 117750000)  ! (274,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (273009264, 117090990)  ! (273,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272350254, 115500000)  ! (272,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (273009264, 113909010)  ! (273,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274600254, 113250000)  ! (274,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276191244, 113909010)  ! (276,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=3, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84550254, 117750000)  ! (84,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84550254, 113250000)  ! (84,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86141244, 117090990)  ! (86,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86800254, 115500000)  ! (86,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86141244, 113909010)  ! (86,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (82959264, 117090990)  ! (82,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82300254, 115500000)  ! (82,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (82959264, 113909010)  ! (82,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276800254, 115500000)  ! (276,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276141244, 117090990)  ! (276,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274550254, 117750000)  ! (274,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (272959264, 117090990)  ! (272,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272300254, 115500000)  ! (272,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (272959264, 113909010)  ! (272,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274550254, 113250000)  ! (274,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276141244, 113909010)  ! (276,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84600254, 117750000)  ! (84,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84600254, 113250000)  ! (84,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86191244, 117090990)  ! (86,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86850254, 115500000)  ! (86,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86191244, 113909010)  ! (86,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (83009264, 117090990)  ! (83,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82350254, 115500000)  ! (82,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (83009264, 113909010)  ! (83,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276850254, 115500000)  ! (276,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276191244, 117090990)  ! (276,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274600254, 117750000)  ! (274,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (273009264, 117090990)  ! (273,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272350254, 115500000)  ! (272,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (273009264, 113909010)  ! (273,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274600254, 113250000)  ! (274,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276191244, 113909010)  ! (276,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=4, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84550254, 117750000)  ! (84,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84550254, 113250000)  ! (84,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86141244, 117090990)  ! (86,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86800254, 115500000)  ! (86,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86141244, 113909010)  ! (86,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (82959264, 117090990)  ! (82,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82300254, 115500000)  ! (82,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (82959264, 113909010)  ! (82,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276800254, 115500000)  ! (276,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276141244, 117090990)  ! (276,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274550254, 117750000)  ! (274,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (272959264, 117090990)  ! (272,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272300254, 115500000)  ! (272,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (272959264, 113909010)  ! (272,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274550254, 113250000)  ! (274,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276141244, 113909010)  ! (276,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84600254, 117750000)  ! (84,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84600254, 113250000)  ! (84,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86191244, 117090990)  ! (86,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86850254, 115500000)  ! (86,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86191244, 113909010)  ! (86,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (83009264, 117090990)  ! (83,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82350254, 115500000)  ! (82,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (83009264, 113909010)  ! (83,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276850254, 115500000)  ! (276,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276191244, 117090990)  ! (276,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274600254, 117750000)  ! (274,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (273009264, 117090990)  ! (273,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272350254, 115500000)  ! (272,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (273009264, 113909010)  ! (273,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274600254, 113250000)  ! (274,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276191244, 113909010)  ! (276,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=5, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84550254, 117750000)  ! (84,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84550254, 113250000)  ! (84,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86141244, 117090990)  ! (86,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86800254, 115500000)  ! (86,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86141244, 113909010)  ! (86,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (82959264, 117090990)  ! (82,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82300254, 115500000)  ! (82,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (82959264, 113909010)  ! (82,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276800254, 115500000)  ! (276,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276141244, 117090990)  ! (276,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274550254, 117750000)  ! (274,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (272959264, 117090990)  ! (272,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272300254, 115500000)  ! (272,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (272959264, 113909010)  ! (272,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274550254, 113250000)  ! (274,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276141244, 113909010)  ! (276,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84600254, 117750000)  ! (84,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84600254, 113250000)  ! (84,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86191244, 117090990)  ! (86,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86850254, 115500000)  ! (86,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86191244, 113909010)  ! (86,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (83009264, 117090990)  ! (83,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82350254, 115500000)  ! (82,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (83009264, 113909010)  ! (83,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276850254, 115500000)  ! (276,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276191244, 117090990)  ! (276,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274600254, 117750000)  ! (274,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (273009264, 117090990)  ! (273,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272350254, 115500000)  ! (272,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (273009264, 113909010)  ! (273,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274600254, 113250000)  ! (274,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276191244, 113909010)  ! (276,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=6, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84550254, 117750000)  ! (84,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84550254, 113250000)  ! (84,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86141244, 117090990)  ! (86,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86800254, 115500000)  ! (86,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86141244, 113909010)  ! (86,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (82959264, 117090990)  ! (82,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82300254, 115500000)  ! (82,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (82959264, 113909010)  ! (82,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276800254, 115500000)  ! (276,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276141244, 117090990)  ! (276,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274550254, 117750000)  ! (274,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (272959264, 117090990)  ! (272,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272300254, 115500000)  ! (272,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (272959264, 113909010)  ! (272,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274550254, 113250000)  ! (274,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276141244, 113909010)  ! (276,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84600254, 117750000)  ! (84,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84600254, 113250000)  ! (84,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86191244, 117090990)  ! (86,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86850254, 115500000)  ! (86,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86191244, 113909010)  ! (86,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (83009264, 117090990)  ! (83,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82350254, 115500000)  ! (82,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (83009264, 113909010)  ! (83,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276850254, 115500000)  ! (276,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276191244, 117090990)  ! (276,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274600254, 117750000)  ! (274,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (273009264, 117090990)  ! (273,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272350254, 115500000)  ! (272,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (273009264, 113909010)  ! (273,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274600254, 113250000)  ! (274,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276191244, 113909010)  ! (276,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=7, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 7
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84550254, 117750000)  ! (84,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84550254, 113250000)  ! (84,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86141244, 117090990)  ! (86,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86800254, 115500000)  ! (86,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86141244, 113909010)  ! (86,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (82959264, 117090990)  ! (82,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82300254, 115500000)  ! (82,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (82959264, 113909010)  ! (82,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276800254, 115500000)  ! (276,8mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276141244, 117090990)  ! (276,14mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274550254, 117750000)  ! (274,55mm, 117,75mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (272959264, 117090990)  ! (272,96mm, 117,09mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272300254, 115500000)  ! (272,3mm, 115,5mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (272959264, 113909010)  ! (272,96mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274550254, 113250000)  ! (274,55mm, 113,25mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276141244, 113909010)  ! (276,14mm, 113,91mm)
+..CLEARANCE 100000  ! 0,1mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,1mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....NAME "Round 0.7"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (84600254, 117750000)  ! (84,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 117750000)  ! (85mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (84600254, 113250000)  ! (84,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (85000000, 113250000)  ! (85mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (86191244, 117090990)  ! (86,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 117090990)  ! (86,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (86850254, 115500000)  ! (86,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (87250000, 115500000)  ! (87,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (86191244, 113909010)  ! (86,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (86590990, 113909010)  ! (86,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (83009264, 117090990)  ! (83,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 117090990)  ! (83,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (82350254, 115500000)  ! (82,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (82750000, 115500000)  ! (82,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (83009264, 113909010)  ! (83,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X4"
+.....XY (85000000, 115500000)  ! (85mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+.....XY (83409010, 113909010)  ! (83,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (276850254, 115500000)  ! (276,85mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (277250000, 115500000)  ! (277,25mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (276191244, 117090990)  ! (276,19mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 117090990)  ! (276,59mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (274600254, 117750000)  ! (274,6mm, 117,75mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 117750000)  ! (275mm, 117,75mm)
+.PROXIMITY
+..VIO_XY (273009264, 117090990)  ! (273,01mm, 117,09mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 117090990)  ! (273,41mm, 117,09mm)
+.PROXIMITY
+..VIO_XY (272350254, 115500000)  ! (272,35mm, 115,5mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (272750000, 115500000)  ! (272,75mm, 115,5mm)
+.PROXIMITY
+..VIO_XY (273009264, 113909010)  ! (273,01mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (273409010, 113909010)  ! (273,41mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (274600254, 113250000)  ! (274,6mm, 113,25mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (275000000, 113250000)  ! (275mm, 113,25mm)
+.PROXIMITY
+..VIO_XY (276191244, 113909010)  ! (276,19mm, 113,91mm)
+..CLEARANCE 200000  ! 0,2mm
+!..CLEARANCE_STRING "NetClass Pad-To-Pad : Scheme=(Minimum), Layer=8, NetName1=GND, NetName2=(Net0), Clearance=0,2mm   "
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....LYR 8
+.....NET "GND"
+.....NETCLASS "nc_power"
+.....NAME "Round 6"
+.....REF_DES "X5"
+.....XY (275000000, 115500000)  ! (275mm, 115,5mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+.....XY (276590990, 113909010)  ! (276,59mm, 113,91mm)
+.PROXIMITY
+..VIO_XY (306999995, 192850254)  ! (307mm, 192,85mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307000000, 202000000)  ! (307mm, 202mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (279210000, 192850000)  ! (279,21mm, 192,85mm)
+.....HGT 25910000
+.....UNDER_HGT 0
+.....REF_DES "XP1"
+.PROXIMITY
+..VIO_XY (306999995, 192536254)  ! (307mm, 192,54mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307000000, 202000000)  ! (307mm, 202mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (278866000, 192536000)  ! (278,87mm, 192,54mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "XP1"
+.PROXIMITY
+..VIO_XY (307799995, 40152254)  ! (307,8mm, 40,15mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307800000, 79700000)  ! (307,8mm, 79,7mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (296156000, 40152000)  ! (296,16mm, 40,15mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "XP2"
+.PROXIMITY
+..VIO_XY (307799995, 40650254)  ! (307,8mm, 40,65mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307800000, 79700000)  ! (307,8mm, 79,7mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (315460000, 40650000)  ! (315,46mm, 40,65mm)
+.....HGT 9440000
+.....UNDER_HGT 0
+.....REF_DES "XP2"
+.PROXIMITY
+..VIO_XY (309999995, 218380254)  ! (310mm, 218,38mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (310000000, 231000000)  ! (310mm, 231mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (293830000, 218380000)  ! (293,83mm, 218,38mm)
+.....HGT 11000000
+.....UNDER_HGT 0
+.....REF_DES "X9"
+.PROXIMITY
+..VIO_XY (309999995, 218180254)  ! (310mm, 218,18mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (310000000, 231000000)  ! (310mm, 231mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (293640000, 218180000)  ! (293,64mm, 218,18mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "X9"

@@ -1,0 +1,36 @@
+
+Schematic unused pins from : Packager  30-May-2023  14:28
+
+------------------------------------------------------------------------
+            Part/Reference             |          Unused pins
+                                       |  (G) - Gate, (P) - Partial Gate
+------------------------------------------------------------------------
+ Part APT1608CGCK                      |
+ Part AP63356DV-7                      |
+ Part CRCW12060000Z0EAHP               |
+ Part CR0402-FX-1002-G                 |
+ Part CR0402-FX-3162-G                 |
+ Part CR0402-JW-000-G                  |
+ Part CR0402-JW-472-G                  |
+ Part CR0402-JW-511-G                  |
+ Part C3225X7R1E106K250AC              |
+ Part DS1021-2*10SF11-B                |
+  XP2                                  | (P)  17 19
+  XP3                                  | (P)  17 19
+  XP4                                  | (P)  14 15 17 18
+ Part GRM21BR60J226ME39L               |
+ Part GRM155R61H104KE19                |
+ Part GRM219R61A226MEA0D               |
+ Part GRM1555C1E270JA01                |
+ Part LQH32PN4R7NN0                    |
+ Part NTJD4001NT1G                     |
+ Part PCA9535APW,118                   |
+ Part PCA9548APW,118                   |
+ Part PCIe-8x_edge-finger              |
+  X3                                   | (P)  A5 A6 A7 A8
+  X3                                   | (P)  B9
+ Part SRP4030FA-3R3M                   |
+ Part TestPin                          |
+ Part 24FC64-I/SN                      |
+ Part 60R32MH_8via                     |
+ Part 0760465003                       |

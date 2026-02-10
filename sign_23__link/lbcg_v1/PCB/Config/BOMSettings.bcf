@@ -1,0 +1,90 @@
+.FILETYPE BOM_SETTINGS
+.VERSION "EE2007.1"
+.CREATOR "Mentor Graphics Corporation"
+.DATE "Monday, April 03, 2023 12:22 PM"
+
+.BOMFileName "U:\\git\\xped-sys-lbcg\\xped-sys-lbcg-v1\\PCB\\Output\\BOM\\xped-sys-lbcg-v1.bom"
+
+.EPComponents No
+
+.PartNumber Yes
+..ItemNumber "ITEM_NUMBER" 
+...Selected Yes
+..PartName "COMPANY PART NO" 
+...Selected Yes
+..Geometry "GEOMETRY" 
+...Selected Yes
+..Count "COUNT" 
+...Selected Yes
+..Description "DESCRIPTION" 
+...Selected Yes
+..ReferenceName "REFERENCE NAME" 
+...Selected Yes
+..Comment "COMMENT" 
+...Selected Yes
+
+.ReferenceDesignator Yes
+..ItemNumber "ITEM_NUMBER" 
+...Selected Yes
+..PartName "COMPANY PART NO" 
+...Selected Yes
+..Geometry "GEOMETRY" 
+...Selected Yes
+..Description "DESCRIPTION" 
+...Selected Yes
+..ReferenceName "REFERENCE NAME" 
+...Selected Yes
+..Comment "COMMENT" 
+...Selected Yes
+
+.Properties 20
+..Prop "CHECKED" 
+...Selected No
+..Prop "COLOR LED" 
+...Selected No
+..Prop "Component Layer" 
+...Selected No
+..Prop "CURRENT" 
+...Selected No
+..Prop "DCR" 
+...Selected No
+..Prop "Desc" 
+...Selected No
+..Prop "GRNAIM" 
+...Selected No
+..Prop "ID_GR" 
+...Selected No
+..Prop "ID_SGR" 
+...Selected No
+..Prop "NAIM" 
+...Selected No
+..Prop "NOM" 
+...Selected No
+..Prop "NOMINAL" 
+...Selected No
+..Prop "Part List Exclude" 
+...Selected No
+..Prop "TIP" 
+...Selected No
+..Prop "TU" 
+...Selected No
+..Prop "Type" 
+...Selected No
+..Prop "Value" 
+...Selected No
+..Prop "Value1" 
+...Selected No
+..Prop "Value_GOST" 
+...Selected No
+..Prop "VOLTAGE" 
+...Selected No
+
+.AllComponents Yes
+.CommonComponents No
+.SelectVariant ""
+
+.AppendSuffix Yes
+
+.MechanicalCells Yes
+
+.UserProperties No

@@ -1,0 +1,27 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+RELOAD CELLS
+
+Job Directory:  C:\WDIR\xped-come-t7-baikal-m-v1\Project\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog24.txt
+
+Thu Mar 23 13:42:04 2023
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RELOAD CELLS  Thu Mar 23 13:42:04 2023  ---------------
+
+
+
+
+---------------    Thu Mar 23 13:42:04 2023  ---------------
+
+

@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                        11:30 AM Tuesday, August 22, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbxg_v1\PCB\lbxg_v1.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                        11:32 AM Tuesday, August 22, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbxg_v1\PCB\lbxg_v1.pcb
+

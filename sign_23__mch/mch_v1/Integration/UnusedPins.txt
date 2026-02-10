@@ -1,0 +1,140 @@
+
+Schematic unused pins from : Packager  3-Aug-2023  13:00
+
+------------------------------------------------------------------------
+            Part/Reference             |          Unused pins
+                                       |  (G) - Gate, (P) - Partial Gate
+------------------------------------------------------------------------
+ Part APT1608SRCPRV                    |
+ Part AP62600SJ-7                      |
+ Part BAT54C,215                       |
+ Part BLM15PD800SN1                    |
+ Part BLM21PG121SN1                    |
+ Part CR0402-FX-33R0-G                 |
+ Part CR0402-FX-1000-G                 |
+ Part CR0402-FX-1001-G                 |
+ Part CR0402-FX-1002-G                 |
+ Part CR0402-FX-2001-G                 |
+ Part CR0402-FX-2201-G                 |
+ Part CR0402-FX-2700-G                 |
+ Part CR0402-FX-3000-G                 |
+ Part CR0402-FX-4300-G                 |
+ Part CR0402-FX-4532-G                 |
+ Part CR0402-FX-4701-G                 |
+ Part CR0402-FX-6191-G                 |
+ Part CR0402-FX-6200-G                 |
+ Part CR0402-FX-6651-G                 |
+ Part CR0402-JW-000-G                  |
+ Part CR0603-JW-106-E                  |
+ Part ECS-250-12-33-AGN-TR3            |
+ Part GRM21BR60J226ME39L               |
+ Part GRM31CR61A476ME15L               |
+ Part GRM32ER71E226KE15L               |
+ Part GRM155R60J106ME47D               |
+ Part GRM155R61C103KA01                |
+ Part GRM155R70J105KA12                |
+ Part GRM155R71C104KA88                |
+ Part GRM188R61C225KAAD                |
+ Part GRM1555C1H150FZ01                |
+ Part HDT0001                          |
+  SB1                                  | (P)  3 2
+ Part IN-S63ASG                        |
+ Part IN-S63AS5A                       |
+ Part IN-S63AS5B                       |
+ Part IN-S63AS5Y                       |
+ Part IP101GR                          |
+  DD1                                  | (P)  1 3 15 16 7 6
+ Part LQH32PN4R7NN0                    |
+ Part NTJD4001NT1G                     |
+  VT10                                 | (G)  2 6 1
+ Part PCA9554PW                        |
+ Part PLS-10                           |
+  XP1                                  | (P)  4 10
+ Part SEAF-50-065-S-08-2-A-K-TR        |
+  XS2                                  | (P)  A3 A4 A5 A6 A7 A8 A11
+                                       |  A12 A13 A14 A15 A16 A21 A22
+                                       |  A25 A26 A29 A30 A33 A34 A37
+                                       |  A38
+  XS2                                  | (P)  B19 B20 B23 B24 B27 B28
+                                       |  B31 B32 B35 B36 B39 B40
+  XS2                                  | (P)  C9 C10 C15 C16 C17 C18
+                                       |  C23 C30 C31 C32 C33 C34 C35
+                                       |  C36 C37 C38 C39 C40
+  XS2                                  | (P)  D13 D14 D21 D22 D23 D26
+                                       |  D27 D30 D31 D32 D33 D34 D35
+                                       |  D36 D37 D38 D39 D40
+  XS2                                  | (P)  E35 E36 E37 E38 E39 E40
+  XS2                                  | (P)  F3 F4 F7 F8 F19 F20 F23
+                                       |  F24 F35 F36 F39 F40
+  XS2                                  | (P)  G1 G2 G5 G6
+  XS2                                  | (P)  H3 H4 H7 H8
+ Part SN74AXC8T245RJWR                 |
+  DD12                                 | (P)  8 9 14 13
+  DD13                                 | (P)  8 9 14 13
+  DD14                                 | (P)  8 9 14 13
+  DD15                                 | (P)  8 9 14 13
+  DD16                                 | (P)  8 9 14 13
+  DD17                                 | (P)  8 9 14 13
+  DD18                                 | (P)  8 9 14 13
+  DD19                                 | (P)  8 9 14 13
+ Part SRP5030T-1R2M                    |
+ Part STM32F439ZGT6                    |
+  DD7                                  | (P)  118 98 7 133 75 76 101
+                                       |  102 103 104 49 124
+ Part TestPin                          |
+ Part TPS7A8400ARGRR                   |
+  DD20                                 | (P)  10 7 6 5 11
+  DD21                                 | (P)  9 6 5 11
+  DD22                                 | (P)  10 9 7 5
+ Part uTCA_MCH1_edge_finger            |
+  X1                                   | (P)  6 8 11 12 14 15 35 36 38
+                                       |  39 44 45 47 48 50 51 53 54 56
+                                       |  59 60 62 63 65 66 68 69 71 74
+                                       |  75 77 78 80 81
+  X1                                   | (P)  169 168 167 166 165 139
+                                       |  138 136 135 133 132 103 102
+                                       |  100 99 97 96 94 93 91 90 88 87
+ Part U77-A461M-2081_with_4xUE76-A20-3000T |
+ Part VSC7425XJG-02                    |
+  DD2                                  | (P)  D19 AF4 AF3
+  DD2                                  | (G)  R26 W26 W24 V25 V23 V26
+                                       |  V24 U25 U23 U26 U24 W23 T26
+                                       |  T25 T24 Y23 Y24 AA24 AA25 AB24
+                                       |  AA26 AE25 AC26 AC23 AB25 AB23
+                                       |  AC24 AB26 AD24 AC25 AD25 AD26
+                                       |  W25 Y26 AA23 Y25 R25
+  DD2                                  | (G)  AB4 AB3 AB2 AB1 AA4 AA3
+                                       |  AA2 AA1 Y4 Y3 Y2 Y1 W4 W3 W2
+                                       |  W1 V4 V3 V2 V1 U4 U3 U2 U1 T4
+                                       |  T3 T2 T1 R4 R3 R2 R1
+  DD2                                  | (P)  G23 H23 D14 D13 H4 G4
+                                       |  AE2 AD3 R24 R23 T23 AE8 AF8 P4
+                                       |  AE13 AF13 Y13 AA13 AA9 Y9 AF9
+                                       |  AE9 AA7 Y7 AF7 AE7 AE6 AF6 Y6
+                                       |  AA6 C19 C20 C21 C24 D3 D6 D7
+                                       |  D8 D9 D12 D15 D22 D23 D24 E3
+                                       |  E24 F3 F13 F14 F24 G14 H14 J14
+                                       |  J15 J16 J17 J18 J19 J8 J9 J10
+                                       |  J11 J12 J13 H13 G13 D10 C23
+                                       |  C22
+  DD2                                  | (P)  AE21 AF21 AE17 AF17 Y21
+                                       |  AA21 Y17 AA17
+  DD2                                  | (P)  L26 L25 M26 M25 N26 N25
+                                       |  P26 P25 G26 G25 H26 H25 J26
+                                       |  J25 K26 K25 C26 C25 D26 D25
+                                       |  E26 E25 F26 F25 A22 B22 A23
+                                       |  B23 A24 B24 A25 B25 A18 B18
+                                       |  A19 B19 A20 B20 A21 B21
+  DD2                                  | (P)  D1 D2 C1 C2 K1 K2 J1 J2
+                                       |  H1 H2 G1 G2 P1 P2 N1 N2 M1 M2
+                                       |  L1 L2
+ Part VSC8244XHG                       |
+  DD11                                 | (P)  L18 D18 K16
+  DD11                                 | (P)  H16 H17 H18 J17 J18 F17
+                                       |  F18 G16 G17 G18 A2 B2 C3 C4 C5
+                                       |  G3 F3 E3 D3 A1
+  DD11                                 | (G)  B1 C1 C2 C6 C7 C15 D1 D2
+                                       |  E1 E2 E15 F1 G1 G2 H1 H2 J1 J2
+                                       |  K1 L1 L2 M1 M2 N1 N2 P1 R1 R2
+                                       |  T1 T2 U1 U2 V1
+ Part 1206GC102KAT1A                   |

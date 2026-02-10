@@ -1,0 +1,26 @@
+; Version : LOCAL
+; Job     : C:\Work_project\KA_SFP\pads-ka-mod-8xs8sf-v2-1\PCB\pads-ka-mod-8xs8sf-v2-1.pcb
+; User    : VTRM-6:pmaerovskaya
+; Date    : Wed May 31 14:08:07 2023
+; Format  : 3.3 / Absolute / MM / Leading
+; Contents: Thru / Drill / Non-Plated
+M48
+METRIC,TZ
+FMAT,2
+ICI,OFF
+T08C1.8500
+%
+M71
+G90
+G93X0Y0
+T08
+X12125Y59150
+X26375
+X40625
+X54875
+X65875Y66650
+X51625
+X37375
+X23125
+T00
+M30

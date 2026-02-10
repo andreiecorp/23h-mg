@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                        11:34 AM Thursday, April 06, 2023
+                     Job Name: U:\git\Project\PCB\Board1.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                        11:41 AM Thursday, April 06, 2023
+                     Job Name: U:\git\Project\PCB\Board1.pcb
+

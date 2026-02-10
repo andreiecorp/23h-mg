@@ -1,0 +1,268 @@
+ ----------------------------
+|    Gerber Plotting Log     |
+|          Started           |
+|  Thu Aug 03 16:26:16 2023  |
+ ----------------------------
+
+
+Processing SoldermaskTop.gdo
+    Number of Apertures     = 44
+    Number of Moves         = 2356
+    Number of Draws         = 30
+    Number of Arcs          = 6
+    Number of Flashes       = 2352
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 3
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 48.4869 (IN)
+    Total Move Length       = 744.795 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing SoldermaskBottom.gdo
+    Number of Apertures     = 24
+    Number of Moves         = 1281
+    Number of Draws         = 30
+    Number of Arcs          = 6
+    Number of Flashes       = 1277
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 3
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 48.479 (IN)
+    Total Move Length       = 502.267 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing SolderPasteTop.gdo
+    Number of Apertures     = 31
+    Number of Moves         = 2250
+    Number of Draws         = 48
+    Number of Arcs          = 0
+    Number of Flashes       = 2238
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 12
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 1.73858 (IN)
+    Total Move Length       = 606.999 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing SolderPasteBottom.gdo
+    Number of Apertures     = 12
+    Number of Moves         = 1194
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 1194
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (IN)
+    Total Move Length       = 397.541 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing SilkscreenTop.gdo
+    Number of Apertures     = 6
+    Number of Moves         = 1498
+    Number of Draws         = 14036
+    Number of Arcs          = 108
+    Number of Flashes       = 1
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 2
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 131.03 (IN)
+    Total Move Length       = 1889.16 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing SilkscreenBottom.gdo
+    Number of Apertures     = 2
+    Number of Moves         = 1159
+    Number of Draws         = 8919
+    Number of Arcs          = 104
+    Number of Flashes       = 0
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 81.0481 (IN)
+    Total Move Length       = 1407.7 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing EtchLayer8Bottom.gdo
+    Number of Apertures     = 37
+    Number of Moves         = 4856
+    Number of Draws         = 3363
+    Number of Arcs          = 423
+    Number of Flashes       = 3577
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 25
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 215.137 (IN)
+    Total Move Length       = 2784.95 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing EtchLayer7.gdo
+    Number of Apertures     = 14
+    Number of Moves         = 2261
+    Number of Draws         = 2448
+    Number of Arcs          = 6142
+    Number of Flashes       = 2260
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 1
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 763.598 (IN)
+    Total Move Length       = 1586.02 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing EtchLayer6.gdo
+    Number of Apertures     = 19
+    Number of Moves         = 2454
+    Number of Draws         = 1263
+    Number of Arcs          = 460
+    Number of Flashes       = 2284
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 1
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 115.914 (IN)
+    Total Move Length       = 1758.12 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing EtchLayer5.gdo
+    Number of Apertures     = 14
+    Number of Moves         = 2268
+    Number of Draws         = 3776
+    Number of Arcs          = 9164
+    Number of Flashes       = 2260
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 8
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 649.005 (IN)
+    Total Move Length       = 1598.48 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing EtchLayer4.gdo
+    Number of Apertures     = 14
+    Number of Moves         = 2269
+    Number of Draws         = 3899
+    Number of Arcs          = 9315
+    Number of Flashes       = 2260
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 9
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 624.35 (IN)
+    Total Move Length       = 1598.21 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing EtchLayer3.gdo
+    Number of Apertures     = 17
+    Number of Moves         = 2367
+    Number of Draws         = 1086
+    Number of Arcs          = 0
+    Number of Flashes       = 2260
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 157.766 (IN)
+    Total Move Length       = 1773.48 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing EtchLayer2.gdo
+    Number of Apertures     = 14
+    Number of Moves         = 2261
+    Number of Draws         = 2448
+    Number of Arcs          = 6142
+    Number of Flashes       = 2260
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 1
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 763.598 (IN)
+    Total Move Length       = 1586.02 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing EtchLayer1Top.gdo
+    Number of Apertures     = 58
+    Number of Moves         = 6903
+    Number of Draws         = 4337
+    Number of Arcs          = 443
+    Number of Flashes       = 4649
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 62
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 165.065 (IN)
+    Total Move Length       = 3948.37 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing DrillDrawingThrough.gdo
+    Number of Apertures     = 1
+    Number of Moves         = 5427
+    Number of Draws         = 132385
+    Number of Arcs          = 0
+    Number of Flashes       = 0
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 1124.7 (IN)
+    Total Move Length       = 4018.88 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing Border.gdo
+    Number of Apertures     = 1
+    Number of Moves         = 1
+    Number of Draws         = 18
+    Number of Arcs          = 6
+    Number of Flashes       = 0
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 19.9672 (IN)
+    Total Move Length       = 2.70276 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+ ---------------------------
+|    Gerber Plotting Log     |
+|          Finished          |
+|  Thu Aug 03 16:26:20 2023  |
+ ----------------------------

@@ -1,0 +1,17 @@
+Missing Pins Log
+
+Date : 02:07:23 PM May 10, 2023
+
+During load of this design, cells within the design have been found missing pins or mounting holes
+compared to the cell as defined in the cell library.  In order to maintain data integrity, these cells need
+to be reset from the cell library and forward annotation needs to be run.  This process will cause any 
+layout cell edits to be lost for the cells listed below.
+
+
+
+"XS10" "Molex_1000147444" has 3 mounting hole(s) within Layout and 0 mounting holes(s) within the Cell Library.
+"XS11" "Molex_1000147444" has 3 mounting hole(s) within Layout and 0 mounting holes(s) within the Cell Library.
+"XS12" "Molex_1000147444" has 3 mounting hole(s) within Layout and 0 mounting holes(s) within the Cell Library.
+"XS7" "Molex_1000147444" has 3 mounting hole(s) within Layout and 0 mounting holes(s) within the Cell Library.
+"XS8" "Molex_1000147444" has 3 mounting hole(s) within Layout and 0 mounting holes(s) within the Cell Library.
+"XS9" "Molex_1000147444" has 3 mounting hole(s) within Layout and 0 mounting holes(s) within the Cell Library.

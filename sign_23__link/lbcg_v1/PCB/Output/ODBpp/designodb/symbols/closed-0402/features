@@ -1,0 +1,19 @@
+#
+#Units
+#
+U MM
+#
+#Layer features
+#
+S P 0
+OB 0.55 -0.1 I
+OS 0.3 -0.1
+OS 0.3 -0.3
+OS -0.3 -0.3
+OS -0.3 0.3
+OS 0.3 0.3
+OS 0.3 0.1
+OS 0.55 0.1
+OS 0.55 -0.1
+OE
+SE

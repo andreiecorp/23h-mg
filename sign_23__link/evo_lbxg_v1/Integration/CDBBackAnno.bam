@@ -1,0 +1,19 @@
+
+/* Sym: 000000000530C958  Path 1: main  Page 2: main(EC) */
+CHANGE 'main(EC)' 	INSTANCE
+  SELECT COMP $5I5752                 /* Reference Desig is R78 */
+    PARAM 'Part Name' = 'CR0402-JW' 
+    PARAM 'Value' = '10Kohms' 
+    PARAM 'Part Label' = 'CR0402' 
+    PARAM 'NOMINAL' = '10 кќм' 
+    PARAM 'NOM' = '10 кќм ±5%' 
+    PARAM 'NAIM' = '–езистор' 
+    PARAM 'ID_SGR' = '1' 
+    PARAM 'ID_GR' = 'R' 
+    PARAM 'GRNAIM' = '–езисторы' 
+    PARAM 'DESCRIPTION' = 'RES , 0402, 10kohms, ±5%, 1/16W' 
+    PARAM 'Value_GOST' = '10k' 
+    PARAM 'TU' = '"Bourns"' 
+    PARAM 'TIP' = 'CR0402-JW-103-G' 
+    PARAM 23 = DELETE                    /* Component Fix flag */
+    PARAM 15 = 'R78'         /* Reference Desig was (null) */

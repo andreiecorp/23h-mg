@@ -1,0 +1,28 @@
+=======================================================================
+PADS Professional Layout - Version 120.0.1767.5178
+=======================================================================
+
+RESET CELL
+
+Job Directory:  C:\Work_projects\CONTROL_PASS\CONTROL_PASS_v2.2\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog04.txt
+
+Mon Aug  8 19:27:15 2022
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RESET CELL  Mon Aug  8 19:27:15 2022  ---------------
+
+
+X1                              samtec_mec1-108-02-f-d-ra1-sl_edge-finger  samtec_mec1-108-02-f-d-ra1-sl_edge-finger
+
+
+---------------    Mon Aug  8 19:27:15 2022  ---------------
+
+

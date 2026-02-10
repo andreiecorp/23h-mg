@@ -1,0 +1,2727 @@
+
+;
+; The following is an extraction of the NetlistBackAnno.txt file limited
+; to those changes from the last forward annotation that involved changes
+; of reference designator regardless of pin or gate swap within the same part.
+; The exception being a local Common DataBase job which performs an implicit
+; forward annotation after every back annotation.
+; Changes could result from one or more runs of ECO/Renumber Ref Des
+; and/or one or more runs of Route/Swap/Gates and/or one or more runs of
+; Place/Automatic/Swap by Part Number.  If it is desired to document just
+; the changes from one or more runs of ECO/Renumber Ref Des, run Forward
+; Annotation to bring the schematic/netlist into sync with the board,
+; make the runs of ECO/Renumber Ref Des, and then run Back Annotation.
+; The first column represents the old reference designator.
+; The second represents the new reference designator using a tab as a separator
+; since references designators may have included spaces.  Leading spaces have
+; been added to reference designators in order to improve readability
+; NOTICE:
+;
+; 1. The file format is subject to change per product release.
+; 2. The information is valid until the user makes changes that require
+; back annotation.
+; 3. For more complete information on all changes the user should reference
+; the NetlistBackAnno.txt file.
+; 
+;  <Fwd Anno Ref><tab> <New Ref>
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:03 PM Friday, March 17, 2023
+         Job Name: U:\git\xped-100G\xped-CX-v1\xped-cx-v1\PCB\Board1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         09:45 AM Monday, March 20, 2023
+         Job Name: U:\git\xped-100G\xped-CX-v1\xped-cx-v1\PCB\Board1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         09:50 AM Monday, March 20, 2023
+         Job Name: U:\git\xped-100G\xped-CX-v1\xped-cx-v1\PCB\Board1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       04:48 PM Wednesday, March 22, 2023
+          Job Name: U:\git\xped-LBCG\xped-lbcg-v1\PCB\xped-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       06:11 PM Wednesday, March 22, 2023
+          Job Name: U:\git\xped-LBCG\xped-lbcg-v1\PCB\xped-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        03:10 PM Thursday, March 23, 2023
+          Job Name: U:\git\xped-LBCG\xped-lbcg-v1\PCB\xped-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        03:30 PM Thursday, March 23, 2023
+          Job Name: U:\git\xped-LBCG\xped-lbcg-v1\PCB\xped-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        03:34 PM Thursday, March 23, 2023
+          Job Name: U:\git\xped-LBCG\xped-lbcg-v1\PCB\xped-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        03:38 PM Thursday, March 23, 2023
+          Job Name: U:\git\xped-LBCG\xped-lbcg-v1\PCB\xped-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        05:52 PM Thursday, March 23, 2023
+          Job Name: U:\git\xped-LBCG\xped-lbcg-v1\PCB\xped-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:32 AM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:33 AM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:35 AM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:44 AM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:57 AM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         03:04 PM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         03:04 PM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         03:05 PM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         03:15 PM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         03:15 PM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         03:15 PM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         03:15 PM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:11 PM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:33 PM Friday, March 24, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:18 AM Monday, March 27, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:31 AM Monday, March 27, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:31 AM Monday, March 27, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:31 AM Monday, March 27, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:31 AM Monday, March 27, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:38 AM Monday, March 27, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:46 AM Monday, March 27, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         12:30 PM Monday, March 27, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         12:45 PM Monday, March 27, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:46 PM Monday, March 27, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         05:43 PM Monday, March 27, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        09:38 AM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:33 AM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:51 AM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:51 AM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:51 AM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:58 AM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:58 AM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:58 AM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:58 AM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:58 AM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:58 AM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:43 PM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:43 PM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:43 PM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        03:51 PM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        03:51 PM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        03:51 PM Tuesday, March 28, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       10:03 AM Wednesday, March 29, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       11:55 AM Wednesday, March 29, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       02:11 PM Wednesday, March 29, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       05:31 PM Wednesday, March 29, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       05:31 PM Wednesday, March 29, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:52 AM Thursday, March 30, 2023
+          Job Name: U:\git\xped-LBXG\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         09:23 AM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:04 AM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:04 AM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:09 AM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:12 AM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:14 AM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:21 AM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:24 AM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:27 AM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:51 AM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:22 AM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         12:58 PM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:23 PM Friday, March 31, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         09:37 AM Monday, April 03, 2023
+    Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+ XP1	 XP1_1
+ XP2	 XP1
+ XS5	 XS3
+ XS6	 XS4
+ XS9	 XS1
+ XS10	 XS2
+ XS11	 XS5
+ X1	 X2
+ X2	 X5
+ X3	 X6
+ X4	 X3
+ X5	 X7
+ X6	 X1
+ X7	 X4
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:40 PM Tuesday, May 23, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+ XP1	 XP1_1
+ XP2	 XP1
+ XS5	 XS3
+ XS6	 XS4
+ XS9	 XS1
+ XS10	 XS2
+ XS11	 XS5
+ X1	 X2
+ X2	 X5
+ X3	 X6
+ X4	 X3
+ X5	 X7
+ X6	 X1
+ X7	 X4
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:00 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:00 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:00 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:02 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:12 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:20 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:22 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:26 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:28 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:29 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:31 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:33 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:03 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:33 AM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        02:33 PM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        02:47 PM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        03:57 PM Wednesday, May 24, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         12:29 PM Thursday, May 25, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         12:29 PM Thursday, May 25, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         12:30 PM Thursday, May 25, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:17 PM Thursday, May 25, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:22 PM Thursday, May 25, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:57 PM Thursday, May 25, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          10:40 AM Friday, May 26, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          11:19 AM Friday, May 26, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          11:54 AM Friday, May 26, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          12:43 PM Friday, May 26, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          05:06 PM Friday, May 26, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          10:19 AM Monday, May 29, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          10:19 AM Monday, May 29, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          10:21 AM Monday, May 29, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          11:05 AM Monday, May 29, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          11:14 AM Monday, May 29, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          11:14 AM Monday, May 29, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          11:14 AM Monday, May 29, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                          02:16 PM Monday, May 29, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         09:54 AM Monday, June 05, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         09:54 AM Monday, June 05, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         09:54 AM Monday, June 05, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         09:59 AM Monday, June 05, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         10:46 AM Monday, June 05, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         12:25 PM Monday, June 05, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         06:23 PM Monday, June 05, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:43 AM Tuesday, June 06, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:43 AM Tuesday, June 06, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:43 AM Tuesday, June 06, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:59 AM Tuesday, June 06, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:59 AM Tuesday, June 06, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:59 AM Tuesday, June 06, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         12:51 PM Tuesday, June 06, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:31 PM Tuesday, June 06, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:36 PM Tuesday, June 06, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:36 PM Tuesday, June 06, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:05 PM Friday, June 09, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:36 PM Friday, June 09, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         05:27 PM Friday, June 09, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         05:27 PM Friday, June 09, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         11:14 AM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         01:07 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:33 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:37 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:37 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:37 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:41 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:41 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         02:41 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         03:07 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         03:08 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         03:50 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         05:40 PM Tuesday, June 13, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:56 PM Wednesday, June 14, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:46 PM Thursday, June 15, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:46 PM Thursday, June 15, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:46 PM Thursday, June 15, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        02:44 PM Thursday, June 15, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        04:53 PM Thursday, June 15, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        05:11 PM Thursday, June 15, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        05:24 PM Thursday, June 15, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        05:32 PM Thursday, June 15, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         09:35 AM Friday, June 16, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         03:42 PM Friday, June 16, 2023
+         Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        02:08 PM Thursday, July 06, 2023
+     Job Name: U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        02:08 PM Thursday, July 06, 2023
+     Job Name: U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        02:08 PM Thursday, July 06, 2023
+     Job Name: U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        02:11 PM Thursday, July 06, 2023
+     Job Name: U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        05:21 PM Thursday, July 06, 2023
+     Job Name: U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:00 PM Monday, July 10, 2023
+     Job Name: U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:07 PM Monday, July 10, 2023
+     Job Name: U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:08 PM Monday, July 10, 2023
+     Job Name: U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:13 PM Monday, July 10, 2023
+     Job Name: U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:15 PM Monday, July 10, 2023
+     Job Name: U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:29 PM Monday, July 10, 2023
+     Job Name: U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\xped-sys-lbcg-v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:41 PM Friday, July 28, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         04:57 PM Friday, July 28, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                         07:09 PM Monday, July 31, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:37 AM Tuesday, August 01, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:20 AM Tuesday, August 01, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:20 AM Tuesday, August 01, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:20 AM Tuesday, August 01, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:37 PM Tuesday, August 01, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       12:24 PM Wednesday, August 02, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       01:21 PM Wednesday, August 02, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       01:22 PM Wednesday, August 02, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        04:32 PM Friday, August 04, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        05:08 PM Friday, August 04, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        05:08 PM Friday, August 04, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+;------------------------------- --------------------------------
+; STARTING AN EXPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        05:08 PM Friday, August 04, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        05:23 PM Friday, August 04, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        05:50 PM Friday, August 04, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        05:52 PM Friday, August 04, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:52 AM Monday, August 14, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:38 PM Monday, August 14, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:55 PM Monday, August 14, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        02:31 PM Monday, August 14, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        04:41 PM Monday, August 14, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        09:33 AM Tuesday, August 15, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        09:38 AM Tuesday, August 15, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        10:47 AM Tuesday, August 15, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:11 AM Tuesday, August 15, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:13 AM Tuesday, August 15, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:21 AM Tuesday, August 15, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:32 AM Tuesday, August 15, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        11:44 AM Tuesday, August 15, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:02 PM Tuesday, August 15, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:33 PM Tuesday, August 15, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       02:59 PM Wednesday, August 16, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       03:19 PM Wednesday, August 16, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       03:23 PM Wednesday, August 16, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:12 PM Friday, August 25, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:31 PM Friday, August 25, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:34 PM Friday, August 25, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:49 PM Friday, August 25, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        12:57 PM Friday, August 25, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                        01:35 PM Friday, August 25, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------
+
+                      Renumbered Reference Designator List
+                      ------------------------------------
+
+                       11:14 AM Friday, September 01, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+;------------------------------- --------------------------------
+; STARTING AN IMPLICIT FORWARD ANNOTATION
+;------------------------------- --------------------------------

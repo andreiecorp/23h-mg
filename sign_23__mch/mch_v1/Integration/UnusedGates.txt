@@ -1,0 +1,10 @@
+Unused gates that are not in schematic from : Packager  3-Aug-2023  13:00
+BEGIN_PART_NUM NTJD4001NT1G
+BEGIN_REF VT10
+BEGIN_GATE
+PIN 2
+PIN 6
+PIN 1
+END_GATE
+END_REF
+END_PART_NUM

@@ -1,0 +1,5624 @@
+.FILETYPE DRCFILE
+.VERSION "EE2007.4"
+.DATE "August 22, 2023"
+.TIME "10:42:49"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 1
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 2
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 3
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:29 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 4
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 5
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 6
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 7
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 7
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 117750000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (85000000, 113250000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (87250000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (86590990, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (82750000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (83409010, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276800254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (277250000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 117750000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 117750000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 117090990)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272300254, 115500000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (272750000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272959264, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (273409010, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274550254, 113250000)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (275000000, 113250000)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276141244, 113909010)
+..CLEARANCE 100000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....XY (276590990, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NAME "Round 0.7"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 117750000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (84600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (85000000, 113250000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (87250000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (86191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (86590990, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (82350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (82750000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (83009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (85000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X4"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (83409010, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X4"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276850254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (277250000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 117750000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 117750000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 117090990)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 117090990)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (272350254, 115500000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (272750000, 115500000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (273009264, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (273409010, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (274600254, 113250000)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (275000000, 113250000)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (276191244, 113909010)
+..CLEARANCE 200000
+..OBJECT_1
+...OBJECT
+....PAD PART
+.....XY (275000000, 115500000)
+.....LYR 8
+.....NET "GND"
+.....NAME "Round 6"
+.....NETCLASS "nc_power"
+.....REF_DES "X5"
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....XY (276590990, 113909010)
+.....LYR 8
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "X5"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (306999995, 192850254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307000000, 202000000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (279210000, 192850000)
+.....SIDE TOP
+.....HGT 25910000
+.....UNDER_HGT 0
+.....REF_DES "XP1"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (306999995, 192536254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307000000, 202000000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (278866000, 192536000)
+.....SIDE TOP
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "XP1"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (307799995, 40152254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307800000, 79700000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (296156000, 40152000)
+.....SIDE TOP
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "XP2"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (307799995, 40650254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (307800000, 79700000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (315460000, 40650000)
+.....SIDE TOP
+.....HGT 9440000
+.....UNDER_HGT 0
+.....REF_DES "XP2"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (309999995, 218380254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (310000000, 231000000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (293830000, 218380000)
+.....SIDE TOP
+.....HGT 11000000
+.....UNDER_HGT 0
+.....REF_DES "X9"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (309999995, 218180254)
+..CLEARANCE 0
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (310000000, 231000000)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....XY (293640000, 218180000)
+.....SIDE TOP
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "X9"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 09:30 AM Monday, August 21, 2023"
+.PROXIMITY
+..VIO_XY (45900787, 91246512)
+..CLEARANCE 600000
+..OBJECT_1
+...OBJECT
+....TRACE REGULAR
+.....XY (47625000, 91860000)
+.....LYR 3
+.....NET "SFP_08_TX_DIS"
+.....WDT 150000
+.....NETCLASS "(Default)"
+..OBJECT_2
+...OBJECT
+....TRACE DIFF_PAIR
+.....XY (45895735, 90700735)
+.....LYR 3
+.....NET "SFP_08_TX_P"
+.....WDT 120000
+.....NETCLASS "nc_z100"
+..ACCEPT_USERDATE "eipatova@PC-0060 - 10:41 AM Tuesday, August 22, 2023"

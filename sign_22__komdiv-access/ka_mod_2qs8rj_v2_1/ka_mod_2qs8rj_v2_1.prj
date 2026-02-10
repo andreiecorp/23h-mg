@@ -1,0 +1,82 @@
+SECTION DesignInfo
+LIST HdlSearchPaths
+ENDLIST
+KEY BorderSymbols "./borders.ini"
+KEY Bus_Contents "./busconts.ini"
+KEY CentralLibrary "C:\Work_project\KA_SFP\komdiv-pads-library\lib_sig_pads28\Lib_Sig.lmc"
+KEY DBCFile "C:\Work_project\KA_SFP\komdiv-pads-library\lib_sig_pads28\Lib_Sig.dbc"
+KEY DummyValueForArithmeticTesting "0"
+KEY DxD_Version "PADSProVX.2.8"
+KEY FrontEndSnapshot "DxD"
+KEY HandlePipedPartNumbers "FALSE"
+KEY Mode "PE_BASE"
+KEY PinComponents "./speccomp.ini"
+KEY PartListerCfg "PartsListerDefaults"
+KEY NumberingType "INDEPTH"
+KEY OrderFileName ".\"
+KEY HdlUtilsConfigFile "hdlutils.ini"
+KEY SheetsEditMode "1"
+ENDSECTION
+SECTION FlowSettings
+KEY CreateDxDCCZOnFA "1"
+KEY ExportExpCCZOnBA "1"
+KEY FlowType "DX"
+ENDSECTION
+SECTION ICXProInfo
+KEY HighSpeedPathsVersion "1"
+KEY IBISModelMgrDir "./HighSpeed/ICXPro/Model_Manager"
+KEY ICXProDir "./HighSpeed/ICXPro"
+KEY ICXProDir_old "./Highspeed/ICXPro"
+KEY PostLayoutExplorerDir "./HighSpeed/ICXPro/PostLayoutExplorer"
+KEY PostLayoutLineSim "./HighSpeed/HyperLynx/PostLayoutLineSim"
+KEY SimTemplatesDir "./HighSpeed/ICXPro/Simulation_Templates"
+KEY VerifyDir "./HighSpeed/ICXPro/Verify"
+KEY VerifyLogFilesDir "./HighSpeed/ICXPro/Verify/LogFiles"
+KEY VerifyResultsDir "./HighSpeed/ICXPro/Verify/DataBases"
+KEY VerifySandBoxDir "./HighSpeed/ICXPro/Verify"
+KEY VerifyWaveformsDir "./HighSpeed/ICXPro/Verify/Waveforms"
+ENDSECTION
+SECTION ProjectBackup
+KEY ConfigFile ".\ProjectBackup\ProjectBackup.cfg"
+ENDSECTION
+SECTION Template_Design
+KEY CADBackAnno "0"
+KEY ConfigType "PCB"
+KEY SchematicConflict "FE"
+KEY SchematicDesignBackAnno "0"
+KEY SchematicDesignStatus "0"
+KEY SearchPathScheme "(Default)"
+ENDSECTION
+SECTION iCDB
+LIST Designs
+VALUE "ka_mod_2qs8rj_v2_1"
+ENDLIST
+KEY DedicatedServerName ""
+KEY iCDBDir "database"
+ENDSECTION
+SECTION ka_mod_2qs8rj_v2_1
+KEY AllowAlpha "0"
+KEY CADBackAnno "0"
+KEY ConfigType "PCB"
+KEY DisableBackAnnoChanges "0"
+KEY DisableECOChanges "0"
+KEY FanoutSinglePinNets "0"
+KEY FwdAnnoCleanBuildFlag "1"
+KEY FwdAnnoExtractFlag "0"
+KEY FwdAnnoRebuildFlag "0"
+KEY FwdAnnoRemoveHangers "1"
+KEY FwdAnnoRemoveTraces "1"
+KEY FwdAnnoReplaceFlag "0"
+KEY FwdAnnoSchematicRefDesChanges "1"
+KEY LayoutTemplate "8 Layer Template"
+KEY PCBDesignPath "./PCB\ka_mod_2qs8rj_v2_1.pcb"
+KEY PCBForwardAnno "0"
+KEY RootBlock "main"
+KEY SchematicConflict "FE"
+KEY SchematicDesignBackAnno "0"
+KEY SchematicDesignStatus "0"
+KEY SearchPathScheme "(Default)"
+KEY UnusedPartsFlag "1"
+KEY UpdateJobPrefsDB "CAD"
+KEY VMMode "Physical"
+ENDSECTION

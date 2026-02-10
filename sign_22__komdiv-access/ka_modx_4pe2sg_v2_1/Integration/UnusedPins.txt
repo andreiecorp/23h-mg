@@ -1,0 +1,72 @@
+
+Schematic unused pins from : Packager  29-May-2023  11:45
+
+------------------------------------------------------------------------
+            Part/Reference             |          Unused pins
+                                       |  (G) - Gate, (P) - Partial Gate
+------------------------------------------------------------------------
+ Part ABM8-25.000MHZ-B2-T              |
+ Part APT1608CGCK                      |
+ Part APT1608SRCPRV                    |
+ Part BLM18PG121SN1                    |
+ Part BLM18PG181SN1                    |
+ Part BLM31PG601SN1                    |
+ Part CR0402-FX-1001-G                 |
+ Part CR0402-FX-1202-G                 |
+ Part CR0402-FX-4991-G                 |
+ Part CR0402-JW-000-G                  |
+ Part CR0402-JW-100-G                  |
+ Part CR0402-JW-102-G                  |
+ Part CR0402-JW-103-G                  |
+ Part CR0402-JW-203-G                  |
+ Part CR0402-JW-330-G                  |
+ Part CR0402-JW-511-G                  |
+ Part C3225X7R1E106K250AC              |
+ Part DSX321G-8MHZ                     |
+ Part DS80PCI402SQ/NOPB                |
+ Part FC-135-32.7680KA-AG0             |
+ Part FT2232HQ-REEL                    |
+  DD1                                  | (P)  19 21 22 23 24 26 27 28
+                                       |  32 33 34 41 43 44 45 46 48 52
+                                       |  53 57 58 59 60 63 62 61 36
+ Part GJM1555C1H4R7WB01                |
+ Part GJM1555C1H180JB01D               |
+ Part GRM152R60J224ME19                |
+ Part GRM155R60J105KE19                |
+ Part GRM155R61H104KE19                |
+ Part GRM155R71H103KA88                |
+ Part GRM188R60J106ME47                |
+ Part GRM188R61E224KA88                |
+ Part GRM1555C1H150FZ01                |
+ Part NUP2114UPXV5T1G                  |
+  VD1                                  | (P)  3
+  VD2                                  | (P)  3
+ Part PCIe-8x_edge-finger              |
+  X3                                   | (P)  A2 A3
+  X3                                   | (P)  B1 B2 B3
+ Part PLS-10                           |
+  XP3                                  | (P)  3 4 10
+ Part STM32F103VET6TR                  |
+  DD2                                  | (P)  39 41 43 45 81 82 83 84
+                                       |  85 86 87 88 55 57 59 15 17 33
+                                       |  63 65 78 79 7 35 37 89 91 51
+                                       |  53 25 29 31 67 77
+ Part TestPin                          |
+ Part 1-1825027-1                      |
+ Part 7M-12.000MAAJ-T                  |
+ Part 60R32MH_8via                     |
+ Part 88E1512-A0-NNP2C000              |
+  DD4                                  | (P)  53 56 55 54 51 50 46 43
+                                       |  48 47 45 44 31 32 9 29
+  DD5                                  | (P)  53 56 55 54 51 50 46 43
+                                       |  48 47 45 44 31 32 9 29
+ Part 5151064F                         |
+  X4                                   | (G)  1 2
+ Part 0745400401                       |
+ Part 0755860010                       |
+  XS1                                  | (P)  A14 A15 A17 A19
+  XS1                                  | (P)  B14 B15 B16 B17 B18 B19
+ Part 7497110616                       |
+  XS3                                  | (P)  B5 B6 B8 B9
+  XS3                                  | (P)  C5 C6 C8 C9
+ Part 7499151120                       |

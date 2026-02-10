@@ -1,0 +1,192 @@
+[2023.08.02 10:26:38] [0000m.00s.008ms] [0] WELCOME
+[2023.08.02 10:26:38] [0000m.00s.008ms] [1] iCDB Server ver.2.208, 5rMF46BATRyLeSytL5vq7A, build:17676445 created 2020-12-09 20:38:56, sources stamp:5rMF46BATRyLeSytL5vq7A
+[2023.08.02 10:26:38] [0000m.00s.009ms] [1] Copyright Siemens 2020\r\n\r\nTHIS WORK CONTAINS TRADE SECRET AND CONFIDENTIAL\r\nINFORMATION WHICH ARE THE PROPERTY OF MENTOR\r\nGRAPHICS CORPORATION OR ITS LICENSORS AND IS\r\nSUBJECT TO LICENSE TERMS.
+[2023.08.02 10:26:38] [0000m.00s.009ms] [1] Base flow version [VX.2.8]
+[2023.08.02 10:26:38] [0000m.00s.009ms] [1] Install Id [2255194], Flow Id [X-ENTP VX.2.8], Full Flow Name [Xpedition Enterprise X-ENTP VX.2.8], Exact Access Date [2020/10/01]
+[2023.08.02 10:26:38] [0000m.00s.009ms] [1] UPDATE Install Info, Install Id [2286898], UPDATE Name [Xpedition Enterprise X-ENTP VX.2.8 - Update 2]
+[2023.08.02 10:26:38] [0000m.00s.012ms] [1] Machine [VTRM-6]  IP [10.210.26.88,127.0.0.1,192.168.56.1]  User [pmaerovskaya]  PID [9504]
+[2023.08.02 10:26:38] [0000m.00s.012ms] [1] Operating system [Microsoft Windows 10 Business Edition, 64-bit (build 19045)]
+[2023.08.02 10:26:38] [0000m.00s.012ms] [1] Current working dir [C:\Work_project\comex_mb_v1\comex_mb_v1]
+[2023.08.02 10:26:38] [0000m.00s.012ms] [1] PATH [C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\jre\default\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win32\lib;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;C:\Program Files (x86)\HP\IdrsOCR_15.3.1129.0\;C:\Users\pmayarkovskaya\AppData\Local\Microsoft\WindowsApps;C:\Users\pmayarkovskaya\AppData\Local\Programs\Git\cmd]
+[2023.08.02 10:26:38] [0000m.00s.012ms] [1] SDD_HOME [C:\MentorGraphics\EEVX.2.8\SDD_HOME] on file system [NTFS]
+[2023.08.02 10:26:38] [0000m.00s.012ms] [1] SDD_PLATFORM [win64]
+[2023.08.02 10:26:38] [0000m.00s.012ms] [1] WDIR [C:\WDIR\EEVX.2.8;C:\MentorGraphics\EEVX.2.8\SDD_HOME\standard;]
+[2023.08.02 10:26:38] [0000m.00s.012ms] [1] Local iCDB working dir [C:\WDIR\EEVX.2.8\iCDB] on file system [NTFS]
+[2023.08.02 10:26:38] [0000m.00s.013ms] [2] S: Loading config files
+[2023.08.02 10:26:38] [0000m.00s.016ms] [1] Config file [C:\Work_project\comex_mb_v1\comex_mb_v1\database\cdbsvr\Server.cfg] not found
+[2023.08.02 10:26:38] [0000m.00s.017ms] [3] S: Config loaded
+[2023.08.02 10:26:38] [0000m.00s.020ms] [0] S: Project path [C:\Work_project\comex_mb_v1\comex_mb_v1\database] on file system [NTFS]
+[2023.08.02 10:26:38] [0000m.00s.020ms] [0] S: Project local path [W:\comex_mb_v1\comex_mb_v1\database] on file system [NTFS]
+[2023.08.02 10:26:38] [0000m.00s.020ms] [0] S: Project file (.prj) path [C:\Work_project\comex_mb_v1\comex_mb_v1\comex_mb_v1.prj] on file system [NTFS]
+[2023.08.02 10:26:38] [0000m.00s.021ms] [0] S: Project file (.prj) local path [W:\comex_mb_v1\comex_mb_v1\comex_mb_v1.prj] on file system [NTFS]
+[2023.08.02 10:26:38] [0000m.00s.021ms] [1] S: WARNING: Database auto-repair support DISABLED
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] S: Single-user mode (auto)
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] S: Event polling mode autodetection
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] S: Started up automatically by iCDB Client: VTRM-6:pmaerovskaya:12540
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] S: Auto close mode
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] S: Database ID [b413-ca4a-b519-4007-afcf-8c40-0df8-c460-5c19-0554-0cac-69e8]
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] PathTranslator: BEGIN dumping
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] PathTranslator: Local -> global path prefix list
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] PathTranslator: [Z:\] -> [\\10.210.25.244\files$\]
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] PathTranslator: [L:\] -> [C:\Work]
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] PathTranslator: [W:\] -> [C:\Work_project]
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] PathTranslator: Global -> local path prefix list
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] PathTranslator: [\\10.210.25.244\files$\] -> [Z:\]
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] PathTranslator: [C:\Work_project] -> [W:\]
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] PathTranslator: [C:\Work] -> [L:\]
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] PathTranslator: END dumping
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] S: START
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] S: Server startup lock file created
+[2023.08.02 10:26:38] [0000m.00s.022ms] [0] S: Listening for client connections on port [10000]
+[2023.08.02 10:26:38] [0000m.00s.023ms] [0] S: Server network ID [VTRM-6:10.210.26.88,192.168.56.1,VTRM-6,VTRM-6.signaltek.lan:10000]
+[2023.08.02 10:26:38] [0000m.00s.023ms] [0] S: Server GUID [75fc-1662-480f-ebb4-e250-ac44-350a-c460-1328-0554-0cac-69e8]
+[2023.08.02 10:26:38] [0000m.00s.023ms] [0] S: Project GUID [b413-ca4a-b519-4007-afcf-8c40-0df8-c460-5c19-0554-0cac-69e8]
+[2023.08.02 10:26:38] [0000m.00s.023ms] [0] S: Wrote data to server address file
+[2023.08.02 10:26:38] [0000m.00s.023ms] [0] S: Server startup lock file removed
+[2023.08.02 10:26:38] [0000m.00s.023ms] [1] ProjectBackupManager: Setting project file (.prj) path: [W:\comex_mb_v1\comex_mb_v1\comex_mb_v1.prj]
+[2023.08.02 10:26:38] [0000m.00s.154ms] [0] S: Plugins loaded: [PIM] [ENetGen70] 
+[2023.08.02 10:26:38] [0000m.00s.154ms] [1] ServerToolkit: INFO: Plugin not found in SDD_ICDB_BIN [C:\MentorGraphics\EEVX.2.8\SDD_HOME\iCDB\win64\bin]
+[2023.08.02 10:26:38] [0000m.00s.154ms] [1] ServerToolkit: INFO: Plugin not found in SDD_COMMON_BIN [C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin]
+[2023.08.02 10:26:38] [0000m.00s.154ms] [1] ServerToolkit: INFO: Plugin not found in PATH
+[2023.08.02 10:26:38] [0000m.00s.155ms] [1] ServerToolkit: INFO: Plugin not found in CWD
+[2023.08.02 10:26:38] [0000m.00s.155ms] [1] ServerToolkit: INFO: returning just plugin exe name!
+[2023.08.02 10:26:38] [0000m.00s.155ms] [0] S: Local disc access time: 30 us
+[2023.08.02 10:26:38] [0000m.00s.155ms] [0] S: File server access time: 30 us
+[2023.08.02 10:26:38] [0000m.00s.159ms] [0] Single file [W:\comex_mb_v1\comex_mb_v1\database\icdb.dat] size [3713432 (3.5 MB)]
+[2023.08.02 10:26:38] [0000m.00s.159ms] [1] Single file [W:\comex_mb_v1\comex_mb_v1\database\icdb.dat] opened in read-write mode
+[2023.08.02 10:26:38] [0000m.00s.159ms] [0] SingleFile: [0000-0000-0000-0000] SFI header version check [1009] [1009]
+[2023.08.02 10:26:38] [0000m.00s.159ms] [0] Database GUARD OK: [3713432]
+[2023.08.02 10:26:38] [0000m.00s.160ms] [0] SingleFile: [0000-0000-0000-0000] SFI header version check [1009] [1009]
+[2023.08.02 10:26:38] [0000m.00s.160ms] [0] Database GUARD OK: [3713432]
+[2023.08.02 10:26:38] [0000m.00s.163ms] [0] SingleFile: [0000-0000-0000-0000] SFI header version check [1009] [1009]
+[2023.08.02 10:26:38] [0000m.00s.163ms] [0] Database GUARD OK: [3713432]
+[2023.08.02 10:26:38] [0000m.00s.163ms] [0] SingleFile: [0000-0000-0000-0000] SFI header version check [1009] [1009]
+[2023.08.02 10:26:38] [0000m.00s.163ms] [0] Database GUARD OK: [3713432]
+[2023.08.02 10:26:38] [0000m.00s.163ms] [0] SingleFile: [0000-0000-0000-0000] SFI header version check [1009] [1009]
+[2023.08.02 10:26:38] [0000m.00s.163ms] [0] Database GUARD OK: [3713432]
+[2023.08.02 10:26:38] [0000m.00s.163ms] [0] SingleFile: [3400-39e2-aa92-8069] SFI version check [1009] [1009]
+[2023.08.02 10:26:38] [0000m.00s.178ms] [0] SingleFile: [3400-39e2-aa92-8069] Database SFI header has been read in [14ms 784us]
+[2023.08.02 10:26:38] [0000m.00s.196ms] [0] iCDB Server PI: Server & plugin session [645]
+[2023.08.02 10:26:38] [0000m.00s.196ms] [0] iCDB Server PI: Opening database [W:\comex_mb_v1\comex_mb_v1\database]
+[2023.08.02 10:26:38] [0000m.00s.197ms] [0] iCDB Server PI: Database [W:\comex_mb_v1\comex_mb_v1\database] opened
+[2023.08.02 10:26:38] [0000m.00s.229ms] [0] iCDB Database: Checking existence of constraint definitions
+[2023.08.02 10:26:38] [0000m.00s.229ms] [0] iCDB Database: Checking constraint definitions version
+[2023.08.02 10:26:38] [0000m.00s.264ms] [1] iCDB Database: Constraint definitions version [ce_ee.cns=7.10.75;user.cns=9c39-2f92-4bb2-355a-0dae-8c46-dae8-c460-5f89-0554-0cac-69e8] up to date
+[2023.08.02 10:26:38] [0000m.00s.286ms] [0] iCDB Server PI: Initializing plugins
+[2023.08.02 10:26:38] [0000m.00s.287ms] [0] iCDB Server PI: Plugins initialized
+[2023.08.02 10:26:38] [0000m.00s.288ms] [0] S: iCDB database loaded
+[2023.08.02 10:26:38] [0000m.00s.290ms] [0] S: Starting threads
+[2023.08.02 10:26:38] [0000m.00s.290ms] [0] BT: Listening for broadcast messages on port [10000]
+[2023.08.02 10:26:38] [0000m.00s.290ms] [1] CMT: There are no clients - waiting [10 seconds]
+[2023.08.02 10:26:38] [0000m.00s.292ms] [0] IT: Session [646] for host [VTRM-6] user [pmaerovskaya] client type[0] clsvrPluginID[0] with process ID [12540] created
+[2023.08.02 10:26:38] [0000m.00s.293ms] [0] MWT: WindowProc: WM_NCCREATE
+[2023.08.02 10:26:38] [0000m.00s.313ms] [1] SC[646]: Registered sub-client [DxD] with ID [1] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.396ms] [1] CMT: There are [1] clients now: 646
+[2023.08.02 10:26:38] [0000m.00s.431ms] [1] SC[646]: Registered sub-client [TransactionRollbackSubClient] with ID [2] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.439ms] [1] SC[646]: Registered sub-client [SymbolEditor] with ID [3] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.442ms] [1] SC[646]: Registered sub-client [SelectionHolder] with ID [4] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.474ms] [1] SC[646]: Registered sub-client [EEVM_EEVM_10031984] with ID [5] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.474ms] [1] SC[646]: UnRegistered sub-client [EEVM_EEVM_10031984] with ID [5] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.476ms] [1] SC[646]: Registered sub-client [EEVM_EEVM_10031984] with ID [6] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.502ms] [1] SC[646]: UnRegistered sub-client [EEVM_EEVM_10031984] with ID [6] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.504ms] [1] SC[646]: Registered sub-client [EEVM_EEVM_321284176] with ID [7] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.505ms] [1] SC[646]: UnRegistered sub-client [EEVM_EEVM_321284176] with ID [7] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.507ms] [1] SC[646]: Registered sub-client [EEVM_EEVM_321284176] with ID [8] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.532ms] [1] SC[646]: UnRegistered sub-client [EEVM_EEVM_321284176] with ID [8] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.562ms] [1] SC[646]: Registered sub-client [Core::DesignListener-836790112-0] with ID [9] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.565ms] [1] SC[646]: Registered sub-client [BlockCacheDxD:836791312] with ID [10] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.567ms] [1] SC[646]: Registered sub-client [Core::NetFlatData-12964] with ID [11] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.574ms] [1] SC[646]: Registered sub-client [SystemDesignDll] with ID [12] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.581ms] [1] SC[646]: UnRegistered sub-client [SystemDesignDll] with ID [12] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:38] [0000m.00s.583ms] [1] SC[646]: Registered sub-client [SystemDesignDll] with ID [13] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:39] [0000m.01s.729ms] [1] SC[646]: Registered sub-client [DesignSearcher2] with ID [14] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:39] [0000m.01s.734ms] [1] SC[646]: Registered sub-client [HdlProject] with ID [15] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:39] [0000m.01s.748ms] [1] SC[646]: Registered sub-client [Navigator] with ID [16] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:39] [0000m.01s.762ms] [1] SC[646]: Registered sub-client [OutputWindow] with ID [17] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:39] [0000m.01s.765ms] [1] SC[646]: Registered sub-client [PlaceDevice] with ID [18] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:39] [0000m.01s.908ms] [1] SC[646]: Registered sub-client [FFSearch_RBHost] with ID [19] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:39] [0000m.01s.913ms] [1] SC[646]: Registered sub-client [LocalSymbolsDataProvider] with ID [20] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.104ms] [1] PrjBackupMgr: Successfully created Project Backup [W:\comex_mb_v1\comex_mb_v1\ProjectBackup\backups\2023-08-02 10.26.38 - auto.zip] with GUID [d4ae-5e0d-315c-dd46-e250-ac44-350a-c460-1869-0554-0cac-69e8]
+[2023.08.02 10:26:40] [0000m.02s.105ms] [0] PrjBackupEngine: Successfully created backup:  BackupGUID[d4ae-5e0d-315c-dd46-e250-ac44-350a-c460-1869-0554-0cac-69e8] CreationTime[Wednesday, August 02, 2023 07:26:38] Type[Autosave] Creator[iCDB Server (2023-08-02 10.26.38-9504)] ApplicationName[iCDB Server (2023-08-02 10.26.38-9504)] UserName[pmaerovskaya] MachineName[VTRM-6] Description[Autosave] FullFlowName[Xpedition Enterprise X-ENTP VX.2.8; Xpedition Enterprise X-ENTP VX.2.8 - Update 2] FlowId[EEVX.2.8] GBSInstallId[2255194; 2286898] GBSBuildId[17676445] IcdbVersion[3900] ReferenceLogFilePath[] BackupFilePath[W:\comex_mb_v1\comex_mb_v1\ProjectBackup\backups\2023-08-02 10.26.38 - auto.zip] BackupFileSize[43996600] Persistent[FALSE]
+[2023.08.02 10:26:40] [0000m.02s.460ms] [1] SC[646]: Registered sub-client [FFSSelListener] with ID [21] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.462ms] [1] SC[646]: Registered sub-client [SAE] with ID [22] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.465ms] [1] SC[646]: Registered sub-client [CCZAddin] with ID [23] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.467ms] [1] SC[646]: Registered sub-client [DxThumbnails] with ID [24] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.469ms] [1] SC[646]: Registered sub-client [MyParts] with ID [25] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.476ms] [1] SC[646]: Registered sub-client [PinsList] with ID [26] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.545ms] [1] SC[646]: Registered sub-client [toolboxes] with ID [27] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.573ms] [1] SC[646]: Registered sub-client [IBDInstanceDialog] with ID [28] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.576ms] [1] SC[646]: Registered sub-client [ProjectIntegrationIcdbCacheDxD:843452880] with ID [29] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.607ms] [1] SC[646]: Registered sub-client [SheetConnectorsCacheDxD:1690961200] with ID [30] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.622ms] [1] SC[646]: Registered sub-client [NetsNamesCollectorDxD:1690961200] with ID [31] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.642ms] [1] SC[646]: Registered sub-client [PartReplaceUtils] with ID [32] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.644ms] [1] SC[646]: Registered sub-client [PartReplaceUtilsSelectionListener] with ID [33] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.652ms] [1] SC[646]: Registered sub-client [xprob] with ID [34] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.714ms] [1] SC[646]: Registered sub-client [StartServerClient526c] with ID [35] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:40] [0000m.02s.715ms] [1] SC[646]: UnRegistered sub-client [StartServerClient526c] with ID [35] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:41] [0000m.03s.358ms] [1] SC[646]: Registered sub-client [SharedBlockDataProvider] with ID [36] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:41] [0000m.03s.360ms] [1] SC[646]: UnRegistered sub-client [SharedBlockDataProvider] with ID [36] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:41] [0000m.03s.362ms] [1] SC[646]: Registered sub-client [SharedBlockDataProvider] with ID [37] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:41] [0000m.03s.363ms] [1] SC[646]: UnRegistered sub-client [SharedBlockDataProvider] with ID [37] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:43] [0000m.05s.512ms] [1] SC[646]: Registered sub-client [ObjectHolder_927310768] with ID [38] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:43] [0000m.05s.515ms] [1] SC[646]: Registered sub-client [BlockCacheDxD:1128481296] with ID [39] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:43] [0000m.05s.517ms] [1] SC[646]: Registered sub-client [GlobalNetAliasUpdater_840477120] with ID [40] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:26:43] [0000m.05s.520ms] [1] SC[646]: Registered sub-client [IcdbNetProcessorSubClientDxD:884964320] with ID [41] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:27:13] [0000m.35s.145ms] [0] DFAMT: File server access time: 161 us
+[2023.08.02 10:41:10] [0014m.32s.931ms] [1] SC[646]: UnRegistered sub-client [SystemDesignDll] with ID [13] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.098ms] [1] SC[646]: UnRegistered sub-client [DesignSearcher2] with ID [14] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.151ms] [1] SC[646]: UnRegistered sub-client [GlobalNetAliasUpdater_840477120] with ID [40] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.151ms] [1] SC[646]: UnRegistered sub-client [BlockCacheDxD:1128481296] with ID [39] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.151ms] [1] SC[646]: UnRegistered sub-client [ObjectHolder_927310768] with ID [38] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.151ms] [1] SC[646]: UnRegistered sub-client [IcdbNetProcessorSubClientDxD:884964320] with ID [41] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.152ms] [1] SC[646]: UnRegistered sub-client [Navigator] with ID [16] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.153ms] [1] SC[646]: UnRegistered sub-client [FFSSelListener] with ID [21] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.180ms] [1] SC[646]: UnRegistered sub-client [LocalSymbolsDataProvider] with ID [20] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.216ms] [1] SC[646]: UnRegistered sub-client [FFSearch_RBHost] with ID [19] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.220ms] [1] SC[646]: UnRegistered sub-client [MyParts] with ID [25] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.222ms] [1] SC[646]: UnRegistered sub-client [toolboxes] with ID [27] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.241ms] [1] SC[646]: UnRegistered sub-client [SelectionHolder] with ID [4] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.241ms] [1] SC[646]: UnRegistered sub-client [PartReplaceUtils] with ID [32] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.241ms] [1] SC[646]: UnRegistered sub-client [PartReplaceUtilsSelectionListener] with ID [33] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.669ms] [1] SC[646]: UnRegistered sub-client [ProjectIntegrationIcdbCacheDxD:843452880] with ID [29] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.670ms] [1] SC[646]: UnRegistered sub-client [Core::NetFlatData-12964] with ID [11] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.670ms] [1] SC[646]: UnRegistered sub-client [BlockCacheDxD:836791312] with ID [10] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.671ms] [1] SC[646]: UnRegistered sub-client [Core::DesignListener-836790112-0] with ID [9] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.671ms] [1] SC[646]: UnRegistered sub-client [SheetConnectorsCacheDxD:1690961200] with ID [30] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.671ms] [1] SC[646]: UnRegistered sub-client [NetsNamesCollectorDxD:1690961200] with ID [31] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.674ms] [1] SC[646]: UnRegistered sub-client [TransactionRollbackSubClient] with ID [2] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.679ms] [1] SC[646]: UnRegistered sub-client [DxD] with ID [1] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.681ms] [1] SC[646]: UnRegistered sub-client [xprob] with ID [34] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.681ms] [1] SC[646]: UnRegistered sub-client [SymbolEditor] with ID [3] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.684ms] [1] SC[646]: UnRegistered sub-client [OutputWindow] with ID [17] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.689ms] [1] SC[646]: UnRegistered sub-client [SAE] with ID [22] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.690ms] [1] SC[646]: UnRegistered sub-client [CCZAddin] with ID [23] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:11] [0014m.33s.691ms] [1] SC[646]: UnRegistered sub-client [DxThumbnails] with ID [24] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:12] [0014m.34s.165ms] [1] SC[646]: UnRegistered sub-client [PinsList] with ID [26] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:12] [0014m.34s.208ms] [1] SC[646]: UnRegistered sub-client [PlaceDevice] with ID [18] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:12] [0014m.34s.229ms] [1] SC[646]: UnRegistered sub-client [IBDInstanceDialog] with ID [28] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:12] [0014m.34s.236ms] [1] SC[646]: UnRegistered sub-client [HdlProject] with ID [15] for session ID [646] host [VTRM-6] user [pmaerovskaya] process ID [12540]
+[2023.08.02 10:41:12] [0014m.34s.358ms] [1] CMT: Removed client [646]
+[2023.08.02 10:41:12] [0014m.34s.358ms] [1] CMT: There are no clients left - waiting [1 seconds]
+[2023.08.02 10:41:14] [0014m.36s.018ms] [0] CMT: Starting server auto-close
+[2023.08.02 10:41:14] [0014m.36s.112ms] [0] S: Closing server
+[2023.08.02 10:41:14] [0014m.36s.284ms] [0] iCDB Server PI: Closing plugins
+[2023.08.02 10:41:14] [0014m.36s.288ms] [0] iCDB Server PI: Plugins closed
+[2023.08.02 10:41:14] [0014m.36s.288ms] [0] iCDB Server PI: Unloading database
+[2023.08.02 10:41:14] [0014m.36s.288ms] [0] iCDB Server PI: Saving storage
+[2023.08.02 10:41:14] [0014m.36s.288ms] [0] iCDB Server PI: Closing database
+[2023.08.02 10:41:14] [0014m.36s.288ms] [1] Hole: zero line at 3713404 of size 8 bytes.
+[2023.08.02 10:41:14] [0014m.36s.290ms] [1] iCDB Server PI: Stats: Database defragmentation: max[3] avg[1] holes[0%] data[99%]
+[2023.08.02 10:41:14] [0014m.36s.290ms] [1] iCDB Server PI: Stats: Database file size [3713432 (3.5 MB)]
+[2023.08.02 10:41:14] [0014m.36s.290ms] [1] Hole: zero line at 3713404 of size 8 bytes.
+[2023.08.02 10:41:14] [0014m.36s.302ms] [0] iCDB Server PI: Database closed
+[2023.08.02 10:41:14] [0014m.36s.302ms] [1] iCDB Server PI: Stats: Total iCDB execution time: [210737] ticks
+[2023.08.02 10:41:14] [0014m.36s.302ms] [1] iCDB Server PI: Stats: Total iCDB execution time: [21073] microseconds
+[2023.08.02 10:41:14] [0014m.36s.302ms] [1] iCDB Server PI: Stats: Total iCDB commands count: [10]
+[2023.08.02 10:41:14] [0014m.36s.302ms] [1] iCDB Server PI: Stats: Average iCDB speed:        [474] commands per second
+[2023.08.02 10:41:14] [0014m.36s.302ms] [1] iCDB Server PI: Stats: Mem[15110144]
+[2023.08.02 10:41:14] [0014m.36s.302ms] [1] iCDB Server PI: Stats: MemPeak[56352768]
+[2023.08.02 10:41:14] [0014m.36s.302ms] [0] Single file [W:\comex_mb_v1\comex_mb_v1\database\icdb.dat] closed with size [3713432 (3.5 MB)]
+[2023.08.02 10:41:14] [0014m.36s.395ms] [0] MWT: Destroy the shutdown block reason.
+[2023.08.02 10:41:14] [0014m.36s.396ms] [0] MWT: STOP
+[2023.08.02 10:41:14] [0014m.36s.396ms] [0] S: STOP

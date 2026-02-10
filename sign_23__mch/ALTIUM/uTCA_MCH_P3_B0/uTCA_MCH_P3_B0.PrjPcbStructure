@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=01_Main.SchDoc|SheetNumber=1
+Record=SheetSymbol|SourceDocument=01_Main.SchDoc|Designator=03_Ethernet_PL1|SchDesignator=03_Ethernet_PL1|FileName=03_Ethernet_PL1.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=03_Ethernet_PL1.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=01_Main.SchDoc|Designator=04_Ethernet_PL2|SchDesignator=04_Ethernet_PL2|FileName=04_Ethernet_PL2.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=04_Ethernet_PL2.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=01_Main.SchDoc|Designator=05_SEAM|SchDesignator=05_SEAM|FileName=05_SEAM.SchDoc|SheetNumber=4|SymbolType=Normal|RawFileName=05_SEAM.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 

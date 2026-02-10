@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                        03:16 PM Tuesday, March 07, 2023
+ Job Name: C:\Work_project\BYPASS_STAND\BYPASS_STAND\PCB\Drawing\STAND\STAND.mdf
+
+
+                               Autosave log closed
+                               -------------------
+
+                        04:00 PM Tuesday, March 07, 2023
+ Job Name: C:\Work_project\BYPASS_STAND\BYPASS_STAND\PCB\Drawing\STAND\STAND.mdf
+

@@ -1,0 +1,4 @@
+diff=_P,_N
+I2C_INT#=SDA,SCL,INT#
+QUAD={0:diff},{1:diff},{2:diff},{3:diff}
+TX_RX_QUAD={TX:QUAD},{RX:QUAD}

@@ -1,0 +1,32 @@
+; Version : LOCAL
+; Job     : C:\WDIR\xped-come-t7-baikal-m-v1\Project\PCB\Board1.pcb
+; User    : VTRM-1:vparubin
+; Date    : Mon Feb 20 12:26:33 2023
+; Format  : 3.3 / Absolute / MM / Leading
+; Contents: Thru / Drill / Non-Plated
+M48
+METRIC,TZ
+FMAT,2
+ICI,OFF
+T09C0.9000
+T10C1.1000
+T11C1.6000
+T08C1.6000
+%
+M71
+G90
+G93X0Y0
+T09
+X16500Y6000
+Y18000
+T10
+X119750Y78275
+X106750
+T08
+X74200Y6000
+Y18000
+T11
+X106750Y9475
+X119750
+T00
+M30

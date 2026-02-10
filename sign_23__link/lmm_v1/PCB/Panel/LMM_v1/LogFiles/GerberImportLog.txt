@@ -1,0 +1,36 @@
+
+                                  GerberImport
+                                  ------------
+
+                       12:34 PM Monday, September 05, 2022
+ Job Name: C:\Work_project\BYPASS\CONTROL_PASS_v2.2\PCB\Panel\Board1\Board1.pnl
+
+    GPF File "C:\Work_project\BYPASS\CONTROL_PASS_v2.2\PCB\Output\Gerber\GerberPlot.gpf" loaded successfully.
+    
+    Gerber File "SoldermaskBottom.gdo" imported successfully.
+    
+    Gerber File "SolderPasteTop.gdo" imported successfully.
+    
+    Gerber File "GeneratedSilkscreenBottom.gdo" imported successfully.
+    
+    Gerber File "GeneratedSilkscreenTop.gdo" imported successfully.
+    
+    Gerber File "SolderPasteBottom.gdo" imported successfully.
+    
+    Gerber File "SoldermaskTop.gdo" imported successfully.
+    
+    Gerber File "Board.gdo" imported successfully.
+    
+    Gerber File "EtchLayer1Top.gdo" imported successfully.
+    
+    Gerber File "EtchLayer2.gdo" imported successfully.
+    
+    Gerber File "EtchLayer3.gdo" imported successfully.
+    
+    Gerber File "EtchLayer4Bot.gdo" imported successfully.
+    
+
+    Gerber data has been imported onto a new layer. 
+    To make this data visible select the checkbox for the new user layer in Display Control.    
+    Gerber plot setup file C:\Work_project\BYPASS\CONTROL_PASS_v2.2\PCB\Output\Gerber\GerberPlot.gpf imported successfully.
+    

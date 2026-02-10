@@ -1,0 +1,7 @@
+8I2C={BL_1:I2C},{BL_2:I2C},{BL_3:I2C},{BL_4:I2C},{BL_5:I2C},{BL_6:I2C}
+diff=_P,_N
+HALF={0:diff},{1:diff}
+I2C=SCL,SDA
+QUAD={0:diff},{1:diff},{2:diff},{3:diff}
+TX_RX_HALF={TX:HALF},{RX:HALF}
+TX_RX_QUAD={TX:QUAD},{RX:QUAD}

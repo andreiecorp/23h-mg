@@ -1,0 +1,298 @@
+
+                               Forward Annotation
+                               ------------------
+
+                        05:08 PM Friday, August 04, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+Version:  01.01.00
+
+     A new Target PDB will be created from the Central Library to satisfy the parts
+      requirements of the iCDB.
+
+     The schematic source is a Common Data Base.
+
+     The AllowAlphaRefDes status indicates that reference
+      designators containing all alpha characters should be deleted
+      and the relevant symbols repackaged.
+
+
+
+     Common Data Base has been read
+
+     Target PDB Name: Work\Layout_Temp\PartsDB.pdb
+
+     Number of Part Numbers: 45
+          Part Numb: AOZ2369QI-11 -> Vend Part: AOZ2369QI-11 
+          Part Numb: APB3025YSGC-F01 -> Vend Part: APB3025YSGC-F01 
+          Part Numb: APT1608CGCK -> Vend Part: APT1608CGCK 
+          Part Numb: BLM18PG121SN1 -> Vend Part: BLM18PG121SN1 
+          Part Numb: BMMA00080840R47MV1 -> Vend Part: BMMA00080840R47MV1 
+          Part Numb: CR0402-FX-1001-G -> Vend Part: CR0402-FX-1001-G 
+          Part Numb: CR0402-FX-1002-G -> Vend Part: CR0402-FX-1002-G 
+          Part Numb: CR0402-FX-3012-G -> Vend Part: CR0402-FX-3012-G 
+          Part Numb: CR0402-FX-4531-G -> Vend Part: CR0402-FX-4531-G 
+          Part Numb: CR0402-FX-4701-G -> Vend Part: CR0402-FX-4701-G 
+          Part Numb: CR0402-FX-5100-G -> Vend Part: CR0402-FX-5100-G 
+          Part Numb: CR0402-JW-000-G -> Vend Part: CR0402-JW-000-G 
+          Part Numb: CR0402-JW-222-G -> Vend Part: CR0402-JW-222-G 
+          Part Numb: CR0402-JW-244-G -> Vend Part: CR0402-JW-244-G 
+          Part Numb: CR0402-JW-330-G -> Vend Part: CR0402-JW-330-G 
+          Part Numb: CR0402-JW-511-G -> Vend Part: CR0402-JW-511-G 
+          Part Numb: DS280DF810AB -> Vend Part: DS280DF810AB 
+          Part Numb: ECS-250-12-33-AGN-TR3 -> Vend Part: ECS-250-12-33-AGN-TR3 
+          Part Numb: ESD9M5.0ST5G -> Vend Part: ESD9M5.0ST5G 
+          Part Numb: GRM15XR71H102KA86 -> Vend Part: GRM15XR71H102KA86 
+          Part Numb: GRM21BR60J226ME39L -> Vend Part: GRM21BR60J226ME39L 
+          Part Numb: GRM31CR60J107ME39L -> Vend Part: GRM31CR60J107ME39L 
+          Part Numb: GRM31CR61A476ME15L -> Vend Part: GRM31CR61A476ME15L 
+          Part Numb: GRM32ER71E226KE15L -> Vend Part: GRM32ER71E226KE15L 
+          Part Numb: GRM155R61H104KE19 -> Vend Part: GRM155R61H104KE19 
+          Part Numb: GRM155R71H103KA88 -> Vend Part: GRM155R71H103KA88 
+          Part Numb: GRM185R61E105KA12 -> Vend Part: GRM185R61E105KA12 
+          Part Numb: GRM188R60J106ME47 -> Vend Part: GRM188R60J106ME47 
+          Part Numb: GRM1555C1H150FZ01 -> Vend Part: GRM1555C1H150FZ01 
+          Part Numb: LQM21PN1R0NGRD -> Vend Part: LQM21PN1R0NGRD 
+          Part Numb: MAX3051ESA+T -> Vend Part: MAX3051ESA+T 
+          Part Numb: MIC5235-5.0YM5 TR -> Vend Part: MIC5235-5.0YM5 TR 
+          Part Numb: NTJD4001NT1G -> Vend Part: NTJD4001NT1G 
+          Part Numb: PLS-10 -> Vend Part: PLS-10 
+          Part Numb: SG-8018CG25.0000M-TJHPA3 -> Vend Part: SG-8018CG25.0000M-TJHPA3 
+          Part Numb: STM32F103VET6TR -> Vend Part: STM32F103VET6TR 
+          Part Numb: TestPin -> Vend Part: TestPin 
+          Part Numb: TPS7A8400ARGRR -> Vend Part: TPS7A8400ARGRR 
+          Part Numb: 60R32MH_8via -> Vend Part: 60R32MH_8via 
+          Part Numb: 75561-1500 -> Vend Part: 75561-1500 
+          Part Numb: 76153-1002 -> Vend Part: 76153-1002 
+          Part Numb: 76850-5038 -> Vend Part: 76850-5038 
+          Part Numb: 100014-7444 -> Vend Part: 100014-7444 
+          Part Numb: 170432-0002 -> Vend Part: 170432-0002 
+          Part Numb: 09251306921 -> Vend Part: 09251306921 
+
+     Number of Part Names: 0
+
+     Number of Part Labels: 0
+
+
+     Checking for value differences between symbol properties and PartsDB properties
+
+    WARNING: Block main, Page Power, Symbol $3I6663:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM15XR71H102KA86
+      Symbol Property: Value = 0,001uF
+     PartsDB Property: Value = 0.001uF
+
+    WARNING: Block main, Page Power, Symbol $3I6650:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = BMMA00080840R47MV1
+      Symbol Property: Value = 0,47uH
+     PartsDB Property: Value = 0.47uH
+
+    WARNING: Block main, Page Power, Symbol $3I6650:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = BMMA00080840R47MV1
+      Symbol Property: CURRENT = 25A
+     PartsDB Property: CURRENT = 25
+
+    WARNING: Block main, Page Power, Symbol $3I6705:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = TPS7A8400ARGRR
+      Symbol Property: DESCRIPTION = Linear Voltage Regulator IC Positive Adjustable/Programmable 1 Output 3A 20-VQFN (3.5x3.5)
+     PartsDB Property: DESCRIPTION = IC REG LIN POS ADJ/PROG 3A 20-QFN
+
+    WARNING: Block main, Page Power, Symbol $3I6705:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = TPS7A8400ARGRR
+      Symbol Property: Part Label = IC REG LIN POS ADJ/PROG 3A 20QFN
+     PartsDB Property: Part Label = TPS7A8400ARGRR
+
+    WARNING: Block main, Page Power, Symbol $3I6623:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = TPS7A8400ARGRR
+      Symbol Property: DESCRIPTION = Linear Voltage Regulator IC Positive Adjustable/Programmable 1 Output 3A 20-VQFN (3.5x3.5)
+     PartsDB Property: DESCRIPTION = IC REG LIN POS ADJ/PROG 3A 20-QFN
+
+    WARNING: Block main, Page Power, Symbol $3I6623:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = TPS7A8400ARGRR
+      Symbol Property: Part Label = IC REG LIN POS ADJ/PROG 3A 20QFN
+     PartsDB Property: Part Label = TPS7A8400ARGRR
+
+     Checking the validity of the packaging of prepackaged schematic
+      symbols.  Only the first error in symbols having the same
+      Reference Designator will be reported.
+
+     The packaging of all prepackaged schematic symbols is consistent
+      with the Parts DataBase data for the cross mapping of
+      symbol pin names to Part Number pin numbers.
+      Symbols that were not prepackaged will now be packaged correctly.
+      
+     No errors in Existing Schematic Packaging.
+
+     WARNING: Unable to find the following cell(s) in central library
+	(_VB_DRILL_DRAWING_)THRU
+	(_VB_DRILL_SYMBOLS_)THRU
+	Test_Pin_05R025
+	Test_Pin_10R6
+	Test_Pin_11R6
+	Test_Pin_12R7
+	Test_Pin_15R10
+	Test_Pin_21R15
+	Test_Pin_8R5
+	Test_Pin_r2.0
+	Test_Pin_r3.0
+	Test_Pin_r4.0
+	Test_Pin_s10R6
+	Test_Pin_s12R7
+	
+
+
+     The Common DataBase has been read and will be packaged.
+     Clustering 244 Symbols:
+             244  *******************************************
+             200  **************************************************
+             150  **************************************************
+             100  **************************************************
+              50  **************************************************
+     Clustering is Complete
+
+     Packager Assignments successfully completed
+
+
+
+     235 nets were found containing 1272 pins
+     236 components were found
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_s12R7 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_s10R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_12R7 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_10R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_05R025 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_11R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_21R15 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_15R10 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r2.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r4.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r3.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_8R5 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     Creating a formatted Schematic Netlist (LogFiles\SchematicNetlist.txt)...
+     A formatted Schematic Netlist has been created.
+
+     The Logic DataBase has been compiled from the Schematic Design.
+      Use Netload to bring the Component Design into sync.
+
+     This Logic Data was Compiled with 20 warnings.
+      Erroneous results may occur if not fixed.
+
+                                     NetLoad
+                                     -------
+
+                        05:08 PM Friday, August 04, 2023
+           Job Name: U:\mg\sign_23_link_xped__lbcg_v1\PCB\lbcg_v1.pcb
+
+
+Version:  02.11.12
+
+	Netloading the Layout.  Unused components will be deleted.
+
+	Unconnected pins will be set to net "(Net0)".
+
+	Schematic reference designator changes will be forward annotated.
+
+
+	WARNING:  Physical Net "$3N6553" is being renamed to "FB_50" to match the change
+	in the schematic.
+
+	WARNING:  Physical Net "$3N6562" is being renamed to "FB_33" to match the change
+	in the schematic.
+
+     "X4" is being converted from a spare to a "60R32MH_8via" part.
+
+     "X5" is being converted from a spare to a "60R32MH_8via" part.
+
+     Netload completed successfully with 2 warning(s).
+     
+     Back Annotating...
+
+  Updating Logic Database...
+
+     Version:  99.00.05
+
+     No changes made to Existing Schematic Packaging.
+
+
+     There is no symbol data to be back annotated to the schematic source.
+
+
+     The Logic DataBase has been updated and the Common DataBase has
+      automatically been brought into sync with the Logic DataBase.
+      Please proceed with your design.
+
+     Finished updating the Logic Database.
+
+     Creating a formatted Schematic Netlist (LogFiles\AfterBakAnnoNetlist.txt)...
+     A formatted Schematic Netlist has been created.
+
+            Creating a new netlist text file (LogFiles\KeyinNetList.txt)
+            from the Logic Database (Work\Layout_Temp\LogicDB.lgc)...
+  A new netlist text file has been generated.
+
+
+
+                 Beginning Netload on the Layout Design.
+           ---------------------------------------------------
+
+Forward-Annotation on the Layout Design has been successfully completed.
+
+There were 0 reassignments of nets.
+There were 0 traces broken back.
+There were 0 nets removed from the Layout Design.

@@ -1,0 +1,39 @@
+
+                       PCB Design Data to Cell Library Log
+                       -----------------------------------
+
+                      10:57 AM Tuesday, September 06, 2022
+Job Name: C:\Work_project\BYPASS\CONTROL_PASS_v2.2\PCB\Drawing\Board1\Work\data file.lmc
+
+
+
+Current Units : MM
+
+Processing cell 'A0_DWG_Page_1'
+Processing cell 'A0_DWG_Page_1_Auto'
+Processing cell 'A0_DWG_Page_2'
+Processing cell 'A0_DWG_Page_2_Auto'
+Processing cell 'A1_DWG_Page_1'
+Processing cell 'A1_DWG_Page_1_Auto'
+Processing cell 'A1_DWG_Page_2'
+Processing cell 'A1_DWG_Page_2_Auto'
+Processing cell 'A2_DWG_Page_1'
+Processing cell 'A2_DWG_Page_1_Auto'
+Processing cell 'A2_DWG_Page_2'
+Processing cell 'A2_DWG_Page_2_Auto'
+Processing cell 'A3_DWG_Page_1'
+Processing cell 'A3_DWG_Page_1_Auto'
+Processing cell 'A3_DWG_Page_2'
+Processing cell 'A3_DWG_Page_2_Auto'
+Processing cell 'A4H_DWG_Page_1'
+Processing cell 'A4H_DWG_Page_1_Auto'
+Processing cell 'A4H_DWG_Page_2'
+Processing cell 'A4H_DWG_Page_2_Auto'
+Processing cell 'A4V_DWG_Page_1'
+Processing cell 'A4V_DWG_Page_1_Auto'
+Processing cell 'A4V_DWG_Page_2'
+Processing cell 'A4V_DWG_Page_2_Auto'
+
+Successfully converted 24 cells.
+CellDB file 'C:\Work_project\BYPASS\CONTROL_PASS_v2.2\PCB\Drawing\Board1\Work\CellDBLibs\data file.cel' was created successfully.
+

@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                        10:12 AM Wednesday, June 14, 2023
+             Job Name: U:\git\lbcg\xped-lbcg-v1\PCB\xped-lbcg-v1.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                        02:09 PM Wednesday, June 14, 2023
+             Job Name: U:\git\lbcg\xped-lbcg-v1\PCB\xped-lbcg-v1.pcb
+

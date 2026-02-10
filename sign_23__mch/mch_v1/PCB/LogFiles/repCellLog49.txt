@@ -1,0 +1,27 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+RELOAD CELLS
+
+Job Directory:  D:\Xpedition\Xpedition_MCH\PRJ\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog49.txt
+
+Fri Jul 14 18:45:00 2023
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RELOAD CELLS  Fri Jul 14 18:45:00 2023  ---------------
+
+
+
+
+---------------    Fri Jul 14 18:45:00 2023  ---------------
+
+

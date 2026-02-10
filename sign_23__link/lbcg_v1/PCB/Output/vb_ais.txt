@@ -1,0 +1,173 @@
+$HEADER$
+BOARD_TYPE PCB_DESIGN
+UNITS MM
+$END HEADER$
+
+$PART_SECTION_BEGIN$
+C62                              GRM155R61H104KE19                270.00     213.20     152.00     TOP        NO
+C63                              GRM155R71H103KA88                270.00     216.00     152.00     TOP        NO
+DD14                             MAX3051ESA+T                     0.00       277.40     64.80      TOP        NO
+R65                              CR0402-JW-000-G                  180.00     291.00     70.00      BOTTOM     YES
+R66                              CR0402-JW-000-G                  180.00     291.00     69.00      BOTTOM     YES
+R67                              CR0402-JW-000-G                  180.00     291.00     68.00      BOTTOM     YES
+VD14                             ESD9M5.0ST5G                     0.00       101.70     201.10     TOP        NO
+R68                              CR0402-JW-000-G                  180.00     291.00     61.00      BOTTOM     YES
+R70                              CR0402-JW-511-G                  270.00     107.00     161.00     TOP        NO
+R69                              CR0402-JW-000-G                  180.00     291.00     60.00      BOTTOM     YES
+R72                              CR0402-JW-511-G                  270.00     105.00     161.00     TOP        NO
+R73                              CR0402-JW-511-G                  270.00     104.00     161.00     TOP        NO
+R75                              CR0402-JW-511-G                  270.00     103.00     161.00     TOP        NO
+R76                              CR0402-JW-511-G                  270.00     102.00     161.00     TOP        NO
+C84                              GRM155R61H104KE19                0.00       94.00      173.00     TOP        NO
+C86                              GRM1555C1H150FZ01                0.00       91.70      176.00     TOP        NO
+C87                              GRM1555C1H150FZ01                0.00       91.70      175.00     TOP        NO
+C89                              GRM185R61E105KA12                0.00       275.50     199.90     TOP        NO
+C96                              GRM32ER71E226KE15L               180.00     37.00      102.00     TOP        NO
+C97                              GRM32ER71E226KE15L               0.00       262.30     204.30     TOP        NO
+C98                              GRM32ER71E226KE15L               0.00       262.30     200.80     TOP        NO
+C99                              GRM32ER71E226KE15L               180.00     37.00      162.00     TOP        NO
+DD15                             MIC5235-5.0YM5 TR                270.00     275.00     197.00     TOP        NO
+C102                             GRM31CR60J107ME39L               270.00     243.20     199.00     TOP        NO
+VD15                             ESD9M5.0ST5G                     0.00       103.80     201.10     TOP        NO
+DD16                             AOZ2369QI-11                     180.00     262.00     196.00     TOP        NO
+C103                             GRM31CR60J107ME39L               270.00     245.70     199.00     TOP        NO
+VD16                             APT1608CGCK                      0.00       121.40     194.80     TOP        NO
+DD17                             TPS7A8400ARGRR                   0.00       225.00     176.00     TOP        NO
+C104                             GRM31CR60J107ME39L               270.00     248.20     199.00     TOP        NO
+VD17                             APT1608CGCK                      0.00       121.40     193.30     TOP        NO
+DD2                              DS280DF810AB                     90.00      220.00     50.00      TOP        NO
+DD3                              DS280DF810AB                     90.00      220.00     80.00      TOP        NO
+DD4                              DS280DF810AB                     270.00     220.00     110.00     TOP        NO
+DD5                              DS280DF810AB                     270.00     220.00     140.00     TOP        NO
+VD6                              APB3025YSGC-F01                  180.00     58.50      147.20     TOP        NO
+VD7                              APB3025YSGC-F01                  180.00     58.50      143.80     TOP        NO
+VD8                              APB3025YSGC-F01                  180.00     58.50      87.20      TOP        NO
+VD9                              APB3025YSGC-F01                  180.00     58.49      83.83      TOP        NO
+DD18                             TPS7A8400ARGRR                   0.00       225.00     12.00      TOP        NO
+VD10                             ESD9M5.0ST5G                     0.00       93.30      201.10     TOP        NO
+VD18                             APT1608CGCK                      0.00       121.40     191.80     TOP        NO
+G1                               SG-8018CG25.0000M-TJHPA3         180.00     220.80     38.00      TOP        NO
+L1                               BLM18PG121SN1                    180.00     104.00     170.85     BOTTOM     YES
+VD11                             ESD9M5.0ST5G                     0.00       95.40      201.10     TOP        NO
+X1                               60R32MH_8via                     0.00       28.00      10.00      TOP        NO
+VD19                             APT1608CGCK                      0.00       121.40     190.30     TOP        NO
+G2                               SG-8018CG25.0000M-TJHPA3         0.00       219.20     152.00     TOP        NO
+L2                               LQM21PN1R0NGRD                   90.00      42.90      143.90     BOTTOM     YES
+X2                               60R32MH_8via                     0.00       155.00     10.00      TOP        NO
+C3                               GRM188R60J106ME47                0.00       109.00     178.00     BOTTOM     YES
+L3                               LQM21PN1R0NGRD                   90.00      40.80      143.90     BOTTOM     YES
+X3                               60R32MH_8via                     0.00       260.00     10.00      TOP        NO
+C4                               GRM155R61H104KE19                270.00     102.00     177.25     BOTTOM     YES
+L4                               LQM21PN1R0NGRD                   270.00     43.10      148.00     BOTTOM     YES
+P4                               TestPin                          0.00       220.00     99.00      TOP        NO
+X4                               60R32MH_8via                     0.00       85.00      115.50     TOP        NO
+C5                               GRM155R61H104KE19                0.00       103.75     169.00     BOTTOM     YES
+L5                               LQM21PN1R0NGRD                   90.00      42.90      83.90      BOTTOM     YES
+VD12                             ESD9M5.0ST5G                     0.00       97.50      201.10     TOP        NO
+X5                               60R32MH_8via                     0.00       275.00     115.50     TOP        NO
+L6                               LQM21PN1R0NGRD                   90.00      40.90      83.90      BOTTOM     YES
+P6                               TestPin                          0.00       218.00     99.00      TOP        NO
+X6                               60R32MH_8via                     0.00       28.00      221.00     TOP        NO
+C7                               GRM155R61H104KE19                0.00       114.75     169.00     BOTTOM     YES
+C10                              GRM155R61H104KE19                180.00     103.25     183.00     BOTTOM     YES
+C11                              GRM155R71H103KA88                90.00      99.30      172.25     BOTTOM     YES
+C12                              GRM155R60J105KE19                90.00      98.30      172.25     BOTTOM     YES
+L7                               LQM21PN1R0NGRD                   270.00     42.40      88.00      BOTTOM     YES
+L11                              BLM18PG121SN1                    90.00      214.60     152.00     TOP        NO
+XP1                              PLS-10                           0.00       72.90      188.90     TOP        NO
+L12                              BMMA00080840R47MV1               180.00     254.20     196.00     TOP        NO
+XP2                              75561-1500                       90.00      307.06     196.60     TOP        NO
+C15                              GRM155R71H103KA88                90.00      102.00     172.25     BOTTOM     YES
+X7                               60R32MH_8via                     0.00       155.00     221.00     TOP        NO
+XP3                              09251306921                      90.00      305.30     59.71      TOP        NO
+C16                              GRM155R60J105KE19                90.00      101.00     172.25     BOTTOM     YES
+BQ1                              ECS-250-12-33-AGN-TR3            90.00      95.00      176.00     TOP        NO
+C17                              GRM155R61H104KE19                180.00     42.90      141.00     BOTTOM     YES
+C20                              GRM21BR60J226ME39L               270.00     40.30      148.60     BOTTOM     YES
+C19                              GRM21BR60J226ME39L               90.00      45.70      143.30     BOTTOM     YES
+C21                              GRM21BR60J226ME39L               270.00     45.90      148.70     BOTTOM     YES
+C22                              GRM155R61H104KE19                90.00      48.05      144.10     BOTTOM     YES
+L8                               BLM18PG121SN1                    270.00     225.40     38.00      TOP        NO
+C23                              GRM155R61H104KE19                90.00      53.20      144.50     BOTTOM     YES
+R18                              CR0402-JW-511-G                  270.00     108.00     161.00     TOP        NO
+C24                              GRM155R61H104KE19                270.00     52.55      147.30     BOTTOM     YES
+C25                              GRM155R61H104KE19                180.00     42.90      81.00      BOTTOM     YES
+X8                               60R32MH_8via                     0.00       290.00     211.00     TOP        NO
+C27                              GRM21BR60J226ME39L               90.00      45.70      83.30      BOTTOM     YES
+DD13                             STM32F103VET6TR                  0.00       109.00     176.00     TOP        NO
+C28                              GRM21BR60J226ME39L               270.00     39.60      88.70      BOTTOM     YES
+C9                               GRM155R61H104KE19                90.00      116.00     181.75     BOTTOM     YES
+C30                              GRM155R61H104KE19                90.00      48.05      84.10      BOTTOM     YES
+C29                              GRM21BR60J226ME39L               270.00     45.20      88.70      BOTTOM     YES
+C31                              GRM155R61H104KE19                90.00      53.20      84.50      BOTTOM     YES
+R26                              CR0402-JW-330-G                  90.00      220.00     58.60      TOP        NO
+C32                              GRM155R61H104KE19                270.00     52.55      87.30      BOTTOM     YES
+R27                              CR0402-JW-330-G                  90.00      220.00     88.60      TOP        NO
+C33                              GRM185R61E105KA12                270.00     220.40     52.80      BOTTOM     YES
+P28                              TestPin                          0.00       220.00     91.00      TOP        NO
+VD13                             ESD9M5.0ST5G                     0.00       99.60      201.10     TOP        NO
+C34                              GRM185R61E105KA12                270.00     220.40     82.80      BOTTOM     YES
+P29                              TestPin                          0.00       218.00     91.00      TOP        NO
+P31                              TestPin                          0.00       269.00     193.60     TOP        NO
+C35                              GRM185R61E105KA12                270.00     220.40     113.60     BOTTOM     YES
+X9                               76153-1002                       90.00      296.90     224.50     TOP        NO
+P32                              TestPin                          0.00       271.00     193.60     TOP        NO
+C36                              GRM185R61E105KA12                270.00     220.40     143.60     BOTTOM     YES
+P33                              TestPin                          0.00       269.00     196.60     TOP        NO
+C37                              GRM185R61E105KA12                90.00      220.40     46.40      BOTTOM     YES
+P34                              TestPin                          0.00       271.00     196.60     TOP        NO
+R34                              CR0402-JW-330-G                  270.00     220.00     101.40     TOP        NO
+C40                              GRM185R61E105KA12                90.00      220.40     137.20     BOTTOM     YES
+C38                              GRM185R61E105KA12                90.00      220.40     76.40      BOTTOM     YES
+P35                              TestPin                          0.00       217.00     22.00      TOP        NO
+R35                              CR0402-JW-330-G                  270.00     220.00     131.40     TOP        NO
+C39                              GRM185R61E105KA12                90.00      220.40     107.20     BOTTOM     YES
+C41                              GRM155R61H104KE19                270.00     218.80     50.80      BOTTOM     YES
+P36                              TestPin                          0.00       217.00     162.70     TOP        NO
+R36                              CR0402-JW-330-G                  90.00      220.00     41.00      TOP        NO
+C42                              GRM155R61H104KE19                270.00     218.80     80.80      BOTTOM     YES
+P37                              TestPin                          0.00       217.00     160.70     TOP        NO
+C43                              GRM155R61H104KE19                270.00     218.80     111.60     BOTTOM     YES
+P38                              TestPin                          0.00       217.00     20.00      TOP        NO
+XS1                              76850-5038                       90.00      308.30     150.09     TOP        NO
+C44                              GRM155R61H104KE19                270.00     218.80     141.60     BOTTOM     YES
+XS2                              76850-5038                       90.00      308.30     10.10      TOP        NO
+C45                              GRM155R61H104KE19                90.00      218.80     48.40      BOTTOM     YES
+R42                              CR0402-JW-511-G                  270.00     109.00     161.00     TOP        NO
+XS3                              170432-0002                      270.00     42.00      145.50     TOP        NO
+C46                              GRM155R61H104KE19                90.00      218.80     78.40      BOTTOM     YES
+XS4                              100014-7444                      90.00      42.00      145.50     TOP        NO
+C47                              GRM155R61H104KE19                90.00      218.80     109.20     BOTTOM     YES
+XS5                              170432-0002                      270.00     42.00      85.50      TOP        NO
+R44                              CR0402-JW-511-G                  270.00     106.00     161.00     TOP        NO
+C48                              GRM155R61H104KE19                90.00      218.80     139.20     BOTTOM     YES
+C50                              GRM155R61H104KE19                180.00     221.60     80.40      BOTTOM     YES
+XS6                              100014-7444                      90.00      42.00      85.50      TOP        NO
+C51                              GRM155R61H104KE19                180.00     221.60     111.20     BOTTOM     YES
+C49                              GRM155R61H104KE19                180.00     221.60     50.40      BOTTOM     YES
+C52                              GRM155R61H104KE19                180.00     221.60     141.20     BOTTOM     YES
+C53                              GRM155R61H104KE19                180.00     221.60     48.80      BOTTOM     YES
+VT1                              NTJD4001NT1G                     270.00     124.00     161.00     TOP        NO
+C54                              GRM155R61H104KE19                180.00     221.60     78.80      BOTTOM     YES
+VT2                              NTJD4001NT1G                     270.00     121.00     161.00     TOP        NO
+C55                              GRM155R61H104KE19                180.00     221.60     109.60     BOTTOM     YES
+C56                              GRM155R61H104KE19                180.00     221.60     139.60     BOTTOM     YES
+C57                              GRM155R61H104KE19                90.00      226.80     38.00      TOP        NO
+C58                              GRM155R71H103KA88                90.00      224.00     38.00      TOP        NO
+R55                              CR0402-JW-330-G                  270.00     220.00     149.00     TOP        NO
+C61                              GRM155R61H104KE19                90.00      217.10     152.00     TOP        NO
+C59                              GRM155R61H104KE19                270.00     222.90     38.00      TOP        NO
+$PART_SECTION_END$
+
+$FIDUCIAL_SECTION_BEGIN$
+DD2                              214.20     58.40      TOP       
+DD2                              225.80     41.60      TOP       
+DD3                              214.20     88.40      TOP       
+DD3                              225.80     71.60      TOP       
+DD4                              225.80     101.60     TOP       
+DD4                              214.20     118.40     TOP       
+DD5                              225.80     131.60     TOP       
+DD5                              214.20     148.40     TOP       
+DD13                             116.72     183.72     TOP       
+DD13                             101.28     168.28     TOP       
+$FIDUCIAL_SECTION_END$

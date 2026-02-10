@@ -1,0 +1,11 @@
+
+                          Read Graphics Scheme Log File
+                          -----------------------------
+
+                       04:56 PM Thursday, August 03, 2023
+                                   Job Name: 
+
+
+Attempting to read Graphics Scheme file <C:\WDIR\MCH23\PRJ\PCB\Drawing\MCH_v.1\Config\Min Contents.dcs>
+
+The scheme file specified does not exist.

@@ -1,0 +1,18 @@
+Xpedition FabLink: Drawing Editor Version: 121.0.1786.2348
+
+
+
+Environment Variables:
+----------------------
+VALOR_ENV_FILE = "C:\MentorGraphics\EEVX.2.8\SDD_HOME\Valor_NPI\env"
+HOME = "C:\Users\vparubin\AppData\Roaming\SPB_Data"
+HOMEDRIVE = "C:"
+HOMEPATH = "\Users\vparubin"
+MGC_HOME = "C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw"
+MGC_PCB_LANGUAGE = "English"
+OS = "Windows_NT"
+PATH = "C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\jre\default\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win32\lib;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\xe\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\xe\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\wg\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\wg\win64\lib;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\PuTTY\;C:\Android;C:\Program Files\Git\cmd;C:\Users\vparubin\AppData\Local\Microsoft\WindowsApps;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common3D\win64\lib"
+QUARTUS_ROOTDIR = "C:\intelFPGA\18.0\quartus"
+SDD_HOME = "C:\MentorGraphics\EEVX.2.8\SDD_HOME"
+TEMP = "C:\Users\vparubin\AppData\Local\Temp"
+TMP = "C:\Users\vparubin\AppData\Local\Temp"

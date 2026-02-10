@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DxArchiverProject version="1">
+	<DxProject Path="U:\mg\sign_link_23_xped__evo_lbcg_v1\evo_lbcg_v1.prj"/>
+	<TargetDirectory Path="U:\0_sign\sign_23__link\evo_lbcg_v1"/>
+	<Compression Type="None"/>
+	<PDF Type="1"/>
+	<SetSTATIC Type="0"/>
+	<Import Type="0"/>
+	<ImportFileName Path=""/>
+	<AdditionalFiles>
+	</AdditionalFiles>
+</DxArchiverProject>

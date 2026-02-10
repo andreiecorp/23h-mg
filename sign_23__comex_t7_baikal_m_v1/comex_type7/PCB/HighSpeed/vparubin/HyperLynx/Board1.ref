@@ -1,0 +1,1748 @@
+C570, 0.1uF
+
+R89, 0ohms
+
+C232, 0.1uF
+
+C373, 0.1uF
+
+C6, 1uF
+
+C387, 0.1uF
+
+C288, 0.1uF
+
+R74, 0ohms
+
+R91, 0ohms
+
+R202, 10Kohms
+
+C383, 0.1uF
+
+C444, 22uF
+
+C136, 10uF
+
+R117, 4.7kohms
+
+R8, 10Kohms
+
+C158, 10uF
+
+C330, 0.1uF
+
+R56, 110Kohms
+
+C78, 1uF
+
+C95, 1uF
+
+R182, 4.7kohms
+
+C403, 0.1uF
+
+C157, 10uF
+
+R18, 0ohms
+
+C180, 22uF
+
+R48, 2.2Kohms
+
+R338, 31,6Kohms
+
+C80, 1uF
+
+R269, 49,9ohms
+
+C242, 0.1uF
+
+R353, 4.7kohms
+
+C556, 15pF
+
+R20, 0ohms
+
+C200, 0.1uF
+
+R50, 510ohms
+
+C62, 1uF
+
+R119, 4.7kohms
+
+R311, 47Kohms
+
+R212, 10Kohms
+
+C413, 0.1uF
+
+R106, 0ohms
+
+R127, 4.7kohms
+
+C24, 1uF
+
+R35, 0ohms
+
+C54, 1uF
+
+C378, 0.1uF
+
+R141, 4.7kohms
+
+C329, 0.1uF
+
+R192, 10kohms
+
+C393, 0.1uF
+
+C454, 10uF
+
+C146, 10uF
+
+C167, 0,001uF
+
+R357, 0ohms
+
+C41, 1uF
+
+R258, 33ohms
+
+R360, 0ohms
+
+C558, 47pF
+
+C351, 0.1uF
+
+C252, 0.1uF
+
+R363, 0ohms
+
+C464, 0.01uF
+
+C566, 0,1uF
+
+C417, 0.1uF
+
+C39, 1uF
+
+C159, 10uF
+
+R92, 0ohms
+
+R222, 10Kohms
+
+C423, 0.1uF
+
+R116, 4.7kohms
+
+R137, 4.7kohms
+
+R128, 4.7kohms
+
+R300, 33ohms
+
+C420, 0.1uF
+
+C181, 22uF
+
+R279, 1kohms
+
+C262, 0.1uF
+
+R373, 10Kohms
+
+C105, 10uF
+
+C2, 1uF
+
+C397, 0.1uF
+
+R150, 4.7kohms
+
+C298, 100uF
+
+R57, 510ohms
+
+C201, 0.1uF
+
+C96, 1uF
+
+R232, 10Kohms
+
+C433, 330uF
+
+C484, 0.22uF
+
+C555, 4,7pF
+
+C177, 22uF
+
+R19, 0ohms
+
+C318, 0.1uF
+
+R348, 52,3Kohms
+
+R75, 0ohms
+
+C339, 0.1uF
+
+C272, 0.1uF
+
+C504, 0.22uF
+
+C156, 10uF
+
+R147, 4.7kohms
+
+R21, 0ohms
+
+C168, 22uF
+
+R280, 1kohms
+
+C63, 1uF
+
+C79, 1uF
+
+C361, 0.1uF
+
+R242, 33ohms
+
+C443, 1uF
+
+R126, 4.7kohms
+
+C207, 0.1uF
+
+C25, 1uF
+
+C567, 0,1uF
+
+C340, 0.1uF
+
+C81, 1uF
+
+R93, 0ohms
+
+C282, 0.1uF
+
+C494, 0.22uF
+
+C187, 22uF
+
+R367, 0ohms
+
+C210, 0.1uF
+
+R49, 2.2Kohms
+
+C388, 0.1uF
+
+R129, 4.7kohms
+
+R309, 301ohms
+
+C302, 0.1uF
+
+C453, 10uF
+
+C514, 0.22uF
+
+C166, 0.1uF
+
+C427, 0.1uF
+
+C190, 0.1uF
+
+R51, 10Kohms
+
+C408, 0.1uF
+
+C568, 0,1uF
+
+C97, 1uF
+
+R252, 33ohms
+
+C463, 0.01uF
+
+C115, 10uF
+
+C565, 0,1uF
+
+R6, 0ohms
+
+R36, 0ohms
+
+C55, 1uF
+
+R370, 10Kohms
+
+R151, 4.7kohms
+
+R289, 1kohms
+
+C312, 0.1uF
+
+R136, 4.7kohms
+
+R157, 4.7kohms
+
+R22, 0ohms
+
+C42, 1uF
+
+R290, 1kohms
+
+C430, 0.1uF
+
+C169, 22uF
+
+C349, 0.1uF
+
+C292, 0.1uF
+
+C483, 0,022uF
+
+C125, 10uF
+
+C197, 0.1uF
+
+C26, 1uF
+
+R138, 4.7kohms
+
+R310, 301ohms
+
+R60, 10Kohms
+
+C371, 0.1uF
+
+R262, 33ohms
+
+C104, 10uF
+
+C176, 22uF
+
+C217, 0.1uF
+
+R377, 10Kohms
+
+C328, 0.1uF
+
+R58, 510ohms
+
+C191, 0.1uF
+
+R94, 0ohms
+
+C322, 0.1uF
+
+C503, 0.22uF
+
+C135, 10uF
+
+R146, 4.7kohms
+
+R167, 4.7kohms
+
+C178, 22uF
+
+R358, 0ohms
+
+C211, 0.1uF
+
+R319, 47Kohms
+
+R272, 49,9ohms
+
+C114, 10uF
+
+C206, 0.1uF
+
+C227, 0.1uF
+
+C437, 330uF
+
+R160, 4.7kohms
+
+C350, 0.1uF
+
+C64, 1uF
+
+R76, 0ohms
+
+R299, 200ohms
+
+C332, 0.1uF
+
+C513, 0.22uF
+
+C186, 22uF
+
+R177, 4.7kohms
+
+R23, 0ohms
+
+C220, 0.1uF
+
+R52, 1kohms
+
+C418, 0.1uF
+
+R139, 4.7kohms
+
+C98, 1uF
+
+R282, 1Kohms
+
+C493, 0.22uF
+
+R105, 0ohms
+
+C237, 0.1uF
+
+R37, 0ohms
+
+R278, 2kohms
+
+C398, 0.1uF
+
+C82, 1uF
+
+R341, 1,87Kohms
+
+C342, 0.1uF
+
+C124, 10uF
+
+C145, 10uF
+
+R2, 10kohms
+
+R187, 10kohms
+
+C27, 1uF
+
+R148, 4.7kohms
+
+C56, 1uF
+
+C179, 22uF
+
+C359, 0.1uF
+
+R312, 47Kohms
+
+C134, 10uF
+
+R156, 10Kohms
+
+R207, 10Kohms
+
+C43, 1uF
+
+C440, 1uF
+
+R161, 4.7kohms
+
+C381, 0.1uF
+
+R292, 1kohms
+
+R115, 4.7kohms
+
+C196, 0.1uF
+
+C247, 0.1uF
+
+C447, 22uF
+
+C208, 0.1uF
+
+C360, 0.1uF
+
+R61, 0ohms
+
+C221, 0.1uF
+
+C401, 0.1uF
+
+C352, 0.1uF
+
+C554, 4,7pF
+
+C216, 0.1uF
+
+R197, 10Kohms
+
+R53, 1kohms
+
+R59, 10Kohms
+
+R77, 0ohms
+
+R95, 0ohms
+
+C362, 0.1uF
+
+R104, 10Kohms
+
+C155, 10uF
+
+R166, 4.7kohms
+
+R217, 10Kohms
+
+R24, 0ohms
+
+C57, 1uF
+
+C65, 1uF
+
+R149, 4.7kohms
+
+C99, 1uF
+
+C372, 0.1uF
+
+C144, 10uF
+
+R125, 4.7kohms
+
+C226, 0.1uF
+
+C10, 1uF
+
+R397, 1kohms
+
+C188, 22uF
+
+R288, 1kohms
+
+R368, 0ohms
+
+C83, 1uF
+
+C369, 0.1uF
+
+C402, 0.1uF
+
+C165, 0,001uF
+
+C7, 1uF
+
+C9, 1uF
+
+R170, 10Kohms
+
+R308, 301ohms
+
+C189, 0.1uF
+
+R351, 4.7kohms
+
+C382, 0.1uF
+
+R114, 4.7kohms
+
+C564, 0,1uF
+
+C236, 0.1uF
+
+C257, 0.1uF
+
+C28, 1uF
+
+C230, 0.1uF
+
+C428, 0.1uF
+
+C209, 0.1uF
+
+C411, 0.1uF
+
+C412, 0.1uF
+
+C553, 33pF
+
+R135, 4.7kohms
+
+R206, 10Kohms
+
+R227, 10Kohms
+
+C30, 1uF
+
+R40, 0ohms
+
+C348, 0.1uF
+
+C450, 22uF
+
+R171, 4.7kohms
+
+C391, 0.1uF
+
+C392, 0.1uF
+
+C154, 10uF
+
+C175, 22uF
+
+R186, 10kohms
+
+C11, 1uF
+
+C457, 27pF
+
+C370, 0.1uF
+
+R62, 10Kohms
+
+C231, 0.1uF
+
+R96, 0ohms
+
+R362, 0ohms
+
+R124, 4.7kohms
+
+R145, 4.7kohms
+
+C246, 0.1uF
+
+C267, 0.1uF
+
+R38, 0ohms
+
+R54, 590ohms
+
+C66, 1uF
+
+R80, 0ohms
+
+R339, 8,66Kohms
+
+C422, 0.1uF
+
+C164, 4,7uF
+
+C185, 22uF
+
+R216, 10Kohms
+
+C12, 1uF
+
+C100, 10uF
+
+C60, 1uF
+
+R378, 10Kohms
+
+R78, 0ohms
+
+C379, 0.1uF
+
+R372, 10Kohms
+
+C563, 0,1uF
+
+C205, 0.1uF
+
+R196, 10kohms
+
+R25, 0ohms
+
+C44, 1uF
+
+C58, 1uF
+
+C438, 1uF
+
+C84, 1uF
+
+R361, 0ohms
+
+C432, 0.1uF
+
+R134, 4.7kohms
+
+R155, 4.7kohms
+
+C3, 1uF
+
+C277, 0.1uF
+
+C29, 1uF
+
+R200, 10Kohms
+
+R318, 47Kohms
+
+C460, 0.01uF
+
+R159, 4.7kohms
+
+C421, 0.1uF
+
+C174, 22uF
+
+C215, 0.1uF
+
+C256, 0.1uF
+
+C31, 1uF
+
+C218, 0.1uF
+
+R298, 200ohms
+
+R63, 10Kohms
+
+R201, 10Kohms
+
+R97, 0ohms
+
+C442, 1uF
+
+R144, 4.7kohms
+
+C195, 0.1uF
+
+R226, 10Kohms
+
+C13, 1uF
+
+C198, 0.1uF
+
+C358, 0.1uF
+
+C67, 0.1uF
+
+C199, 0.1uF
+
+C389, 0.1uF
+
+C204, 0.1uF
+
+R165, 4.7kohms
+
+R247, 33ohms
+
+C110, 10uF
+
+R340, 21,5Kohms
+
+C219, 0.1uF
+
+C409, 0.1uF
+
+C452, 10uF
+
+C184, 22uF
+
+C225, 0.1uF
+
+C266, 0.1uF
+
+R26, 0ohms
+
+R180, 10Kohms
+
+R181, 4.7kohms
+
+R371, 10Kohms
+
+C462, 0.01uF
+
+R154, 10Kohms
+
+R175, 10Kohms
+
+C307, 0.1uF
+
+C32, 1uF
+
+C380, 0.1uF
+
+C448, 22uF
+
+C241, 0.1uF
+
+C431, 0.1uF
+
+C214, 0.1uF
+
+C235, 0.1uF
+
+C276, 0.1uF
+
+C240, 0.1uF
+
+C400, 0.1uF
+
+R64, 10Kohms
+
+R81, 0ohms
+
+R98, 0ohms
+
+C194, 0.1uF
+
+R185, 10kohms
+
+R246, 33ohms
+
+C287, 0.1uF
+
+C477, 0.01uF
+
+R41, 0ohms
+
+R55, 82Kohms
+
+C70, 1uF
+
+R79, 0ohms
+
+R359, 0ohms
+
+C482, 0,047uF
+
+R164, 4.7kohms
+
+R205, 10Kohms
+
+C306, 0.1uF
+
+R39, 0ohms
+
+C59, 1uF
+
+C68, 0.1uF
+
+C85, 1uF
+
+C399, 0.1uF
+
+C103, 10uF
+
+C224, 0.1uF
+
+C245, 0.1uF
+
+C61, 1uF
+
+R169, 4.7kohms
+
+C419, 0.1uF
+
+C502, 0.22uF
+
+C234, 0.1uF
+
+R215, 10Kohms
+
+C286, 0.1uF
+
+R10, 10kohms
+
+L30, 0,47uH
+
+C45, 1uF
+
+C458, 0.01uF
+
+R211, 10Kohms
+
+C113, 10uF
+
+R195, 10kohms
+
+R3, 10kohms
+
+R7, 0ohms
+
+C120, 10uF
+
+R168, 4.7kohms
+
+C368, 0.1uF
+
+C101, 10uF
+
+C229, 0.1uF
+
+C441, 1uF
+
+C512, 0.22uF
+
+R184, 10kohms
+
+C255, 0.1uF
+
+R256, 33ohms
+
+R257, 33ohms
+
+R27, 0ohms
+
+R190, 10kohms
+
+C390, 0.1uF
+
+C480, 6pF
+
+R191, 10kohms
+
+R99, 0ohms
+
+C492, 0.22uF
+
+R204, 10Kohms
+
+R225, 10Kohms
+
+C296, 100uF
+
+C14, 1uF
+
+C33, 1uF
+
+R210, 10Kohms
+
+C410, 0.1uF
+
+C500, 0.22uF
+
+C251, 0.1uF
+
+R369, 10Kohms
+
+C123, 10uF
+
+C244, 0.1uF
+
+C265, 0.1uF
+
+C316, 0.1uF
+
+C108, 10uF
+
+C228, 0.1uF
+
+R65, 4.7kohms
+
+R82, 0ohms
+
+C429, 0.1uF
+
+C522, 4,7uF
+
+R235, 10Kohms
+
+C71, 1uF
+
+C86, 1uF
+
+C133, 10uF
+
+R194, 10kohms
+
+C275, 0.1uF
+
+C326, 0.1uF
+
+C297, 100uF
+
+C487, 0.22uF
+
+C250, 0.1uF
+
+C69, 1uF
+
+R179, 10Kohms
+
+C451, 22uF
+
+R214, 10Kohms
+
+R245, 33ohms
+
+R276, 10Kohms
+
+C317, 0.1uF
+
+R42, 0ohms
+
+C490, 0.22uF
+
+R221, 10Kohms
+
+C254, 0.1uF
+
+C285, 0.1uF
+
+C336, 0.1uF
+
+R11, 10kohms
+
+L31, 0,47uH
+
+C510, 0.22uF
+
+C239, 0.1uF
+
+C439, 1uF
+
+R103, 0ohms
+
+R255, 33ohms
+
+R286, 1kohms
+
+C15, 1uF
+
+R178, 4.7kohms
+
+C111, 10uF
+
+C261, 0.1uF
+
+C461, 0.01uF
+
+C143, 10uF
+
+C264, 0.1uF
+
+C295, 0.1uF
+
+C346, 0.1uF
+
+R267, 2.49kohms
+
+C507, 0.22uF
+
+C46, 1uF
+
+R66, 10Kohms
+
+R83, 0ohms
+
+C315, 0.1uF
+
+R316, 47Kohms
+
+C327, 0.1uF
+
+L29, 2.2uH
+
+C238, 0.1uF
+
+C72, 1uF
+
+R189, 10kohms
+
+C449, 22uF
+
+R113, 4.7kohms
+
+R234, 10Kohms
+
+C325, 0.1uF
+
+R296, 200ohms
+
+C130, 10uF
+
+C478, 0.01uF
+
+R209, 10Kohms
+
+C459, 0.01uF
+
+C153, 10uF
+
+C274, 0.1uF
+
+R275, 1.6kohms
+
+C4, 1uF
+
+R9, 10kohms
+
+R220, 10Kohms
+
+C520, 4,7uF
+
+C87, 1uF
+
+R123, 4.7kohms
+
+C335, 0.1uF
+
+C356, 0.1uF
+
+R12, 10kohms
+
+R28, 0ohms
+
+C260, 0.1uF
+
+C121, 10uF
+
+C249, 0.1uF
+
+C102, 10uF
+
+C163, 10uF
+
+R244, 33ohms
+
+R305, 10Kohms
+
+C366, 0.1uF
+
+C16, 1uF
+
+R30, 0ohms
+
+R67, 4.7kohms
+
+C271, 0.1uF
+
+C481, 0,047uF
+
+C562, 0,1uF
+
+C304, 0.1uF
+
+R285, 1kohms
+
+R43, 4.7kohms
+
+C73, 1uF
+
+R84, 0ohms
+
+C501, 0.22uF
+
+R133, 4.7kohms
+
+C284, 0.1uF
+
+C345, 0.1uF
+
+C376, 0.1uF
+
+C34, 1uF
+
+R188, 10kohms
+
+C488, 0.22uF
+
+C90, 1uF
+
+C491, 0.22uF
+
+C173, 22uF
+
+R315, 47Kohms
+
+R346, 1,5Kohms
+
+C118, 10uF
+
+R208, 10Kohms
+
+C508, 0.22uF
+
+R219, 10Kohms
+
+C511, 0.22uF
+
+R143, 4.7kohms
+
+R295, 200ohms
+
+C406, 0.1uF
+
+R13, 10kohms
+
+C47, 1uF
+
+C109, 10uF
+
+C88, 1uF
+
+C112, 10uF
+
+C183, 22uF
+
+R254, 33ohms
+
+C355, 0.1uF
+
+C386, 0.1uF
+
+C17, 1uF
+
+R230, 10Kohms
+
+C131, 10uF
+
+R199, 10kohms
+
+C479, 6pF
+
+C203, 0.1uF
+
+C294, 0.1uF
+
+C365, 0.1uF
+
+R287, 1kohms
+
+C497, 0.22uF
+
+C248, 0.1uF
+
+C259, 0.1uF
+
+C122, 10uF
+
+R153, 4.7kohms
+
+C314, 0.1uF
+
+C375, 0.1uF
+
+R4, 0ohms
+
+R307, 301ohms
+
+C517, 0.22uF
+
+R68, 0ohms
+
+R241, 33ohms
+
+C521, 4,7uF
+
+C193, 0.1uF
+
+R345, 33Kohms
+
+R356, 0ohms
+
+R100, 0ohms
+
+C270, 0.1uF
+
+R70, 0ohms
+
+C281, 0.1uF
+
+C489, 0.22uF
+
+C213, 0.1uF
+
+C405, 0.1uF
+
+C396, 0.1uF
+
+C347, 0.1uF
+
+C140, 10uF
+
+R44, 10Kohms
+
+C301, 100uF
+
+C509, 0.22uF
+
+R163, 4.7kohms
+
+C385, 0.1uF
+
+C416, 0.1uF
+
+R29, 0ohms
+
+C50, 1uF
+
+C74, 1uF
+
+R85, 0ohms
+
+C132, 4,7uF
+
+C223, 0.1uF
+
+C324, 0.1uF
+
+R355, 0ohms
+
+R366, 0ohms
+
+R14, 10kohms
+
+R31, 0ohms
+
+C48, 1uF
+
+C498, 0.22uF
+
+R229, 10Kohms
+
+R173, 10Kohms
+
+C395, 0.1uF
+
+C426, 0.1uF
+
+R317, 47Kohms
+
+R218, 10Kohms
+
+C518, 0.22uF
+
+C91, 1uF
+
+C233, 0.1uF
+
+R274, 22ohms
+
+C415, 0.1uF
+
+R297, 200ohms
+
+C35, 1uF
+
+R198, 10kohms
+
+R101, 0ohms
+
+C89, 1uF
+
+C499, 0.22uF
+
+R183, 10kohms
+
+C334, 0.1uF
+
+R365, 0ohms
+
+R376, 10Kohms
+
+C8, 1uF
+
+C128, 10uF
+
+R240, 1Mohms
+
+C119, 10uF
+
+C269, 0.1uF
+
+C519, 0.22uF
+
+R203, 10Kohms
+
+C425, 0.1uF
+
+C436, 330uF
+
+C18, 1uF
+
+L33, 2,2uH
+
+C141, 10uF
+
+R251, 33ohms
+
+R102, 0ohms
+
+C243, 0.1uF
+
+R375, 10Kohms
+
+C20, 1uF
+
+C258, 0.1uF
+
+C311, 0.1uF
+
+C142, 10uF
+
+R193, 10kohms
+
+R304, 10Kohms
+
+C435, 330uF
+
+C446, 22uF
+
+R110, 4.7kohms
+
+C280, 0.1uF
+
+R69, 0ohms
+
+C291, 0.1uF
+
+R213, 10Kohms
+
+R284, 1kohms
+
+C357, 0.1uF
+
+C150, 10uF
+
+C300, 100uF
+
+R71, 0ohms
+
+R86, 0ohms
+
+C253, 0.1uF
+
+C445, 22uF
+
+C5, 1uF
+
+R32, 0ohms
+
+R45, 10Kohms
+
+C75, 1uF
+
+C92, 1uF
+
+R112, 4.7kohms
+
+R223, 10Kohms
+
+C344, 0.1uF
+
+R396, 1kohms
+
+R15, 10kohms
+
+C36, 1uF
+
+C49, 1uF
+
+C279, 0.1uF
+
+C529, 18pF
+
+C263, 0.1uF
+
+R314, 47Kohms
+
+C456, 27pF
+
+C21, 1uF
+
+C138, 10uF
+
+C51, 1uF
+
+C129, 10uF
+
+R261, 33ohms
+
+C152, 10uF
+
+R233, 10Kohms
+
+R294, 200ohms
+
+C1, 1uF
+
+C19, 1uF
+
+L34, 6.8uH
+
+R228, 10Kohms
+
+R111, 4.7kohms
+
+C321, 0.1uF
+
+R122, 4.7kohms
+
+C273, 0.1uF
+
+C476, 0.01uF
+
+C367, 0.1uF
+
+C268, 0.1uF
+
+C528, 18pF
+
+R87, 0ohms
+
+C162, 10uF
+
+R243, 33ohms
+
+C354, 0.1uF
+
+C455, 10uF
+
+C107, 10uF
+
+L17, 3,3uH
+
+R120, 4.7kohms
+
+C151, 10uF
+
+C93, 1uF
+
+C561, 0,1uF
+
+C283, 0.1uF
+
+C486, 0.22uF
+
+C160, 10uF
+
+R250, 33ohms
+
+R72, 0ohms
+
+R249, 33ohms
+
+C303, 0.1uF
+
+C364, 0.1uF
+
+C465, 0.01uF
+
+C506, 0.22uF
+
+R16, 10kohms
+
+C310, 0.1uF
+
+C76, 1uF
+
+C309, 0.1uF
+
+R132, 4.7kohms
+
+R253, 33ohms
+
+R337, 31,6Kohms
+
+R33, 0ohms
+
+C290, 0.1uF
+
+C139, 10uF
+
+R271, 49,9ohms
+
+C571, 0.1uF
+
+C293, 0.1uF
+
+C374, 0.1uF
+
+L1, 4,7uH
+
+R5, 0ohms
+
+C22, 1uF
+
+C37, 1uF
+
+R46, 10Kohms
+
+R121, 4.7kohms
+
+C289, 0.1uF
+
+C172, 0.1uF
+
+C313, 0.1uF
+
+R344, 33Kohms
+
+C106, 10uF
+
+R108, 4.7kohms
+
+C52, 1uF
+
+C161, 10uF
+
+C331, 15pF
+
+R142, 4.7kohms
+
+R263, 33ohms
+
+C485, 0.22uF
+
+C117, 10uF
+
+C148, 10uF
+
+C560, 0,1uF
+
+R90, 0ohms
+
+C559, 0,1uF
+
+C323, 0.1uF
+
+C384, 0.1uF
+
+C505, 0.22uF
+
+C496, 0.22uF
+
+C278, 0.1uF
+
+R88, 0ohms
+
+C202, 0.1uF
+
+R273, 240ohms
+
+C404, 0.1uF
+
+C516, 0.22uF
+
+C377, 0.1uF
+
+R260, 33ohms
+
+R73, 0ohms
+
+C94, 1uF
+
+C182, 22uF
+
+C333, 0.1uF
+
+R354, 0ohms
+
+R17, 10kohms
+
+R130, 4.7kohms
+
+C320, 0.1uF
+
+C77, 1uF
+
+R259, 33ohms
+
+R152, 4.7kohms
+
+R283, 1kohms
+
+C394, 0.1uF
+
+R1, 10kohms
+
+R347, 12,4Kohms
+
+C170, 22uF
+
+R47, 0ohms
+
+R109, 4.7kohms
+
+R301, 10Kohms
+
+C569, 10uF
+
+C343, 0.1uF
+
+C414, 0.1uF
+
+C116, 10uF
+
+C127, 10uF
+
+C23, 1uF
+
+R34, 0ohms
+
+C53, 1uF
+
+C149, 10uF
+
+R281, 1Kohms
+
+C192, 0.1uF
+
+R293, 200ohms
+
+R364, 0ohms
+
+C495, 0.22uF
+
+C137, 10uF
+
+C40, 1uF
+
+R248, 33ohms
+
+R131, 4.7kohms
+
+C299, 100uF
+
+C212, 0.1uF
+
+R313, 47Kohms
+
+C424, 0.1uF
+
+C515, 0.22uF
+
+C38, 1uF
+
+C308, 0.1uF
+
+C319, 0.1uF
+
+R162, 4.7kohms
+
+C353, 0.1uF
+
+R374, 10Kohms
+
+C407, 0.1uF
+
+R118, 4.7kohms
+
+R270, 49,9ohms
+
+C171, 22uF
+
+C341, 0.1uF
+
+C222, 0.1uF
+
+C363, 0.1uF
+
+C434, 330uF
+
+C126, 10uF
+
+C147, 10uF
+
+R140, 4.7kohms
+

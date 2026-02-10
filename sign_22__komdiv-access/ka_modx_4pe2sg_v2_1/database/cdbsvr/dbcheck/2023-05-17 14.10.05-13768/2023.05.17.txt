@@ -1,0 +1,456 @@
+[2023.05.17 14:10:05] [0000m.00s.226ms] [0] WELCOME
+[2023.05.17 14:10:05] [0000m.00s.226ms] [1] iCDB Diagnostic ver.2.208, dhnYMnhXp8dNyuYVKAHyZg, build:17285499 created 2020-09-30 12:47:15, sources stamp:dhnYMnhXp8dNyuYVKAHyZg
+[2023.05.17 14:10:05] [0000m.00s.226ms] [1] Copyright Siemens 2020\r\n\r\nTHIS WORK CONTAINS TRADE SECRET AND CONFIDENTIAL\r\nINFORMATION WHICH ARE THE PROPERTY OF MENTOR\r\nGRAPHICS CORPORATION OR ITS LICENSORS AND IS\r\nSUBJECT TO LICENSE TERMS.
+[2023.05.17 14:10:05] [0000m.00s.226ms] [1] Base flow version [VX.2.8]
+[2023.05.17 14:10:05] [0000m.00s.226ms] [1] Install Id [2255256], Flow Id [PADS Professional VX.2.8], Full Flow Name [PADS Pro Tools VX.2.8], Exact Access Date [2020/10/01]
+[2023.05.17 14:10:05] [0000m.00s.227ms] [1] Machine [VTRM-6]  IP [10.210.26.88,127.0.0.1,192.168.56.1]  User [pmaerovskaya]  PID [13768]
+[2023.05.17 14:10:05] [0000m.00s.227ms] [1] Operating system [Microsoft Windows 10 Business Edition, 64-bit (build 19045)]
+[2023.05.17 14:10:05] [0000m.00s.227ms] [1] Current working dir [C:\Work_project\KA_MOD_X\pads-ka-modx-4pe2sg-v2-1]
+[2023.05.17 14:10:05] [0000m.00s.227ms] [1] PATH [C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\common\win64\lib;C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\common\win64\jre\default\bin;C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\common\win32\lib;C:\MentorGraphics\PADSProVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\PADSProVX.2.8\MGC_HOME.ixw\lib;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;C:\Program Files (x86)\HP\IdrsOCR_15.3.1129.0\;C:\Users\pmayarkovskaya\AppData\Local\Microsoft\WindowsApps;C:\Users\pmayarkovskaya\AppData\Local\Programs\Git\cmd]
+[2023.05.17 14:10:05] [0000m.00s.227ms] [1] SDD_HOME [C:\MentorGraphics\PADSProVX.2.8\SDD_HOME] on file system [NTFS]
+[2023.05.17 14:10:05] [0000m.00s.227ms] [1] SDD_PLATFORM [win64]
+[2023.05.17 14:10:05] [0000m.00s.227ms] [1] WDIR [C:\WDIR\PADSProVX.2.8;C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\standard;]
+[2023.05.17 14:10:05] [0000m.00s.227ms] [1] Local iCDB working dir [C:\WDIR\PADSProVX.2.8\iCDB] on file system [NTFS]
+[2023.05.17 14:10:05] [0000m.00s.293ms] [2] Diagnostic: Snapshot: DxD
+[2023.05.17 14:10:05] [0000m.00s.293ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.05.17 14:10:05] [0000m.00s.293ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: SnapshotCheck: DxDCompView (regular)
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.05.17 14:10:05] [0000m.00s.294ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.05.17 14:10:05] [0000m.00s.294ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.05.17 14:10:05] [0000m.00s.295ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.05.17 14:10:05] [0000m.00s.295ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.05.17 14:10:05] [0000m.00s.295ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.05.17 14:10:05] [0000m.00s.295ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.05.17 14:10:05] [0000m.00s.295ms] [1] Diagnostic: Check failed on Snapshot: DxD
+[2023.05.17 14:10:05] [0000m.00s.295ms] [2] Diagnostic: Block: main
+[2023.05.17 14:10:05] [0000m.00s.295ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.296ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.05.17 14:10:05] [0000m.00s.296ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.297ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.05.17 14:10:05] [0000m.00s.297ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.297ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.05.17 14:10:05] [0000m.00s.297ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.05.17 14:10:05] [0000m.00s.298ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.05.17 14:10:05] [0000m.00s.299ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.05.17 14:10:05] [0000m.00s.301ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.05.17 14:10:05] [0000m.00s.305ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.05.17 14:10:05] [0000m.00s.305ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.05.17 14:10:05] [0000m.00s.305ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.05.17 14:10:05] [0000m.00s.306ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.05.17 14:10:05] [0000m.00s.306ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.05.17 14:10:05] [0000m.00s.306ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.05.17 14:10:05] [0000m.00s.306ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.05.17 14:10:05] [0000m.00s.306ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.05.17 14:10:05] [0000m.00s.306ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.05.17 14:10:05] [0000m.00s.306ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.05.17 14:10:05] [0000m.00s.307ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.308ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.308ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.308ms] [2] Diagnostic: Snapshot: DxD check finished.
+[2023.05.17 14:10:05] [0000m.00s.319ms] [2] Diagnostic: Snapshot: __ise_DxD
+[2023.05.17 14:10:05] [0000m.00s.319ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.05.17 14:10:05] [0000m.00s.319ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.320ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.05.17 14:10:05] [0000m.00s.320ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.05.17 14:10:05] [0000m.00s.320ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.05.17 14:10:05] [0000m.00s.320ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.05.17 14:10:05] [0000m.00s.320ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.05.17 14:10:05] [0000m.00s.320ms] [2] Diagnostic: Snapshot: __ise_DxD check finished.
+[2023.05.17 14:10:05] [0000m.00s.329ms] [2] Diagnostic: Snapshot: pads-ka-modx-4pe2sg-v2-1_layout_temp
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: SnapshotCheck: DxDCompView (regular)
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.05.17 14:10:05] [0000m.00s.330ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.05.17 14:10:05] [0000m.00s.330ms] [1] Diagnostic: Check failed on Snapshot: pads-ka-modx-4pe2sg-v2-1_layout_temp
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: Block: main
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.05.17 14:10:05] [0000m.00s.330ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.331ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.05.17 14:10:05] [0000m.00s.331ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.331ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.05.17 14:10:05] [0000m.00s.331ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.05.17 14:10:05] [0000m.00s.332ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.05.17 14:10:05] [0000m.00s.332ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.05.17 14:10:05] [0000m.00s.332ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.05.17 14:10:05] [0000m.00s.333ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.334ms] [2] Diagnostic: Snapshot: pads-ka-modx-4pe2sg-v2-1_layout_temp check finished.
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: Snapshot: pads-ka-modx-4pe2sg-v2-1
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: DxDCompView (regular)
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.05.17 14:10:05] [0000m.00s.346ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.05.17 14:10:05] [0000m.00s.346ms] [1] Diagnostic: Check failed on Snapshot: pads-ka-modx-4pe2sg-v2-1
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: Block: main
+[2023.05.17 14:10:05] [0000m.00s.346ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.347ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.05.17 14:10:05] [0000m.00s.347ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.347ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.05.17 14:10:05] [0000m.00s.347ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.347ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.05.17 14:10:05] [0000m.00s.347ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.05.17 14:10:05] [0000m.00s.348ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.05.17 14:10:05] [0000m.00s.349ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.05.17 14:10:05] [0000m.00s.349ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.05.17 14:10:05] [0000m.00s.349ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.05.17 14:10:05] [0000m.00s.349ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.05.17 14:10:05] [0000m.00s.349ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.05.17 14:10:05] [0000m.00s.349ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.350ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.351ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.351ms] [2] Diagnostic: Snapshot: pads-ka-modx-4pe2sg-v2-1 check finished.
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: Snapshot: pads-ka-modx-4pe2sg-v2-1_RefSync
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: SnapshotCheck: DxDCompView (regular)
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.05.17 14:10:05] [0000m.00s.404ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.05.17 14:10:05] [0000m.00s.404ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.05.17 14:10:05] [0000m.00s.405ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.05.17 14:10:05] [0000m.00s.405ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.05.17 14:10:05] [0000m.00s.405ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.05.17 14:10:05] [0000m.00s.405ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.05.17 14:10:05] [0000m.00s.405ms] [1] Diagnostic: Check failed on Snapshot: pads-ka-modx-4pe2sg-v2-1_RefSync
+[2023.05.17 14:10:05] [0000m.00s.405ms] [2] Diagnostic: Block: main
+[2023.05.17 14:10:05] [0000m.00s.405ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.405ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.05.17 14:10:05] [0000m.00s.405ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.405ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.05.17 14:10:05] [0000m.00s.405ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.406ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.05.17 14:10:05] [0000m.00s.406ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.05.17 14:10:05] [0000m.00s.406ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.05.17 14:10:05] [0000m.00s.406ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.05.17 14:10:05] [0000m.00s.406ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.05.17 14:10:05] [0000m.00s.407ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.05.17 14:10:05] [0000m.00s.408ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.05.17 14:10:05] [0000m.00s.408ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.05.17 14:10:05] [0000m.00s.408ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.05.17 14:10:05] [0000m.00s.408ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.05.17 14:10:05] [0000m.00s.408ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.05.17 14:10:05] [0000m.00s.408ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.05.17 14:10:05] [0000m.00s.408ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.05.17 14:10:05] [0000m.00s.408ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.05.17 14:10:05] [0000m.00s.408ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.05.17 14:10:05] [0000m.00s.408ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.409ms] [2] Diagnostic: Snapshot: pads-ka-modx-4pe2sg-v2-1_RefSync check finished.
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: Snapshot: pads-ka-modx-4pe2sg-v2-1_LDDTemp
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: SnapshotCheck: DxDCompView (regular)
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.05.17 14:10:05] [0000m.00s.472ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.05.17 14:10:05] [0000m.00s.472ms] [1] Diagnostic: Check failed on Snapshot: pads-ka-modx-4pe2sg-v2-1_LDDTemp
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: Block: main
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.05.17 14:10:05] [0000m.00s.472ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.473ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.05.17 14:10:05] [0000m.00s.473ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.473ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.05.17 14:10:05] [0000m.00s.473ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.05.17 14:10:05] [0000m.00s.474ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.05.17 14:10:05] [0000m.00s.474ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.05.17 14:10:05] [0000m.00s.474ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.05.17 14:10:05] [0000m.00s.475ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.05.17 14:10:05] [0000m.00s.475ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.05.17 14:10:05] [0000m.00s.475ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.05.17 14:10:05] [0000m.00s.476ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.05.17 14:10:05] [0000m.00s.477ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.05.17 14:10:05] [0000m.00s.477ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.05.17 14:10:05] [0000m.00s.477ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.05.17 14:10:05] [0000m.00s.477ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.05.17 14:10:05] [0000m.00s.477ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.477ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.477ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.477ms] [2] Diagnostic: Snapshot: pads-ka-modx-4pe2sg-v2-1_LDDTemp check finished.
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: Snapshot: clipboard_a.kondratenko_PC-0013
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.05.17 14:10:05] [0000m.00s.493ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.05.17 14:10:05] [0000m.00s.493ms] [1] Diagnostic: Check failed on Snapshot: clipboard_a.kondratenko_PC-0013
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: Block: main
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.05.17 14:10:05] [0000m.00s.493ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.05.17 14:10:05] [0000m.00s.494ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.05.17 14:10:05] [0000m.00s.495ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.05.17 14:10:05] [0000m.00s.495ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.05.17 14:10:05] [0000m.00s.495ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.05.17 14:10:05] [0000m.00s.495ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.05.17 14:10:05] [0000m.00s.495ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.05.17 14:10:05] [0000m.00s.495ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.05.17 14:10:05] [0000m.00s.495ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.05.17 14:10:05] [0000m.00s.495ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.05.17 14:10:05] [0000m.00s.495ms] [2] Diagnostic: Snapshot: clipboard_a.kondratenko_PC-0013 check finished.
+[2023.05.17 14:10:05] [0000m.00s.496ms] [0] Diagnostic: FINISH
+[2023.05.17 14:10:05] [0000m.00s.496ms] [0] .

@@ -1,0 +1,3980 @@
+
+                               Forward Annotation
+                               ------------------
+
+                       01:00 PM Thursday, August 03, 2023
+                   Job Name: C:\WDIR\MCH23\PRJ\PCB\MCH_v.1.pcb
+
+
+Version:  01.01.00
+
+     A new Target PDB will be created from the Central Library to satisfy the parts
+      requirements of the iCDB.
+
+     The schematic source is a Common Data Base.
+
+     The AllowAlphaRefDes status indicates that reference
+      designators containing all alpha characters should be deleted
+      and the relevant symbols repackaged.
+
+
+
+     Common Data Base has been read
+
+     Target PDB Name: Work\Layout_Temp\PartsDB.pdb
+
+     Number of Part Numbers: 52
+          Part Numb: APT1608SRCPRV -> Vend Part: APT1608SRCPRV 
+          Part Numb: AP62600SJ-7 -> Vend Part: AP62600SJ-7 
+          Part Numb: BAT54C,215 -> Vend Part: BAT54C,215 
+          Part Numb: BLM15PD800SN1 -> Vend Part: BLM15PD800SN1 
+          Part Numb: BLM21PG121SN1 -> Vend Part: BLM21PG121SN1 
+          Part Numb: CR0402-FX-33R0-G -> Vend Part: CR0402-FX-33R0-G 
+          Part Numb: CR0402-FX-1000-G -> Vend Part: CR0402-FX-1000-G 
+          Part Numb: CR0402-FX-1001-G -> Vend Part: CR0402-FX-1001-G 
+          Part Numb: CR0402-FX-1002-G -> Vend Part: CR0402-FX-1002-G 
+          Part Numb: CR0402-FX-2001-G -> Vend Part: CR0402-FX-2001-G 
+          Part Numb: CR0402-FX-2201-G -> Vend Part: CR0402-FX-2201-G 
+          Part Numb: CR0402-FX-2700-G -> Vend Part: CR0402-FX-2700-G 
+          Part Numb: CR0402-FX-3000-G -> Vend Part: CR0402-FX-3000-G 
+          Part Numb: CR0402-FX-4300-G -> Vend Part: CR0402-FX-4300-G 
+          Part Numb: CR0402-FX-4532-G -> Vend Part: CR0402-FX-4532-G 
+          Part Numb: CR0402-FX-4701-G -> Vend Part: CR0402-FX-4701-G 
+          Part Numb: CR0402-FX-6191-G -> Vend Part: CR0402-FX-6191-G 
+          Part Numb: CR0402-FX-6200-G -> Vend Part: CR0402-FX-6200-G 
+          Part Numb: CR0402-FX-6651-G -> Vend Part: CR0402-FX-6651-G 
+          Part Numb: CR0402-JW-000-G -> Vend Part: CR0402-JW-000-G 
+          Part Numb: CR0603-JW-106-E -> Vend Part: CR0603-JW-106-E 
+          Part Numb: ECS-250-12-33-AGN-TR3 -> Vend Part: ECS-250-12-33-AGN-TR3 
+          Part Numb: GRM21BR60J226ME39L -> Vend Part: GRM21BR60J226ME39L 
+          Part Numb: GRM31CR61A476ME15L -> Vend Part: GRM31CR61A476ME15L 
+          Part Numb: GRM32ER71E226KE15L -> Vend Part: GRM32ER71E226KE15L 
+          Part Numb: GRM155R60J106ME47D -> Vend Part: GRM155R60J106ME47D 
+          Part Numb: GRM155R61C103KA01 -> Vend Part: GRM155R61C103KA01 
+          Part Numb: GRM155R70J105KA12 -> Vend Part: GRM155R70J105KA12 
+          Part Numb: GRM155R71C104KA88 -> Vend Part: GRM155R71C104KA88 
+          Part Numb: GRM188R61C225KAAD -> Vend Part: GRM188R61C225KAAD 
+          Part Numb: GRM1555C1H150FZ01 -> Vend Part: GRM1555C1H150FZ01 
+          Part Numb: HDT0001 -> Vend Part: HDT0001 
+          Part Numb: IN-S63ASG -> Vend Part: IN-S63ASG 
+          Part Numb: IN-S63AS5A -> Vend Part: IN-S63AS5A 
+          Part Numb: IN-S63AS5B -> Vend Part: IN-S63AS5B 
+          Part Numb: IN-S63AS5Y -> Vend Part: IN-S63AS5Y 
+          Part Numb: IP101GR -> Vend Part: IP101GR 
+          Part Numb: LQH32PN4R7NN0 -> Vend Part: LQH32PN4R7NN0 
+          Part Numb: NTJD4001NT1G -> Vend Part: NTJD4001NT1G 
+          Part Numb: PCA9554PW -> Vend Part: PCA9554PW 
+          Part Numb: PLS-10 -> Vend Part: PLS-10 
+          Part Numb: SEAF-50-065-S-08-2-A-K-TR -> Vend Part: SEAF-50-065-S-08-2-A-K-TR 
+          Part Numb: SN74AXC8T245RJWR -> Vend Part: SN74AXC8T245RJWR 
+          Part Numb: SRP5030T-1R2M -> Vend Part: SRP5030T-1R2M 
+          Part Numb: STM32F439ZGT6 -> Vend Part: STM32F439ZGT6 
+          Part Numb: TestPin -> Vend Part: TestPin 
+          Part Numb: TPS7A8400ARGRR -> Vend Part: TPS7A8400ARGRR 
+          Part Numb: uTCA_MCH1_edge_finger -> Vend Part: uTCA_MCH1_edge_finger 
+          Part Numb: U77-A461M-2081_with_4xUE76-A20-3000T -> Vend Part: U77-A461M-2081_with_4xUE76-A20-3000T 
+          Part Numb: VSC7425XJG-02 -> Vend Part: VSC7425XJG-02 
+          Part Numb: VSC8244XHG -> Vend Part: VSC8244XHG 
+          Part Numb: 1206GC102KAT1A -> Vend Part: 1206GC102KAT1A 
+
+     Number of Part Names: 0
+
+     Number of Part Labels: 0
+
+
+     Checking for value differences between symbol properties and PartsDB properties
+
+    WARNING: Block main, Page mcmc, Symbol $1I14176:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I14175:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I13677:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page board, Symbol $7I5713:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I8810:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I8813:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I8809:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I8812:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I8464:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I8461:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7739:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7734:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7736:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7605:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7602:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7600:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7468:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7466:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7471:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I14147:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10534:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10535:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10536:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10533:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10460:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10457:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10458:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10459:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10419:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10420:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10400:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10381:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I8410:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I8391:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page phy x4, Symbol $11I4491:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I14129:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I8372:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page phy x4, Symbol $11I4366:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page phy x4, Symbol $11I3874:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page phy x4, Symbol $11I3707:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page phy x4, Symbol $11I3708:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page phy x4, Symbol $11I3706:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I2383:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I2380:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I2379:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I2090:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I1907:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I1905:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I6170:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I6174:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I3202:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I3188:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I3184:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I3176:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I3181:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I3173:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I3180:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I3183:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7331:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I13702:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7364:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I6171:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I6113:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I6109:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I6110:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5997:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5994:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5995:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5938:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5940:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5937:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5881:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5883:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5761:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5880:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5757:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I5758:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7326:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I8353:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I7328:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I14282:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4735:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4716:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4697:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4526:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4508:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4490:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4469:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4433:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4414:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4394:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4329:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I9447:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I6658:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I6971:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I6954:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I5240:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I3172:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I3042:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1349:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1341:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1326:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1340:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1339:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1350:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1348:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1296:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1294:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1276:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1275:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1274:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1256:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1295:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I966:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I967:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I3509:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I946:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I927:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I965:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I867:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I850:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I832:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I763:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I762:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I745:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I521:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I945:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I3175:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I4988:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I1869:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I1867:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I1868:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I14360:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10897:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4.7Kohms
+     PartsDB Property: Value = 4,700ohms
+
+    WARNING: Block main, Page phy x4, Symbol $11I7585:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page power, Symbol $10I7054:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page power, Symbol $10I6845:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page power, Symbol $10I6029:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page power, Symbol $10I6013:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page power, Symbol $10I5684:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page power, Symbol $10I5711:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page power, Symbol $10I5604:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page power, Symbol $10I5235:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9050:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9048:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9046:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9044:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9038:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9042:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9040:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9036:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9028:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9026:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9020:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8301:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9016:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9030:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8289:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8291:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9024:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9022:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9018:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8293:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8299:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9014:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9012:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8295:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8297:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9034:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9032:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8267:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8271:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8269:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8279:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8283:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8281:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8287:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8285:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8265:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7387:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8273:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8275:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8263:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7389:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7385:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7363:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7321:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7371:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7335:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7339:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7333:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7355:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7369:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7359:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7383:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7365:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8277:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7361:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7357:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7329:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7367:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7341:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7317:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7353:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7323:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7331:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I7313:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6804:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6806:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6802:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6788:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6796:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6794:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6792:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6790:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6786:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6780:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6782:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6800:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6798:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6784:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6808:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6810:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5567:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5565:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5543:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5557:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5555:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5553:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5551:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5549:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5541:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5537:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5547:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5539:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5561:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4888:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4874:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4896:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4880:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4890:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4876:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4878:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4894:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4892:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4882:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4870:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4872:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4884:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5545:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4886:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5559:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I5563:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4773:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4250:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4234:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4260:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4246:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4254:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4256:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4262:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4264:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4248:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4258:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4252:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4228:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4232:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4222:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4216:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4214:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4206:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4226:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4224:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4210:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3125:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3123:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3105:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3115:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3041:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3043:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3119:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3103:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3111:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3089:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3109:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3087:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3101:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3099:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3093:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3039:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3045:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3121:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3107:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3095:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3097:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3091:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3117:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3113:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3027:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2991:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2995:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3037:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2981:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3031:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3029:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3033:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3003:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2979:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3005:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2997:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2993:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I3035:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2967:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2973:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2465:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2463:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2461:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2455:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2417:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2415:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2413:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2387:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2401:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2449:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2459:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2457:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2453:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2447:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2393:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2425:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2411:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2451:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2399:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2423:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2123:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2111:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2125:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2127:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2135:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2133:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2109:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2121:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2103:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2097:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2043:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I2045:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I1937:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I1935:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I1929:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I1923:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I1871:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I1865:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I1836:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I1734:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5554:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5558:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5547:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5556:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5545:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5560:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5541:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5450:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5452:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5456:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5421:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5187:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5184:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5180:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5176:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5174:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5172:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5182:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5178:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5170:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5074:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4846:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4850:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4856:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4863:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4854:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4867:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4865:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4869:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4734:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4728:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4742:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4740:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4676:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4670:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4641:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4543:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5537:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4919:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4918:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4866:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4867:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4815:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4814:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4763:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4762:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4711:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4710:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4659:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page board, Symbol $7I4658:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2932:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2934:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2920:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2930:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2922:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2916:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2928:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2912:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2801:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2789:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2795:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2803:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2729:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2735:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2699:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page level translation, Symbol $12I2641:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I7068:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I7067:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I7066:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I7065:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I7064:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I7063:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I7061:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I7062:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6787:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6786:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6788:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6785:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6783:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6782:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6781:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6784:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6507:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6501:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6503:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6508:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6506:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6505:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6504:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I6502:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I5888:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I5887:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I5885:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I5886:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I5688:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I5686:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I5685:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I5687:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I3172:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I3161:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I3148:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I3136:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I3165:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I3130:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I2837:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I2748:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I2966:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I2960:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I2978:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I2895:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I1550:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I1551:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I1552:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I1553:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I9247:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I6541:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I5633:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I5266:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page power, Symbol $10I6605:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I3610:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I1329:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I1259:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I930:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page sfpp, Symbol $9I589:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I3606:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I3604:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I1806:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I3608:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I1812:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I3495:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I1810:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I1808:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I3491:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I3497:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I3493:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I11010:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R71C104KA88
+      Symbol Property: Value = 0.1uF
+     PartsDB Property: Value = 0.0000001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9054:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9056:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9052:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I9010:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8194:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I8196:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6645:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6647:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4806:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4802:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4179:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4155:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I4129:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I1736:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5838:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5790:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I5766:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6828:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page eth switch power, Symbol $3I6830:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I6543:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I5662:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I1830:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R60J106ME47D
+      Symbol Property: Value = 10uF
+     PartsDB Property: Value = 0.00001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I1786:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM188R61C225KAAD
+      Symbol Property: Value = 2.2uF
+     PartsDB Property: Value = 0.0000022F
+
+    WARNING: Block main, Page mcmc, Symbol $1I1785:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM188R61C225KAAD
+      Symbol Property: Value = 2.2uF
+     PartsDB Property: Value = 0.0000022F
+
+    WARNING: Block main, Page level translation, Symbol $12I8772:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2001-G
+      Symbol Property: Value = 2Kohms
+     PartsDB Property: Value = 2,000ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I8754:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2001-G
+      Symbol Property: Value = 2Kohms
+     PartsDB Property: Value = 2,000ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10834:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2001-G
+      Symbol Property: Value = 2Kohms
+     PartsDB Property: Value = 2,000ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I10835:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2001-G
+      Symbol Property: Value = 2Kohms
+     PartsDB Property: Value = 2,000ohms
+
+    WARNING: Block main, Page phy x4, Symbol $11I3945:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2001-G
+      Symbol Property: Value = 2Kohms
+     PartsDB Property: Value = 2,000ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4631:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2001-G
+      Symbol Property: Value = 2Kohms
+     PartsDB Property: Value = 2,000ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4613:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2001-G
+      Symbol Property: Value = 2Kohms
+     PartsDB Property: Value = 2,000ohms
+
+    WARNING: Block main, Page eth switch, Symbol $2I4595:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2001-G
+      Symbol Property: Value = 2Kohms
+     PartsDB Property: Value = 2,000ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I9662:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2001-G
+      Symbol Property: Value = 2Kohms
+     PartsDB Property: Value = 2,000ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I9645:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2001-G
+      Symbol Property: Value = 2Kohms
+     PartsDB Property: Value = 2,000ohms
+
+    WARNING: Block main, Page phy x4, Symbol $11I7541:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-1001-G
+      Symbol Property: Value = 1Kohms
+     PartsDB Property: Value = 1,000ohms
+
+    WARNING: Block main, Page level translation, Symbol $12I3195:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-1001-G
+      Symbol Property: Value = 1Kohms
+     PartsDB Property: Value = 1,000ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I6937:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-1001-G
+      Symbol Property: Value = 1Kohms
+     PartsDB Property: Value = 1,000ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I6920:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-1001-G
+      Symbol Property: Value = 1Kohms
+     PartsDB Property: Value = 1,000ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1327:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-1001-G
+      Symbol Property: Value = 1Kohms
+     PartsDB Property: Value = 1,000ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I1257:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-1001-G
+      Symbol Property: Value = 1Kohms
+     PartsDB Property: Value = 1,000ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I538:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-1001-G
+      Symbol Property: Value = 1Kohms
+     PartsDB Property: Value = 1,000ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I928:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-1001-G
+      Symbol Property: Value = 1Kohms
+     PartsDB Property: Value = 1,000ohms
+
+    WARNING: Block main, Page sfpp, Symbol $9I3170:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 0.0000047H
+
+    WARNING: Block main, Page sfpp, Symbol $9I3133:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 0.0000047H
+
+    WARNING: Block main, Page sfpp, Symbol $9I3163:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 0.0000047H
+
+    WARNING: Block main, Page sfpp, Symbol $9I3146:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 0.0000047H
+
+    WARNING: Block main, Page sfpp, Symbol $9I2963:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 0.0000047H
+
+    WARNING: Block main, Page sfpp, Symbol $9I2803:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 0.0000047H
+
+    WARNING: Block main, Page sfpp, Symbol $9I2976:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 0.0000047H
+
+    WARNING: Block main, Page sfpp, Symbol $9I2892:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = LQH32PN4R7NN0
+      Symbol Property: Value = 4.7uH
+     PartsDB Property: Value = 0.0000047H
+
+    WARNING: Block main, Page board, Symbol $7I1214:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0603-JW-106-E
+      Symbol Property: Value = 10Mohms
+     PartsDB Property: Value = 10,000,000ohms
+
+    WARNING: Block main, Page board, Symbol $7I1197:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0603-JW-106-E
+      Symbol Property: Value = 10Mohms
+     PartsDB Property: Value = 10,000,000ohms
+
+    WARNING: Block main, Page board, Symbol $7I1161:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0603-JW-106-E
+      Symbol Property: Value = 10Mohms
+     PartsDB Property: Value = 10,000,000ohms
+
+    WARNING: Block main, Page board, Symbol $7I1178:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 1206GC102KAT1A
+      Symbol Property: Value = 0.001uF
+     PartsDB Property: Value = 0.000000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I4959:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM1555C1H150FZ01
+      Symbol Property: Value = 15pF
+     PartsDB Property: Value = 0.000000000015F
+
+    WARNING: Block main, Page mcmc, Symbol $1I4937:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM1555C1H150FZ01
+      Symbol Property: Value = 15pF
+     PartsDB Property: Value = 0.000000000015F
+
+    WARNING: Block main, Page power, Symbol $10I7058:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page power, Symbol $10I6851:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page power, Symbol $10I6018:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page power, Symbol $10I5692:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page power, Symbol $10I6656:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page power, Symbol $10I5385:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I4004:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page phy x4, Symbol $11I3962:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I4668:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I4650:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page eth switch, Symbol $2I4577:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I5729:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I5268:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R70J105KA12
+      Symbol Property: Value = 1uF
+     PartsDB Property: Value = 0.000001F
+
+    WARNING: Block main, Page mcmc, Symbol $1I5537:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-6191-G
+      Symbol Property: Value = 6.19Kohms
+     PartsDB Property: Value = 6,190ohms
+
+    WARNING: Block main, Page power, Symbol $10I5686:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = SRP5030T-1R2M
+      Symbol Property: Value = 1.2uH
+     PartsDB Property: Value = 0.0000012H
+
+    WARNING: Block main, Page power, Symbol $10I5686:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = SRP5030T-1R2M
+      Symbol Property: CURRENT = 6.5 A
+     PartsDB Property: CURRENT = 6.5
+
+    WARNING: Block main, Page power, Symbol $10I5274:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = SRP5030T-1R2M
+      Symbol Property: Value = 1.2uH
+     PartsDB Property: Value = 0.0000012H
+
+    WARNING: Block main, Page power, Symbol $10I5274:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = SRP5030T-1R2M
+      Symbol Property: CURRENT = 6.5 A
+     PartsDB Property: CURRENT = 6.5
+
+    WARNING: Block main, Page power, Symbol $10I8220:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = SRP5030T-1R2M
+      Symbol Property: Value = 1.2uH
+     PartsDB Property: Value = 0.0000012H
+
+    WARNING: Block main, Page power, Symbol $10I8220:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = SRP5030T-1R2M
+      Symbol Property: CURRENT = 6.5 A
+     PartsDB Property: CURRENT = 6.5
+
+    WARNING: Block main, Page sfpp, Symbol $9I3171:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM21BR60J226ME39L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page sfpp, Symbol $9I3134:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM21BR60J226ME39L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page sfpp, Symbol $9I3147:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM21BR60J226ME39L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page sfpp, Symbol $9I3164:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM21BR60J226ME39L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page sfpp, Symbol $9I2977:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM21BR60J226ME39L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page sfpp, Symbol $9I2819:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM21BR60J226ME39L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page sfpp, Symbol $9I2964:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM21BR60J226ME39L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page sfpp, Symbol $9I2893:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM21BR60J226ME39L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page mcmc, Symbol $1I7973:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7974:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7841:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7837:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7844:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7840:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7842:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7839:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7838:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7843:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7770:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7772:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7769:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7771:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7735:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7736:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7718:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page mcmc, Symbol $1I7701:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2201-G
+      Symbol Property: Value = 2.2Kohms
+     PartsDB Property: Value = 2,200ohms
+
+    WARNING: Block main, Page power, Symbol $10I7062:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I6859:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I6755:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I6026:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I6024:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I6022:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I6016:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I5705:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I5688:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I5702:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I5698:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I5518:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I5493:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I5446:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I5295:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM32ER71E226KE15L
+      Symbol Property: Value = 22uF
+     PartsDB Property: Value = 0.000022F
+
+    WARNING: Block main, Page power, Symbol $10I5696:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4532-G
+      Symbol Property: Value = 45.3Kohms
+     PartsDB Property: Value = 45,300ohms
+
+    WARNING: Block main, Page power, Symbol $10I5412:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4532-G
+      Symbol Property: Value = 45.3Kohms
+     PartsDB Property: Value = 45,300ohms
+
+    WARNING: Block main, Page power, Symbol $10I6021:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-1002-G
+      Symbol Property: Value = 10Kohms
+     PartsDB Property: Value = 10,000ohms
+
+    WARNING: Block main, Page power, Symbol $10I5697:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-1002-G
+      Symbol Property: Value = 10Kohms
+     PartsDB Property: Value = 10,000ohms
+
+    WARNING: Block main, Page power, Symbol $10I5428:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-1002-G
+      Symbol Property: Value = 10Kohms
+     PartsDB Property: Value = 10,000ohms
+
+    WARNING: Block main, Page power, Symbol $10I5566:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-6651-G
+      Symbol Property: Value = 6.65Kohms
+     PartsDB Property: Value = 6,650ohms
+
+    WARNING: Block main, Page power, Symbol $10I7061:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM31CR61A476ME15L
+      Symbol Property: Value = 47uF
+     PartsDB Property: Value = 0.000047F
+
+    WARNING: Block main, Page power, Symbol $10I6858:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM31CR61A476ME15L
+      Symbol Property: Value = 47uF
+     PartsDB Property: Value = 0.000047F
+
+    WARNING: Block main, Page power, Symbol $10I6735:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM31CR61A476ME15L
+      Symbol Property: Value = 47uF
+     PartsDB Property: Value = 0.000047F
+
+    WARNING: Block main, Page power, Symbol $10I7065:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61C103KA01
+      Symbol Property: Value = 0.01uF
+     PartsDB Property: Value = 0.00000001F
+
+    WARNING: Block main, Page power, Symbol $10I6864:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61C103KA01
+      Symbol Property: Value = 0.01uF
+     PartsDB Property: Value = 0.00000001F
+
+    WARNING: Block main, Page power, Symbol $10I6808:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = GRM155R61C103KA01
+      Symbol Property: Value = 0.01uF
+     PartsDB Property: Value = 0.00000001F
+
+     Checking the validity of the packaging of prepackaged schematic
+      symbols.  Only the first error in symbols having the same
+      Reference Designator will be reported.
+
+     The packaging of all prepackaged schematic symbols is consistent
+      with the Parts DataBase data for the cross mapping of
+      symbol pin names to Part Number pin numbers.
+      Symbols that were not prepackaged will now be packaged correctly.
+      
+     No errors in Existing Schematic Packaging.
+
+     WARNING: Unable to find the following cell(s) in central library
+	(_VB_DRILL_DRAWING_)THRU
+	(_VB_DRILL_SYMBOLS_)THRU
+	DXF_B
+	Test_Pin_05R025
+	Test_Pin_10R6
+	Test_Pin_11R6
+	Test_Pin_12R7
+	Test_Pin_15R10
+	Test_Pin_21R15
+	Test_Pin_8R5
+	Test_Pin_r2.0
+	Test_Pin_r3.0
+	Test_Pin_r4.0
+	Test_Pin_s10R6
+	Test_Pin_s12R7
+	
+
+
+     The Common DataBase has been read and will be packaged.
+     Clustering 812 Symbols:
+             812  ***********
+             800  **************************************************
+             750  **************************************************
+             700  **************************************************
+             650  **************************************************
+             600  **************************************************
+             550  **************************************************
+             500  **************************************************
+             450  **************************************************
+             400  **************************************************
+             350  **************************************************
+             300  **************************************************
+             250  **************************************************
+             200  **************************************************
+             150  **************************************************
+             100  **************************************************
+              50  **************************************************
+     Clustering is Complete
+
+     Packager Assignments successfully completed
+
+
+
+     565 nets were found containing 3160 pins
+     775 components were found
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_s12R7 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_s10R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_12R7 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_10R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_05R025 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_11R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_21R15 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_15R10 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r2.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r4.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r3.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_8R5 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     Creating a formatted Schematic Netlist (LogFiles\SchematicNetlist.txt)...
+     A formatted Schematic Netlist has been created.
+
+     The Logic DataBase has been compiled from the Schematic Design.
+      Use Netload to bring the Component Design into sync.
+
+     This Logic Data was Compiled with 632 warnings.
+      Erroneous results may occur if not fixed.
+
+                                     NetLoad
+                                     -------
+
+                       01:00 PM Thursday, August 03, 2023
+                   Job Name: C:\WDIR\MCH23\PRJ\PCB\MCH_v.1.pcb
+
+
+Version:  02.11.12
+
+	Netloading the Layout.  Unused components will be deleted.
+
+	Unconnected pins will be set to net "(Net0)".
+
+	Schematic reference designator changes will be forward annotated.
+
+
+     Netload completed successfully with 0 warning(s).
+     
+     Back Annotating...
+
+  Updating Logic Database...
+
+     Version:  99.00.05
+
+     No changes made to Existing Schematic Packaging.
+
+
+     There is no symbol data to be back annotated to the schematic source.
+
+
+     The Logic DataBase has been updated and the Common DataBase has
+      automatically been brought into sync with the Logic DataBase.
+      Please proceed with your design.
+
+     Finished updating the Logic Database.
+
+     Creating a formatted Schematic Netlist (LogFiles\AfterBakAnnoNetlist.txt)...
+     A formatted Schematic Netlist has been created.
+
+            Creating a new netlist text file (LogFiles\KeyinNetList.txt)
+            from the Logic Database (Work\Layout_Temp\LogicDB.lgc)...
+  A new netlist text file has been generated.
+
+
+
+                 Beginning Netload on the Layout Design.
+           ---------------------------------------------------
+
+Forward-Annotation on the Layout Design has been successfully completed.
+
+There were 0 reassignments of nets.
+There were 0 traces broken back.
+There were 0 nets removed from the Layout Design.

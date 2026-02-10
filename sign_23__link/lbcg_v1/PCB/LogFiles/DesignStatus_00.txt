@@ -1,0 +1,88 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+Job Directory:        U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\
+
+Design Status Report: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\LogFiles\DesignStatus_00.txt
+
+Mon Apr  3 11:48:53 2023
+
+=======================================================================
+DESIGN STATUS
+=======================================================================
+Board Size Extents  ............ 310 X 231 (mm)
+Route Border Extents  .......... 309.2 X 230.2 (mm)
+Actual Board Area  ............. 71,370.308 (mm)
+Actual Route Area  ............. 70,932.115 (mm)
+
+Placement Areas: Name             Available         Required          Required/Available
+                 Entire Board     142,740.616 Sq. (mm)7,801.707 Sq. (mm)5.47 %
+
+Pins  .......................... 1145
+Pins per Route Area  ........... 0.016 Pins/Sq. (mm)
+
+Layers  ........................ 2
+    Layer 1 is a signal layer
+        Trace Widths  .......... None.
+    Layer 2 is a signal layer
+        Trace Widths  .......... None.
+
+Nets  .......................... 196
+Connections  ................... 128
+Open Connections  .............. 128
+Differential Pairs  ............ 6
+Differential Pair Names:   A_RX_N   A_RX_P
+                           A_TX_N   A_TX_P
+                           CA_RX_N   CA_RX_P
+                           CA_TX_N   CA_TX_P
+                           DA_RX_N   DA_RX_P
+                           DA_TX_N   DA_TX_P
+                           
+Percent Routed  ................ 0.00 %
+
+Netline Length  ................ 1,152.147 (mm)
+Netline Manhattan Length  ...... 1,248.384 (mm)
+Total Trace Length  ............ 0 (mm)
+
+Trace Widths Used (mm)  ........ None.
+Vias  .......................... 0
+
+Teardrops....................... 0
+    Pad Teardrops............... 0
+    Trace Teardrops............. 0
+    Custom Teardrops............ 0
+Tracedrops...................... 0
+
+Virtual Pins.................... 0
+Guide Pins ..................... 0
+
+Parts Placed  .................. 17
+    Parts Mounted on Top  ...... 17
+        SMD  ................... 2
+        Through  ............... 15
+        Test Points  ........... 0
+        Mechanical  ............ 0
+    Parts Mounted on Bottom  ... 0
+        SMD  ................... 0
+        Through  ............... 0
+        Test Points  ........... 0
+        Mechanical  ............ 0
+    Embedded Components ........ 0
+        Capacitors ............. 0
+        Resistors .............. 0
+    Edge Connector Parts  ...... 0
+
+Parts not Placed  .............. 166
+
+Nested Cells  .................. 0
+
+Jumpers  ....................... 0
+
+Through Holes  ................. 347
+    Holes per Board Area  ...... 0.005 Holes/Sq. (mm)
+Mounting Holes  ................ 27
+
+Wirebonds
+    Bond Fingers ............... 0
+    Bond Wires ................. 0

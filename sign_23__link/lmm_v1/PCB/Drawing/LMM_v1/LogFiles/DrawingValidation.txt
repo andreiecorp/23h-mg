@@ -1,0 +1,14 @@
+=======================================================================
+PADS Drawing Editor - Version 120.0.1729.7471
+=======================================================================
+
+Job Directory:        C:\Work_project\BYPASS_STAND\BYPASS_STAND\PCB\Drawing\STAND\
+
+ Drawing Validation Log: C:\Work_project\BYPASS_STAND\BYPASS_STAND\PCB\Drawing\STAND\LogFiles\DrawingValidation.txt
+
+Tue Mar  7 15:16:43 2023
+
+==============================================================================================================================================
+
+Validating design: ..\..\CONTROL_PASS_v2.3.pcb [ERROR]
+	ERROR:	Design not found.

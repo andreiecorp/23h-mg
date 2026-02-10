@@ -1,0 +1,21 @@
+
+                       Xpedition Layout General Interfaces
+                       -----------------------------------
+
+                       04:27 PM Thursday, August 03, 2023
+                   Job Name: C:\WDIR\MCH23\PRJ\PCB\MCH_v.1.pcb
+
+
+Processing Setup Parameters
+Processing Padstack Definitions
+	Processing PadStack Pads
+	Processing PadStack Definitions
+Processing Cell Library
+Processing Parts Library
+Processing Design Data
+
+OUTPUT :
+    Generating Generic AIS Data - vb_ais.txt
+
+Process Completed Successfully.
+

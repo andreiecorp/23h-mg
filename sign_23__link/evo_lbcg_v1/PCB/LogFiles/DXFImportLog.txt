@@ -1,0 +1,11 @@
+
+                                    DXFImport
+                                    ---------
+
+                         05:19 PM Thursday, May 18, 2023
+             Job Name: U:\git\LBCG\xped-lbcg-v1\PCB\xped-lbcg-v1.pcb
+
+    DXFile "U:\down\logo signaltec hor eng mono.dxf" loaded successfully.
+    
+    DXFile "U:\down\logo signaltec hor eng mono.dxf" imported successfully.
+    

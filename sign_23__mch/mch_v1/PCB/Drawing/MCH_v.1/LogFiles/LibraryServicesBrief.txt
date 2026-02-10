@@ -1,0 +1,7 @@
+
+                      Library Services Warnings and Errors
+                      ------------------------------------
+
+                       12:07 PM Thursday, August 03, 2023
+   Job Name: C:\WDIR\MCH23\PRJ\PCB\Drawing\MCH_v.1\Work\Layout_Temp\Design.llm
+

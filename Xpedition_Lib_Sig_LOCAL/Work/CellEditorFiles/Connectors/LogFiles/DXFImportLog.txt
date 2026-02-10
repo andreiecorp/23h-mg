@@ -1,0 +1,14 @@
+
+                                    DXFImport
+                                    ---------
+
+                        04:13 PM Wednesday, May 17, 2023
+Job Name: C:\Users\User\Desktop\Xpedition_Lib_Sig\Work\CellEditorFiles\Connectors\Molex_75545-5000.pcb
+
+    DXFile "C:\Users\User\Desktop\755455000.dxf" loaded successfully.
+    
+
+    DXF data has been imported onto a new layer. 
+    To make this data visible select the checkbox for the new user layer in Display Control.    
+    DXFile "C:\Users\User\Desktop\755455000.dxf" imported successfully.
+    

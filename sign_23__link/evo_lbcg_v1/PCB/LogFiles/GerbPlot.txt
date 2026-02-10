@@ -1,0 +1,242 @@
+ ----------------------------
+|    Gerber Plotting Log     |
+|          Started           |
+|  Fri May 19 10:16:09 2023  |
+ ----------------------------
+
+
+Processing SoldermaskTop.gdo
+    Number of Apertures     = 42
+    Number of Moves         = 1513
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 1513
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (IN)
+    Total Move Length       = 736.212 (IN)
+
+Processing SoldermaskBottom.gdo
+    Number of Apertures     = 12
+    Number of Moves         = 298
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 298
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (IN)
+    Total Move Length       = 464.95 (IN)
+
+Processing SolderPasteTop.gdo
+    Number of Apertures     = 32
+    Number of Moves         = 1390
+    Number of Draws         = 32
+    Number of Arcs          = 32
+    Number of Flashes       = 1382
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 8
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 1.69895 (IN)
+    Total Move Length       = 476.391 (IN)
+
+Processing SolderPasteBottom.gdo
+    Number of Apertures     = 5
+    Number of Moves         = 204
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 204
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (IN)
+    Total Move Length       = 230.27 (IN)
+
+Processing GeneratedSilkscreenTop.gdo
+    Number of Apertures     = 5
+    Number of Moves         = 1184
+    Number of Draws         = 18301
+    Number of Arcs          = 133
+    Number of Flashes       = 0
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 14
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 226.746 (IN)
+    Total Move Length       = 1259.75 (IN)
+
+Processing GeneratedSilkscreenBottom.gdo
+    Number of Apertures     = 1
+    Number of Moves         = 602
+    Number of Draws         = 9674
+    Number of Arcs          = 0
+    Number of Flashes       = 0
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 69.0577 (IN)
+    Total Move Length       = 819.496 (IN)
+
+Processing EtchLayer6Bottom.gdo
+    Number of Apertures     = 19
+    Number of Moves         = 2165
+    Number of Draws         = 1990
+    Number of Arcs          = 1066
+    Number of Flashes       = 1721
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 28
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 237.76 (IN)
+    Total Move Length       = 1825.44 (IN)
+
+Processing EtchLayer5.gdo
+    Number of Apertures     = 7
+    Number of Moves         = 1390
+    Number of Draws         = 742
+    Number of Arcs          = 2549
+    Number of Flashes       = 1389
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 1
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 572.088 (IN)
+    Total Move Length       = 983.327 (IN)
+
+Processing EtchLayer4.gdo
+    Number of Apertures     = 7
+    Number of Moves         = 1393
+    Number of Draws         = 1398
+    Number of Arcs          = 4631
+    Number of Flashes       = 1389
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 4
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 768.943 (IN)
+    Total Move Length       = 992.271 (IN)
+
+Processing EtchLayer3.gdo
+    Number of Apertures     = 8
+    Number of Moves         = 1502
+    Number of Draws         = 1382
+    Number of Arcs          = 3039
+    Number of Flashes       = 1389
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 26
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 492.35 (IN)
+    Total Move Length       = 1187.82 (IN)
+
+Processing EtchLayer2.gdo
+    Number of Apertures     = 7
+    Number of Moves         = 1390
+    Number of Draws         = 742
+    Number of Arcs          = 2549
+    Number of Flashes       = 1389
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 1
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 572.088 (IN)
+    Total Move Length       = 983.327 (IN)
+
+Processing EtchLayer1Top.gdo
+    Number of Apertures     = 50
+    Number of Moves         = 3989
+    Number of Draws         = 3051
+    Number of Arcs          = 2092
+    Number of Flashes       = 2938
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 18
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 246.587 (IN)
+    Total Move Length       = 2328.84 (IN)
+
+Processing DrillDrawingThrough.gdo
+    Number of Apertures     = 1
+    Number of Moves         = 4007
+    Number of Draws         = 89694
+    Number of Arcs          = 0
+    Number of Flashes       = 0
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 382.122 (IN)
+    Total Move Length       = 2309.53 (IN)
+
+Processing Board.gdo
+    Number of Apertures     = 1
+    Number of Moves         = 0
+    Number of Draws         = 4
+    Number of Arcs          = 0
+    Number of Flashes       = 0
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 28.3465 (IN)
+    Total Move Length       = 0 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing AssemblyTop.gdo
+    Number of Apertures     = 7
+    Number of Moves         = 1603
+    Number of Draws         = 75886
+    Number of Arcs          = 194
+    Number of Flashes       = 158
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 18
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 222.28 (IN)
+    Total Move Length       = 1676.81 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+Processing AssemblyBottom.gdo
+    Number of Apertures     = 7
+    Number of Moves         = 712
+    Number of Draws         = 35505
+    Number of Arcs          = 0
+    Number of Flashes       = 158
+    Number of Comments      = 4
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 75.7908 (IN)
+    Total Move Length       = 1246.96 (IN)
+
+Design has zero width element(s).Replacing with default width (0.005 IN) from gmf file.
+
+ ---------------------------
+|    Gerber Plotting Log     |
+|          Finished          |
+|  Fri May 19 10:16:12 2023  |
+ ----------------------------

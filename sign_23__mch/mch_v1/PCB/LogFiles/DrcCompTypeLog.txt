@@ -1,0 +1,48 @@
+
+DRC PROXIMITY COMPONENT TYPE CHECKS
+===================================
+
+Side               = TOP
+Component1CellName = Amphenol_U77-A461M-2081_with_4xUE76-A20-3000T
+Component2CellName = CKSwitches_HDT0001
+Component1RefDes   = XS1
+Component2RefDes   = SB1
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Other (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Other" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Amphenol_U77-A461M-2081_with_4xUE76-A20-3000T
+Component2CellName = CKSwitches_HDT0001
+Component1RefDes   = XS1
+Component2RefDes   = SB1
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Other (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Other" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Test_Pin_r0.5
+Component2CellName = Test_Pin_r0.5
+Component1RefDes   = P26
+Component2RefDes   = P25
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Other (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 0.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Other" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).

@@ -1,0 +1,25 @@
+! This is an automatically generated file
+! change it at your own peril
+
+! Push Layer Map scheme file
+! Created 09/03/21 15:22:45
+!
+
+.GLOBAL_SETTINGS
+	..PHYSICAL_LAYER_COUNT 10
+	..DRAFT_LAYER_COUNT 10
+.PHYSICAL_LAYER_MAP (
+)
+.DRAFT_LAYER_MAP (
+	"AssemblyTop" "AssemblyBottom"
+	"AssemblyBottom" "AssemblyTop"
+	"SilkscreenTop" "SilkscreenBottom"
+	"SilkscreenBottom" "SilkscreenTop"
+	"SolderMaskTop" "SolderMaskBottom"
+	"SolderMaskBottom" "SolderMaskTop"
+	"SolderPasteTop" "SolderPasteBottom"
+	"SolderPasteBottom" "SolderPasteTop"
+	"Default User Layer" "Default User Layer"
+	"DXF_0" "DXF_0"
+)
+!end of scheme

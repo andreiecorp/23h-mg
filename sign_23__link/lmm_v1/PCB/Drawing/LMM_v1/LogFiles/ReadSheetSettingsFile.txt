@@ -1,0 +1,11 @@
+
+                          Read Graphics Scheme Log File
+                          -----------------------------
+
+                      10:53 AM Tuesday, September 06, 2022
+                                   Job Name: 
+
+
+Attempting to read Graphics Scheme file <C:\Work_project\BYPASS\CONTROL_PASS_v2.2\PCB\Drawing\Board1\Config\Sheet_0_Settings.hkp>
+
+The scheme file specified does not exist.

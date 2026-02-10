@@ -1,0 +1,48 @@
+
+Schematic unused pins from : Packager  30-May-2023  09:51
+
+------------------------------------------------------------------------
+            Part/Reference             |          Unused pins
+                                       |  (G) - Gate, (P) - Partial Gate
+------------------------------------------------------------------------
+ Part APT1608CGCK                      |
+ Part APT1608SRCPRV                    |
+ Part AP63356DV-7                      |
+ Part CR0402-FX-1002-G                 |
+ Part CR0402-FX-2001-G                 |
+ Part CR0402-FX-2102-G                 |
+ Part CR0402-FX-2491-G                 |
+ Part CR0402-FX-6200-G                 |
+ Part CR0402-JW-000-G                  |
+ Part CR0402-JW-472-G                  |
+ Part CR0402-JW-511-G                  |
+ Part C3225X7R1E106K250AC              |
+ Part GRM155R61H104KE19                |
+ Part GRM185R61E105KA12                |
+ Part GRM219R61A226MEA0D               |
+ Part GRM1555C1E270JA01                |
+ Part LQM21PN1R0NGRD                   |
+ Part PCIe-8x_edge-finger              |
+ Part SG3225VAN 125.000000M-KEGA3      |
+  G1                                   | (P)  2
+  G2                                   | (P)  2
+ Part SRP4030FA-3R3M                   |
+ Part TestPin                          |
+ Part VSC8504XKS-02                    |
+  DA1                                  | (P)  T14 R14
+  DA1                                  | (P)  T10 R10
+  DA1                                  | (P)  T6 R6
+  DA1                                  | (P)  T2 R2
+  DA1                                  | (P)  M15 M16 K14 K16 K15 E16
+                                       |  N3 N4 L2 C10 D13 L4 P4 L1 M1
+                                       |  N1 P1 J15 J16 A1 A16 T1 T16
+  DA2                                  | (P)  T14 R14
+  DA2                                  | (P)  T10 R10
+  DA2                                  | (P)  T6 R6
+  DA2                                  | (P)  T2 R2
+  DA2                                  | (P)  M15 M16 K14 K16 K15 E16
+                                       |  N3 N4 L2 C10 D13 L4 P4 L1 M1
+                                       |  N1 P1 J15 J16 A1 A16 T1 T16
+ Part 24FC64-I/SN                      |
+ Part 60R32MH_8via                     |
+ Part 0857271002                       |

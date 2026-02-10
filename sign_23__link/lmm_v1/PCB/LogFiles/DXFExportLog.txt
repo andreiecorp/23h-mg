@@ -1,0 +1,31 @@
+
+                                   DXF Export
+                                   ----------
+
+                        05:07 PM Thursday, July 13, 2023
+              Job Name: C:\Work_project\LMM\LMM_v1.0\PCB\LMM_v1.pcb
+
+
+
+    DXF File: C:\Work_project\LMM\DRAWINGS\TOP.dxf
+
+
+    Total - Export Element
+    ----------------------------------------------------------------------
+      6870 - Assembly Outlines Top
+
+       366 - Assembly Ref Des Top
+
+         1 - Board Outline
+
+        15 - Mounting Hole Pads Layer 1
+
+        34 - Mounting Holes Layer 1
+
+
+
+    Successful Completion.
+
+
+
+                        05:07 PM Thursday, July 13, 2023

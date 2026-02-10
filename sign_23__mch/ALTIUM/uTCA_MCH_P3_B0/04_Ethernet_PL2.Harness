@@ -1,0 +1,6 @@
+diff=_P,_N
+E_DATA=CTRL,CLK,D0,D1,D2,D3
+E_IO=INT#,RST#
+I2C=SCL,SDA
+RGMII={TX:E_DATA},{RX:E_DATA}
+S__TX_R={TX:diff},{RX:diff}

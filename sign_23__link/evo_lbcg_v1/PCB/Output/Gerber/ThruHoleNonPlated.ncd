@@ -1,0 +1,30 @@
+; Version : LOCAL
+; Job     : U:\git\LBCG\xped-lbcg-v1\PCB\xped-lbcg-v1.pcb
+; User    : PC-0013:a.kondratenko
+; Date    : Thu May 18 14:02:55 2023
+; Format  : 3.3 / Absolute / MM / Leading
+; Contents: Thru / Drill / Non-Plated
+M48
+METRIC,TZ
+FMAT,2
+ICI,OFF
+T07C1.5500
+%
+M71
+G90
+G93X0Y0
+T07
+X41800Y11600
+Y28400
+X158200Y31600
+Y48400
+X41800Y51600
+Y68400
+Y91600
+Y108400
+X158200Y111600
+Y128400
+X41800Y131600
+Y148400
+T00
+M30

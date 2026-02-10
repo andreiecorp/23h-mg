@@ -1,0 +1,17 @@
+Cell Editor Version: 121.0.1786.2348
+
+
+
+Environment Variables:
+----------------------
+VALOR_ENV_FILE = "C:\MentorGraphics\EEVX.2.8\SDD_HOME\Valor_NPI\env"
+HOME = "C:\SPB_DATA"
+HOMEDRIVE = "C:"
+HOMEPATH = "\Users\User"
+MGC_HOME = "C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw"
+MGC_PCB_LANGUAGE = "English"
+OS = "Windows_NT"
+PATH = "C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\jre\default\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win32\lib;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;\server;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common3D\win64\_bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\wg\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\wg\win64\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\_bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;C:\Program Files (x86)\HP\IdrsOCR_15.3.1129.0\;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\TortoiseGit\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\Calibre2\;C:\Program Files (x86)\P-CAD 2006 Viewer\;C:\Users\User\AppData\Local\Microsoft\WindowsApps;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common3D\win64\lib"
+SDD_HOME = "C:\MentorGraphics\EEVX.2.8\SDD_HOME"
+TEMP = "C:\Users\User\AppData\Local\Temp"
+TMP = "C:\Users\User\AppData\Local\Temp"

@@ -1,0 +1,12 @@
+
+                       Update Local Cell And Padstack DBs
+                       ----------------------------------
+
+                         10:20 AM Friday, June 23, 2023
+          Job Name: U:\0_sign\mch23\xped_mch23_v1\PCB\xped_mch23_v1.pcb
+
+
+     Version:  99.01.00
+
+The Local Cell And Padstack DBs have been updated with no errors or warnings.
+Please proceed with your component Design.

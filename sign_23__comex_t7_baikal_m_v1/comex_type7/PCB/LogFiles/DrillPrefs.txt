@@ -1,0 +1,17 @@
+ ----------------------------
+|      Drill Prefs Log       |
+|          Started           |
+|  Mon Feb 20 12:26:15 2023  |
+ ----------------------------
+
+ ----------------------------
+|      Drill Prefs Log       |
+|          Finished          |
+|  Mon Feb 20 12:26:15 2023  |
+ ----------------------------
+
+Error: Expected <1> arguments
+   in keyword <..ALIGNMENT> above line # 37
+
+Error, There were 1 Drill Preference errors detected
+  in file "C:\WDIR\xped-come-t7-baikal-m-v1\Project\PCB\Config\Default.dsf"

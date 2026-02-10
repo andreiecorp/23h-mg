@@ -1,0 +1,2 @@
+GND
+EC_I2C1_SMBA

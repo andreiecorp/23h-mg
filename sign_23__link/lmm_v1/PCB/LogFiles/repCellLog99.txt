@@ -1,0 +1,27 @@
+=======================================================================
+PADS Professional Layout - Version 120.0.1729.7471
+=======================================================================
+
+RELOAD CELLS
+
+Job Directory:  C:\Work_project\LMM\LMM_v1.0\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog99.txt
+
+Thu Mar 30 18:13:12 2023
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RELOAD CELLS  Thu Mar 30 18:13:12 2023  ---------------
+
+
+
+
+---------------    Thu Mar 30 18:13:12 2023  ---------------
+
+

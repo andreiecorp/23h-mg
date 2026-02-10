@@ -1,0 +1,9 @@
+Layer=assemt;file=assemt.gdo;format=274x;coord=abs;units=mm;number_fmt=2.6;zero_omission=Lead
+Layer=l1_top;file=l1_top.gdo;format=274x;coord=abs;units=mm;number_fmt=2.6;zero_omission=Lead
+Layer=l2_bottom;file=l2_bottom.gdo;format=274x;coord=abs;units=mm;number_fmt=2.6;zero_omission=Lead
+Layer=odb_board_outline;file=odb_board_outline.gdo;format=274x;coord=abs;units=mm;number_fmt=2.6;zero_omission=Lead
+Layer=smb;file=smb.gdo;format=274x;coord=abs;units=mm;number_fmt=2.6;zero_omission=Lead
+Layer=smt;file=smt.gdo;format=274x;coord=abs;units=mm;number_fmt=2.6;zero_omission=Lead
+Layer=spt;file=spt.gdo;format=274x;coord=abs;units=mm;number_fmt=2.6;zero_omission=Lead
+Layer=sst;file=sst.gdo;format=274x;coord=abs;units=mm;number_fmt=2.6;zero_omission=Lead
+Layer=d_1_2;file=d_1_2.ncd;format=Excellon;coord=abs;units=mm;number_fmt=3.3;zero_omission=Lead;tool_units=mm;sep="\r"

@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                         12:02 PM Monday, April 03, 2023
+Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\Panel\xped-sys-lbcg-v1\xped-sys-lbcg-v1.pnl
+
+
+                               Autosave log closed
+                               -------------------
+
+                         12:03 PM Monday, April 03, 2023
+Job Name: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\Panel\xped-sys-lbcg-v1\xped-sys-lbcg-v1.pnl
+

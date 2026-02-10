@@ -1,0 +1,23 @@
+
+                                   DXF Export
+                                   ----------
+
+                         04:11 PM Thursday, May 18, 2023
+ Job Name: U:\git\LBCG\xped-lbcg-v1\PCB\Work\CellEditorFiles\CellDB\DXF_logo.pcb
+
+
+
+    DXF File: U:\down\logo signaltec hor rus mg.dxf
+
+
+    Total - Export Element
+    ----------------------------------------------------------------------
+        48 - Silkscreen Outlines Top
+
+
+
+    Successful Completion.
+
+
+
+                        04:11 PM Thursday, May 18, 2023

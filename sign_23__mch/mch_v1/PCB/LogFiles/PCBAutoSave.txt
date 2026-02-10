@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                        02:58 PM Friday, August 04, 2023
+            Job Name: U:\mg\sign_23_mch_xped__mch_v1\PCB\MCH_v.1.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                        03:00 PM Friday, August 04, 2023
+            Job Name: U:\mg\sign_23_mch_xped__mch_v1\PCB\MCH_v.1.pcb
+

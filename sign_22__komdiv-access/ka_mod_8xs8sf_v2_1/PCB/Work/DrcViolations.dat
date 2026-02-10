@@ -1,0 +1,5498 @@
+.FILETYPE DRCFILE
+.VERSION "2002"
+.DATE "May 31, 2023"
+.TIME "14:7:44"
+.PROXIMITY
+..VIO_XY (65756825, 64220000)  ! (65.757mm, 64.22mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (65756571, 61220376)  ! (65.757mm, 61.22mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD14"
+.PROXIMITY
+..VIO_XY (28762621, 8225904)  ! (28.763mm, 8.226mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (25671880, 8225904)  ! (25.672mm, 8.226mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "DD2"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (28762367, 7763773)  ! (28.762mm, 7.764mm)
+.....HGT 400000
+.....UNDER_HGT 0
+.....REF_DES "R121"
+.PROXIMITY
+..VIO_XY (28562621, 8225904)  ! (28.563mm, 8.226mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (25671880, 8225904)  ! (25.672mm, 8.226mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "DD2"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (28562367, 7313773)  ! (28.562mm, 7.314mm)
+.....HGT 100
+.....UNDER_HGT 0
+.....REF_DES "R121"
+.PROXIMITY
+..VIO_XY (53499905, 72080000)  ! (53.5mm, 72.08mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (53499651, 69080485)  ! (53.5mm, 69.08mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD15"
+.PROXIMITY
+..VIO_XY (65742914, 72080000)  ! (65.743mm, 72.08mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (65742660, 69099779)  ! (65.743mm, 69.1mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD16"
+.PROXIMITY
+..VIO_XY (53517345, 61218600)  ! (53.517mm, 61.219mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (53517091, 61218346)  ! (53.517mm, 61.218mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD17"
+.PROXIMITY
+..VIO_XY (29776461, 8278956)  ! (29.776mm, 8.279mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (29776461, 8278956)  ! (29.776mm, 8.279mm)
+.....HGT 1000
+.....UNDER_HGT 0
+.....REF_DES "C59"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (25671880, 8225904)  ! (25.672mm, 8.226mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "DD2"
+.PROXIMITY
+..VIO_XY (30226461, 8478956)  ! (30.226mm, 8.479mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (30226461, 8478956)  ! (30.226mm, 8.479mm)
+.....HGT 550000
+.....UNDER_HGT 0
+.....REF_DES "C59"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (25671880, 8225904)  ! (25.672mm, 8.226mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "DD2"
+.PROXIMITY
+..VIO_XY (27286956, 17131382)  ! (27.287mm, 17.131mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (27286956, 17131382)  ! (27.287mm, 17.131mm)
+.....HGT 100
+.....UNDER_HGT 0
+.....REF_DES "R146"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (25671880, 8225904)  ! (25.672mm, 8.226mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "DD2"
+.PROXIMITY
+..VIO_XY (27486956, 17581382)  ! (27.487mm, 17.581mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (27486956, 17581382)  ! (27.487mm, 17.581mm)
+.....HGT 400000
+.....UNDER_HGT 0
+.....REF_DES "R146"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (25671880, 8225904)  ! (25.672mm, 8.226mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "DD2"
+.PROXIMITY
+..VIO_XY (23004849, 61219065)  ! (23.005mm, 61.219mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (23004595, 61218811)  ! (23.005mm, 61.219mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD2"
+.PROXIMITY
+..VIO_XY (10750000, 69078926)  ! (10.75mm, 69.079mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (10748064, 69078672)  ! (10.748mm, 69.079mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD3"
+.PROXIMITY
+..VIO_XY (23005809, 72080000)  ! (23.006mm, 72.08mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (23005555, 69080976)  ! (23.006mm, 69.081mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD4"
+.PROXIMITY
+..VIO_XY (10750000, 64220000)  ! (10.75mm, 64.22mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (10747974, 61222118)  ! (10.748mm, 61.222mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD5"
+.PROXIMITY
+..VIO_XY (37247293, 61218266)  ! (37.247mm, 61.218mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (37247039, 61218012)  ! (37.247mm, 61.218mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD6"
+.PROXIMITY
+..VIO_XY (25003735, 72080000)  ! (25.004mm, 72.08mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (25003481, 69084970)  ! (25.003mm, 69.085mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD7"
+.PROXIMITY
+..VIO_XY (37257173, 72080000)  ! (37.257mm, 72.08mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (37256919, 69083679)  ! (37.257mm, 69.084mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD8"
+.PROXIMITY
+..VIO_XY (25000000, 64220000)  ! (25mm, 64.22mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (24997448, 61224681)  ! (24.997mm, 61.225mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD9"
+.PROXIMITY
+..VIO_XY (51504220, 64220000)  ! (51.504mm, 64.22mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (51503966, 61221022)  ! (51.504mm, 61.221mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD10"
+.PROXIMITY
+..VIO_XY (51502086, 72080000)  ! (51.502mm, 72.08mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (51501832, 69080514)  ! (51.502mm, 69.081mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD12"
+.PROXIMITY
+..VIO_XY (39250000, 61219457)  ! (39.25mm, 61.219mm)
+..CLEARANCE 0  ! 0mm
+!..CLEARANCE_STRING "TypeToType not found Not Defined - NetClass PlacementOutline-To-PlacementOutline : Clearance=0mm     "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (69300000, 120750000)  ! (69.3mm, 120.75mm)
+.....HGT 26250000
+.....UNDER_HGT 0
+.....REF_DES "XS1"
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (39247647, 61219203)  ! (39.248mm, 61.219mm)
+.....HGT 0
+.....UNDER_HGT 0
+.....REF_DES "VD13"
+.PROXIMITY
+..VIO_XY (39029000, -7257750)  ! (39.029mm, -7.258mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "X3"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....GRAPHICS MASK
+.....SIDE TOP
+.....REF_DES "X3"
+.....XY (26450000, -7100000)  ! (26.45mm, -7.1mm)
+.PROXIMITY
+..VIO_XY (46169708, 18812185)  ! (46.17mm, 18.812mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R101"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "M0_33_INT#"
+.....NETCLASS "(Default)"
+.....REF_DES "R101"
+.....XY (46520454, 18669935)  ! (46.52mm, 18.67mm)
+.PROXIMITY
+..VIO_XY (45249708, 18812185)  ! (45.25mm, 18.812mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R101"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "$1N32445"
+.....NETCLASS "(Default)"
+.....REF_DES "R101"
+.....XY (45600454, 18669935)  ! (45.6mm, 18.67mm)
+.PROXIMITY
+..VIO_XY (18557867, 19738896)  ! (18.558mm, 19.739mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R102"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "P_3V3"
+.....NETCLASS "PWR"
+.....REF_DES "R102"
+.....XY (19133613, 18996456)  ! (19.134mm, 18.996mm)
+.PROXIMITY
+..VIO_XY (15588830, 19738896)  ! (15.589mm, 19.739mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R102"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "P_3V3_SFP"
+.....NETCLASS "PWR"
+.....REF_DES "R102"
+.....XY (16033613, 18996456)  ! (16.034mm, 18.996mm)
+.PROXIMITY
+..VIO_XY (51100462, 49184615)  ! (51.1mm, 49.185mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C25"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "C25"
+.....XY (50808212, 49495641)  ! (50.808mm, 49.496mm)
+.PROXIMITY
+..VIO_XY (51100462, 48284615)  ! (51.1mm, 48.285mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C25"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "P_3V3_SFP"
+.....NETCLASS "PWR"
+.....REF_DES "C25"
+.....XY (50808212, 48595641)  ! (50.808mm, 48.596mm)
+.PROXIMITY
+..VIO_XY (65441299, 49252610)  ! (65.441mm, 49.253mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C33"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "C33"
+.....XY (65099049, 49496776)  ! (65.099mm, 49.497mm)
+.PROXIMITY
+..VIO_XY (65441299, 48352610)  ! (65.441mm, 48.353mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C33"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "P_3V3_SFP"
+.....NETCLASS "PWR"
+.....REF_DES "C33"
+.....XY (65099049, 48596776)  ! (65.099mm, 48.597mm)
+.PROXIMITY
+..VIO_XY (6889102, 19235796)  ! (6.889mm, 19.236mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R31"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "RS1_5"
+.....NETCLASS "(Default)"
+.....REF_DES "R31"
+.....XY (7239848, 19093546)  ! (7.24mm, 19.094mm)
+.PROXIMITY
+..VIO_XY (7809102, 19235796)  ! (7.809mm, 19.236mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R31"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "R31"
+.....XY (8159848, 19093546)  ! (8.16mm, 19.094mm)
+.PROXIMITY
+..VIO_XY (6888907, 16696536)  ! (6.889mm, 16.697mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R32"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "RS0_6"
+.....NETCLASS "(Default)"
+.....REF_DES "R32"
+.....XY (7239653, 16554286)  ! (7.24mm, 16.554mm)
+.PROXIMITY
+..VIO_XY (7808907, 16696536)  ! (7.809mm, 16.697mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R32"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "R32"
+.....XY (8159653, 16554286)  ! (8.16mm, 16.554mm)
+.PROXIMITY
+..VIO_XY (6893874, 14205343)  ! (6.894mm, 14.205mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R33"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "RS1_6"
+.....NETCLASS "(Default)"
+.....REF_DES "R33"
+.....XY (7240124, 14013093)  ! (7.24mm, 14.013mm)
+.PROXIMITY
+..VIO_XY (7813874, 14205343)  ! (7.814mm, 14.205mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R33"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "R33"
+.....XY (8160124, 14013093)  ! (8.16mm, 14.013mm)
+.PROXIMITY
+..VIO_XY (6910945, 11715372)  ! (6.911mm, 11.715mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R34"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "RS0_7"
+.....NETCLASS "(Default)"
+.....REF_DES "R34"
+.....XY (7239239, 11473122)  ! (7.239mm, 11.473mm)
+.PROXIMITY
+..VIO_XY (7830945, 11715372)  ! (7.831mm, 11.715mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R34"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "R34"
+.....XY (8159239, 11473122)  ! (8.159mm, 11.473mm)
+.PROXIMITY
+..VIO_XY (23514096, 2974869)  ! (23.514mm, 2.975mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C60"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "C60"
+.....XY (24139842, 1582619)  ! (24.14mm, 1.583mm)
+.PROXIMITY
+..VIO_XY (21173767, 2974869)  ! (21.174mm, 2.975mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C60"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....PAD MASK
+.....SIDE TOP
+.....NET "P_3V3"
+.....NETCLASS "PWR"
+.....REF_DES "C60"
+.....XY (21139842, 1582619)  ! (21.14mm, 1.583mm)
+.PROXIMITY
+..VIO_XY (58150000, 35408881)  ! (58.15mm, 35.409mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R55"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R56"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (58150000, 36659629)  ! (58.15mm, 36.66mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R75"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R56"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (58150000, 37958885)  ! (58.15mm, 37.959mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R75"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R57"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (58159450, 39214967)  ! (58.159mm, 39.215mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R58"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R57"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (60441504, 18770123)  ! (60.442mm, 18.77mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R145"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "VT9"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (60442250, 15982129)  ! (60.442mm, 15.982mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "VT10"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "VT9"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (58158704, 40414969)  ! (58.159mm, 40.415mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R59"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R58"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (35784307, 43119174)  ! (35.784mm, 43.119mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R72"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R60"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (58150000, 41614971)  ! (58.15mm, 41.615mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R76"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R59"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (16750000, 44182507)  ! (16.75mm, 44.183mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R62"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R61"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (18836553, 45720313)  ! (18.837mm, 45.72mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "L3"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R61"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (16750000, 42982505)  ! (16.75mm, 42.983mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R36"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R62"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (60184000, 44348250)  ! (60.184mm, 44.348mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R2"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R63"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (58150000, 42864227)  ! (58.15mm, 42.864mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R76"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R63"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (42358803, 45840477)  ! (42.359mm, 45.84mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "L10"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R64"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (39304107, 44637484)  ! (39.304mm, 44.637mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R65"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R64"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (39304107, 43387392)  ! (39.304mm, 43.387mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R48"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R65"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (56558774, 16764998)  ! (56.559mm, 16.765mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R97"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R66"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (37237973, 18236042)  ! (37.238mm, 18.236mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R68"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R67"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (16750000, 33512780)  ! (16.75mm, 33.513mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R41"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R70"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (60442250, 12054379)  ! (60.442mm, 12.054mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "VT11"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "VT10"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (37237973, 16936040)  ! (37.238mm, 16.936mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R82"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R68"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (16750000, 38933245)  ! (16.75mm, 38.933mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R38"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R69"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (16750000, 37564217)  ! (16.75mm, 37.564mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R39"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R69"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (35784307, 36517190)  ! (35.784mm, 36.517mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R43"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R71"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (35784307, 35219164)  ! (35.784mm, 35.219mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R44"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R71"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (35784307, 41869172)  ! (35.784mm, 41.869mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R47"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R72"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (39304107, 37982654)  ! (39.304mm, 37.983mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R51"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R73"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (39304107, 39435203)  ! (39.304mm, 39.435mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R50"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R73"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (39304107, 33933394)  ! (39.304mm, 33.933mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R53"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R74"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (57956325, 27510407)  ! (57.956mm, 27.51mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R106"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R141"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (57956325, 31008889)  ! (57.956mm, 31.009mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R104"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R139"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (28864066, 31760614)  ! (28.864mm, 31.761mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R4"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R78"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (28864066, 30454563)  ! (28.864mm, 30.455mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R4"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R79"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (28864066, 28937342)  ! (28.864mm, 28.937mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R5"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R79"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (37237973, 15735360)  ! (37.238mm, 15.735mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R83"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R82"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (37237973, 14534124)  ! (37.238mm, 14.534mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R84"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R83"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (37237973, 13333569)  ! (37.238mm, 13.334mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R85"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R84"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (37237973, 12132153)  ! (37.238mm, 12.132mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R86"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R85"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (37237973, 10831096)  ! (37.238mm, 10.831mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R87"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R86"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (37237973, 9580872)  ! (37.238mm, 9.581mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R88"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R87"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (37237973, 8330870)  ! (37.238mm, 8.331mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R89"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R88"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (56558774, 7509739)  ! (56.559mm, 7.51mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R91"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R90"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (56558774, 8709741)  ! (56.559mm, 8.71mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R92"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R91"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (56558774, 10059743)  ! (56.559mm, 10.06mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R93"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R92"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (56558774, 11409745)  ! (56.559mm, 11.41mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R94"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R93"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (56558774, 12861920)  ! (56.559mm, 12.862mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R95"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R94"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (56558774, 14164511)  ! (56.559mm, 14.165mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R96"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R95"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (56558774, 15415742)  ! (56.559mm, 15.416mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R97"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R96"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (57956325, 23859671)  ! (57.956mm, 23.86mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R108"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R143"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (61008803, 45728717)  ! (61.009mm, 45.729mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "L15"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R2"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (18862504, 5471000)  ! (18.863mm, 5.471mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R100"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "P3"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (28864066, 27483031)  ! (28.864mm, 27.483mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R6"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R5"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (28864066, 26233029)  ! (28.864mm, 26.233mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R7"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R6"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (11766769, 50126132)  ! (11.767mm, 50.126mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R21"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "C7"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (11766769, 51255830)  ! (11.767mm, 51.256mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R20"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "C7"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (28873516, 24958424)  ! (28.874mm, 24.958mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R8"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R7"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (28864066, 22359166)  ! (28.864mm, 22.359mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R9"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R10"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (27945316, 20958418)  ! (27.945mm, 20.958mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R11"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R10"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (47030283, 21281089)  ! (47.03mm, 21.281mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R13"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R12"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (25333811, 54414419)  ! (25.334mm, 54.414mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C43"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "C16"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (47030283, 22597669)  ! (47.03mm, 22.598mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R14"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R13"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (47030283, 23850340)  ! (47.03mm, 23.85mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R15"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R14"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (36533811, 54414419)  ! (36.534mm, 54.414mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C44"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "C18"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (11693620, 54415991)  ! (11.694mm, 54.416mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C39"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "C8"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (47030283, 25107493)  ! (47.03mm, 25.107mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R16"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R15"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (47030283, 26307495)  ! (47.03mm, 26.307mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R17"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R16"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (47039733, 27607497)  ! (47.04mm, 27.607mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R18"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R17"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (47038987, 28813626)  ! (47.039mm, 28.814mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R19"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R18"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (28872770, 23709168)  ! (28.873mm, 23.709mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R9"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R8"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (9589185, 52777469)  ! (9.589mm, 52.777mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C39"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R20"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (39533811, 54419215)  ! (39.534mm, 54.419mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C47"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "C24"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (50783811, 54365675)  ! (50.784mm, 54.366mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C48"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "C26"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (53783811, 54368848)  ! (53.784mm, 54.369mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C51"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "C32"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (8930522, 20824760)  ! (8.931mm, 20.825mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R31"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R30"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (65283811, 54352291)  ! (65.284mm, 54.352mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C52"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "C34"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (16750000, 41682503)  ! (16.75mm, 41.683mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R37"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R36"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (16750000, 40282501)  ! (16.75mm, 40.283mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R38"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R37"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (16750000, 36212784)  ! (16.75mm, 36.213mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R39"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R40"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (16750000, 34812036)  ! (16.75mm, 34.812mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R41"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R40"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (35784307, 33868088)  ! (35.784mm, 33.868mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R44"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R42"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (35784307, 37919912)  ! (35.784mm, 37.92mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R45"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R43"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (35784307, 39319914)  ! (35.784mm, 39.32mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R46"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R45"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (35784307, 40569916)  ! (35.784mm, 40.57mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R47"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R46"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (39304107, 40885205)  ! (39.304mm, 40.885mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R49"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R50"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (39304107, 42135099)  ! (39.304mm, 42.135mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R49"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R48"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (39304107, 36632652)  ! (39.304mm, 36.633mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R52"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R51"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (39304107, 35232650)  ! (39.304mm, 35.233mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R53"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R52"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (58150000, 34109625)  ! (58.15mm, 34.11mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "R55"
+.....REF_TYPE SILK
+.....SIDE TOP
+..OBJECT_2
+...OBJECT
+....REF_DES "R54"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (67562275, 59982276)  ! (67.562mm, 59.982mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "XS1"
+.....XY (67600000, 57050000)  ! (67.6mm, 57.05mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "VD14"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (40239416, 6930131)  ! (40.239mm, 6.93mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (38958656, 5006274)  ! (38.959mm, 5.006mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "R89"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (16858613, 19896456)  ! (16.859mm, 19.896mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "R102"
+.....XY (18233613, 19896456)  ! (18.234mm, 19.896mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "R102"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (54099651, 68880485)  ! (54.1mm, 68.88mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "VD15"
+.....XY (54174651, 68880485)  ! (54.175mm, 68.88mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "VD17"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (37200504, 30438250)  ! (37.201mm, 30.438mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "DD1"
+.....XY (37125000, 30396063)  ! (37.125mm, 30.396mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "DD1"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (30913504, 11658875)  ! (30.914mm, 11.659mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "DD2"
+.....XY (30921880, 14775904)  ! (30.922mm, 14.776mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "DD2"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (17829359, 15757306)  ! (17.829mm, 15.757mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "L1"
+.....XY (13486829, 15819081)  ! (13.487mm, 15.819mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "L1"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (72942504, 52105250)  ! (72.943mm, 52.105mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "XP1"
+.....XY (71833000, 52128000)  ! (71.833mm, 52.128mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "XP1"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (26611204, 48547310)  ! (26.611mm, 48.547mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "C15"
+.....XY (26686204, 48547310)  ! (26.686mm, 48.547mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C15"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (71758000, 3411768)  ! (71.758mm, 3.412mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "XP4"
+.....XY (71833000, 1328000)  ! (71.833mm, 1.328mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "XP4"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (37020943, 48547864)  ! (37.021mm, 48.548mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "C17"
+.....XY (37095943, 49547864)  ! (37.096mm, 49.548mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C17"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (40926020, 48547475)  ! (40.926mm, 48.547mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "C23"
+.....XY (41001020, 48547475)  ! (41.001mm, 48.547mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C23"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (51233212, 48545641)  ! (51.233mm, 48.546mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "C25"
+.....XY (51308212, 49545641)  ! (51.308mm, 49.546mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C25"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (22737826, 48502256)  ! (22.738mm, 48.502mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "C9"
+.....XY (22796322, 49549194)  ! (22.796mm, 49.549mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C9"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (65524049, 48546776)  ! (65.524mm, 48.547mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "C33"
+.....XY (65599049, 49546776)  ! (65.599mm, 49.547mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C33"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (6682253, 16696536)  ! (6.682mm, 16.697mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 25800000)  ! (6.6mm, 25.8mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "R32"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (6682253, 14205343)  ! (6.682mm, 14.205mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 25800000)  ! (6.6mm, 25.8mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "R33"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (6682253, 11715372)  ! (6.682mm, 11.715mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 25800000)  ! (6.6mm, 25.8mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "R34"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (6524504, 5381875)  ! (6.525mm, 5.382mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 25800000)  ! (6.6mm, 25.8mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "R35"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (65800000, 45600000)  ! (65.8mm, 45.6mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "VT1"
+.....XY (65875000, 45600000)  ! (65.875mm, 45.6mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "VT1"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (65100504, 45777629)  ! (65.101mm, 45.778mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "VT1"
+.....XY (64825000, 45900000)  ! (64.825mm, 45.9mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "VT1"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (22027373, 2974123)  ! (22.027mm, 2.974mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "C60"
+.....XY (23189842, 2932619)  ! (23.19mm, 2.933mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C60"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (30222227, 8227152)  ! (30.222mm, 8.227mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "C59"
+.....XY (31276461, 8278956)  ! (31.276mm, 8.279mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C59"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (47610863, -822250)  ! (47.611mm, -0.822mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....TEXT "SFP"
+.....SIDE TOP
+.....HGT 1500000
+.....WDT 4622625
+.....TEXT_TYPE SILK
+.....XY (48150000, 650000)  ! (48.15mm, 0.65mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "P11"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (2124129, 53943760)  ! (2.124mm, 53.944mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....TEXT "RS0, RS1 SFP[0:3]"
+.....SIDE TOP
+.....HGT 1200000
+.....WDT 19212480
+.....TEXT_TYPE SILK
+.....XY (2550000, 63550000)  ! (2.55mm, 63.55mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "XP2"
+.....REF_TYPE SILK
+.....SIDE TOP
+.PROXIMITY
+..VIO_XY (6500000, 25687762)  ! (6.5mm, 25.688mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 25800000)  ! (6.6mm, 25.8mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 26728000)  ! (6.6mm, 26.728mm)
+.PROXIMITY
+..VIO_XY (6500000, 26678000)  ! (6.5mm, 26.678mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 55850000)  ! (6.6mm, 55.85mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 26728000)  ! (6.6mm, 26.728mm)
+.PROXIMITY
+..VIO_XY (6500000, 25800000)  ! (6.5mm, 25.8mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (14150000, 25800000)  ! (14.15mm, 25.8mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 26728000)  ! (6.6mm, 26.728mm)
+.PROXIMITY
+..VIO_XY (6499254, 26622000)  ! (6.499mm, 26.622mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6150000, 26722000)  ! (6.15mm, 26.722mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 26728000)  ! (6.6mm, 26.728mm)
+.PROXIMITY
+..VIO_XY (6500000, 26678000)  ! (6.5mm, 26.678mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 55850000)  ! (6.6mm, 55.85mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6150000, 26722000)  ! (6.15mm, 26.722mm)
+.PROXIMITY
+..VIO_XY (6500000, 55749254)  ! (6.5mm, 55.749mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 55850000)  ! (6.6mm, 55.85mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (3700000, 55850000)  ! (3.7mm, 55.85mm)
+.PROXIMITY
+..VIO_XY (3600000, 55837762)  ! (3.6mm, 55.838mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (3700000, 73050000)  ! (3.7mm, 73.05mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (3700000, 55850000)  ! (3.7mm, 55.85mm)
+.PROXIMITY
+..VIO_XY (6499254, 52000000)  ! (6.499mm, 52mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6150000, 52100000)  ! (6.15mm, 52.1mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 55850000)  ! (6.6mm, 55.85mm)
+.PROXIMITY
+..VIO_XY (6500000, 1350000)  ! (6.5mm, 1.35mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 25800000)  ! (6.6mm, 25.8mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6150000, 1350000)  ! (6.15mm, 1.35mm)
+.PROXIMITY
+..VIO_XY (6500000, 25800000)  ! (6.5mm, 25.8mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (14150000, 25800000)  ! (14.15mm, 25.8mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6600000, 25800000)  ! (6.6mm, 25.8mm)
+.PROXIMITY
+..VIO_XY (12800000, 25800000)  ! (12.8mm, 25.8mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (15200000, 25800000)  ! (15.2mm, 25.8mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (14150000, 25800000)  ! (14.15mm, 25.8mm)
+.PROXIMITY
+..VIO_XY (17813151, 11448056)  ! (17.813mm, 11.448mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "C2"
+.....XY (17888151, 11237544)  ! (17.888mm, 11.238mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "L1"
+.....XY (17786829, 15819081)  ! (17.787mm, 15.819mm)
+.PROXIMITY
+..VIO_XY (71758000, 26717395)  ! (71.758mm, 26.717mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "XP4"
+.....XY (71833000, 1328000)  ! (71.833mm, 1.328mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "XP1"
+.....XY (71833000, 26728000)  ! (71.833mm, 26.728mm)
+.PROXIMITY
+..VIO_XY (1092000, 26717395)  ! (1.092mm, 26.717mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "XP3"
+.....XY (1167000, 1328000)  ! (1.167mm, 1.328mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "XP2"
+.....XY (1167000, 26728000)  ! (1.167mm, 26.728mm)
+.PROXIMITY
+..VIO_XY (6050000, 52100000)  ! (6.05mm, 52.1mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6150000, 52100000)  ! (6.15mm, 52.1mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "XP2"
+.....XY (1167000, 52128000)  ! (1.167mm, 52.128mm)
+.PROXIMITY
+..VIO_XY (6091254, 26728000)  ! (6.091mm, 26.728mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6150000, 26722000)  ! (6.15mm, 26.722mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "XP2"
+.....XY (6167000, 52128000)  ! (6.167mm, 52.128mm)
+.PROXIMITY
+..VIO_XY (6050000, 26722000)  ! (6.05mm, 26.722mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6150000, 26722000)  ! (6.15mm, 26.722mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "XP3"
+.....XY (1167000, 26728000)  ! (1.167mm, 26.728mm)
+.PROXIMITY
+..VIO_XY (6091254, 1328000)  ! (6.091mm, 1.328mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (6150000, 1350000)  ! (6.15mm, 1.35mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....REF_DES "XP3"
+.....XY (6167000, 26728000)  ! (6.167mm, 26.728mm)
+.PROXIMITY
+..VIO_XY (1355704, 72960346)  ! (1.356mm, 72.96mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (1400000, 73050000)  ! (1.4mm, 73.05mm)
+..OBJECT_2
+...OBJECT
+....TEXT "RS0, RS1 SFP[0:3]"
+.....SIDE TOP
+.....HGT 1200000
+.....WDT 19212480
+.....TEXT_TYPE SILK
+.....XY (2550000, 63550000)  ! (2.55mm, 63.55mm)
+.PROXIMITY
+..VIO_XY (12955704, 25700000)  ! (12.956mm, 25.7mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (14150000, 25800000)  ! (14.15mm, 25.8mm)
+..OBJECT_2
+...OBJECT
+....TEXT "RS0, RS1 SFP[4:7]"
+.....SIDE TOP
+.....HGT 1200000
+.....WDT 19212480
+.....TEXT_TYPE SILK
+.....XY (14150000, 34950000)  ! (14.15mm, 34.95mm)
+.PROXIMITY
+..VIO_XY (12955704, 44300000)  ! (12.956mm, 44.3mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE TOP
+.....XY (12900000, 44400000)  ! (12.9mm, 44.4mm)
+..OBJECT_2
+...OBJECT
+....TEXT "RS0, RS1 SFP[4:7]"
+.....SIDE TOP
+.....HGT 1200000
+.....WDT 19212480
+.....TEXT_TYPE SILK
+.....XY (14150000, 34950000)  ! (14.15mm, 34.95mm)
+.PROXIMITY
+..VIO_XY (45838688, 1591504)  ! (45.839mm, 1.592mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....TEXT "SFP"
+.....SIDE TOP
+.....HGT 1500000
+.....WDT 4622625
+.....TEXT_TYPE SILK
+.....XY (48150000, 650000)  ! (48.15mm, 0.65mm)
+..OBJECT_2
+...OBJECT
+....TEXT "8xs8sf_v2.1"
+.....SIDE TOP
+.....HGT 1000000
+.....WDT 10817100
+.....TEXT_TYPE SILK
+.....XY (48400000, 2600000)  ! (48.4mm, 2.6mm)
+.PROXIMITY
+..VIO_XY (73966669, 95725029)  ! (73.967mm, 95.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 95409010)  ! (74.591mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (74550254, 97000000)  ! (74.55mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (75250000, 97000000)  ! (75.25mm, 97mm)
+.PROXIMITY
+..VIO_XY (73966669, 98274971)  ! (73.967mm, 98.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 98590990)  ! (74.591mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (72781999, 98585079)  ! (72.782mm, 98.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 99250000)  ! (73mm, 99.25mm)
+.PROXIMITY
+..VIO_XY (71725029, 97966669)  ! (71.725mm, 97.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 98590990)  ! (71.409mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (71400000, 97000000)  ! (71.4mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (70750000, 97000000)  ! (70.75mm, 97mm)
+.PROXIMITY
+..VIO_XY (71725029, 96033331)  ! (71.725mm, 96.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 95409010)  ! (71.409mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (72781999, 95414921)  ! (72.782mm, 95.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 94750000)  ! (73mm, 94.75mm)
+.PROXIMITY
+..VIO_XY (5966669, 75725029)  ! (5.967mm, 75.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 75409010)  ! (6.591mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (6550254, 77000000)  ! (6.55mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (7250000, 77000000)  ! (7.25mm, 77mm)
+.PROXIMITY
+..VIO_XY (5966669, 78274971)  ! (5.967mm, 78.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 78590990)  ! (6.591mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (4781999, 78585079)  ! (4.782mm, 78.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 79250000)  ! (5mm, 79.25mm)
+.PROXIMITY
+..VIO_XY (3725029, 77966669)  ! (3.725mm, 77.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 78590990)  ! (3.409mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (3400000, 77000000)  ! (3.4mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (2750000, 77000000)  ! (2.75mm, 77mm)
+.PROXIMITY
+..VIO_XY (3725029, 76033331)  ! (3.725mm, 76.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 75409010)  ! (3.409mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (4781999, 75414921)  ! (4.782mm, 75.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 74750000)  ! (5mm, 74.75mm)
+.PROXIMITY
+..VIO_XY (64959572, 66517271)  ! (64.96mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (65875000, 66650000)  ! (65.875mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (64175000, 66000000)  ! (64.175mm, 66mm)
+.PROXIMITY
+..VIO_XY (50709572, 66517271)  ! (50.71mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (51625000, 66650000)  ! (51.625mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (49925000, 66000000)  ! (49.925mm, 66mm)
+.PROXIMITY
+..VIO_XY (36459572, 66517271)  ! (36.46mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (37375000, 66650000)  ! (37.375mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (35675000, 66000000)  ! (35.675mm, 66mm)
+.PROXIMITY
+..VIO_XY (22209572, 66517271)  ! (22.21mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 1
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (23125000, 66650000)  ! (23.125mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 1
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (21425000, 66000000)  ! (21.425mm, 66mm)
+.PROXIMITY
+..VIO_XY (24549760, -5099512)  ! (24.55mm, -5.1mm)
+..CLEARANCE 254000  ! 0.254mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.254mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ BOARD
+.....XY (26449765, -5099512)  ! (26.45mm, -5.1mm)
+..OBJECT_2
+...OBJECT
+....OUTLINE_OBJ PLACE
+.....SIDE TOP
+.....XY (13350000, -11500000)  ! (13.35mm, -11.5mm)
+.....HGT 1570000
+.....UNDER_HGT 0
+.....REF_DES "X3"
+.PROXIMITY
+..VIO_XY (73966669, 95725029)  ! (73.967mm, 95.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 95409010)  ! (74.591mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (74550254, 97000000)  ! (74.55mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (75250000, 97000000)  ! (75.25mm, 97mm)
+.PROXIMITY
+..VIO_XY (73966669, 98274971)  ! (73.967mm, 98.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 98590990)  ! (74.591mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (72781999, 98585079)  ! (72.782mm, 98.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 99250000)  ! (73mm, 99.25mm)
+.PROXIMITY
+..VIO_XY (71725029, 97966669)  ! (71.725mm, 97.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 98590990)  ! (71.409mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (71400000, 97000000)  ! (71.4mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (70750000, 97000000)  ! (70.75mm, 97mm)
+.PROXIMITY
+..VIO_XY (71725029, 96033331)  ! (71.725mm, 96.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 95409010)  ! (71.409mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (72781999, 95414921)  ! (72.782mm, 95.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 94750000)  ! (73mm, 94.75mm)
+.PROXIMITY
+..VIO_XY (5966669, 75725029)  ! (5.967mm, 75.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 75409010)  ! (6.591mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (6550254, 77000000)  ! (6.55mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (7250000, 77000000)  ! (7.25mm, 77mm)
+.PROXIMITY
+..VIO_XY (5966669, 78274971)  ! (5.967mm, 78.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 78590990)  ! (6.591mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (4781999, 78585079)  ! (4.782mm, 78.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 79250000)  ! (5mm, 79.25mm)
+.PROXIMITY
+..VIO_XY (3725029, 77966669)  ! (3.725mm, 77.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 78590990)  ! (3.409mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (3400000, 77000000)  ! (3.4mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (2750000, 77000000)  ! (2.75mm, 77mm)
+.PROXIMITY
+..VIO_XY (3725029, 76033331)  ! (3.725mm, 76.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 75409010)  ! (3.409mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (4781999, 75414921)  ! (4.782mm, 75.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 74750000)  ! (5mm, 74.75mm)
+.PROXIMITY
+..VIO_XY (64959572, 66517271)  ! (64.96mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (65875000, 66650000)  ! (65.875mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (64175000, 66000000)  ! (64.175mm, 66mm)
+.PROXIMITY
+..VIO_XY (50709572, 66517271)  ! (50.71mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (51625000, 66650000)  ! (51.625mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (49925000, 66000000)  ! (49.925mm, 66mm)
+.PROXIMITY
+..VIO_XY (36459572, 66517271)  ! (36.46mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (37375000, 66650000)  ! (37.375mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (35675000, 66000000)  ! (35.675mm, 66mm)
+.PROXIMITY
+..VIO_XY (22209572, 66517271)  ! (22.21mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 2
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (23125000, 66650000)  ! (23.125mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 2
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (21425000, 66000000)  ! (21.425mm, 66mm)
+.PROXIMITY
+..VIO_XY (73966669, 95725029)  ! (73.967mm, 95.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 95409010)  ! (74.591mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (74550254, 97000000)  ! (74.55mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (75250000, 97000000)  ! (75.25mm, 97mm)
+.PROXIMITY
+..VIO_XY (73966669, 98274971)  ! (73.967mm, 98.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 98590990)  ! (74.591mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (72781999, 98585079)  ! (72.782mm, 98.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 99250000)  ! (73mm, 99.25mm)
+.PROXIMITY
+..VIO_XY (71725029, 97966669)  ! (71.725mm, 97.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 98590990)  ! (71.409mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (71400000, 97000000)  ! (71.4mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (70750000, 97000000)  ! (70.75mm, 97mm)
+.PROXIMITY
+..VIO_XY (71725029, 96033331)  ! (71.725mm, 96.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 95409010)  ! (71.409mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (72781999, 95414921)  ! (72.782mm, 95.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 94750000)  ! (73mm, 94.75mm)
+.PROXIMITY
+..VIO_XY (5966669, 75725029)  ! (5.967mm, 75.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 75409010)  ! (6.591mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (6550254, 77000000)  ! (6.55mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (7250000, 77000000)  ! (7.25mm, 77mm)
+.PROXIMITY
+..VIO_XY (5966669, 78274971)  ! (5.967mm, 78.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 78590990)  ! (6.591mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (4781999, 78585079)  ! (4.782mm, 78.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 79250000)  ! (5mm, 79.25mm)
+.PROXIMITY
+..VIO_XY (3725029, 77966669)  ! (3.725mm, 77.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 78590990)  ! (3.409mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (3400000, 77000000)  ! (3.4mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (2750000, 77000000)  ! (2.75mm, 77mm)
+.PROXIMITY
+..VIO_XY (3725029, 76033331)  ! (3.725mm, 76.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 75409010)  ! (3.409mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (4781999, 75414921)  ! (4.782mm, 75.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 74750000)  ! (5mm, 74.75mm)
+.PROXIMITY
+..VIO_XY (64959572, 66517271)  ! (64.96mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (65875000, 66650000)  ! (65.875mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (64175000, 66000000)  ! (64.175mm, 66mm)
+.PROXIMITY
+..VIO_XY (50709572, 66517271)  ! (50.71mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (51625000, 66650000)  ! (51.625mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (49925000, 66000000)  ! (49.925mm, 66mm)
+.PROXIMITY
+..VIO_XY (36459572, 66517271)  ! (36.46mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (37375000, 66650000)  ! (37.375mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (35675000, 66000000)  ! (35.675mm, 66mm)
+.PROXIMITY
+..VIO_XY (22209572, 66517271)  ! (22.21mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 3
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (23125000, 66650000)  ! (23.125mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 3
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (21425000, 66000000)  ! (21.425mm, 66mm)
+.PROXIMITY
+..VIO_XY (73966669, 95725029)  ! (73.967mm, 95.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 95409010)  ! (74.591mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (74550254, 97000000)  ! (74.55mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (75250000, 97000000)  ! (75.25mm, 97mm)
+.PROXIMITY
+..VIO_XY (73966669, 98274971)  ! (73.967mm, 98.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 98590990)  ! (74.591mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (72781999, 98585079)  ! (72.782mm, 98.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 99250000)  ! (73mm, 99.25mm)
+.PROXIMITY
+..VIO_XY (71725029, 97966669)  ! (71.725mm, 97.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 98590990)  ! (71.409mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (71400000, 97000000)  ! (71.4mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (70750000, 97000000)  ! (70.75mm, 97mm)
+.PROXIMITY
+..VIO_XY (71725029, 96033331)  ! (71.725mm, 96.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 95409010)  ! (71.409mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (72781999, 95414921)  ! (72.782mm, 95.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 94750000)  ! (73mm, 94.75mm)
+.PROXIMITY
+..VIO_XY (5966669, 75725029)  ! (5.967mm, 75.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 75409010)  ! (6.591mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (6550254, 77000000)  ! (6.55mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (7250000, 77000000)  ! (7.25mm, 77mm)
+.PROXIMITY
+..VIO_XY (5966669, 78274971)  ! (5.967mm, 78.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 78590990)  ! (6.591mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (4781999, 78585079)  ! (4.782mm, 78.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 79250000)  ! (5mm, 79.25mm)
+.PROXIMITY
+..VIO_XY (3725029, 77966669)  ! (3.725mm, 77.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 78590990)  ! (3.409mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (3400000, 77000000)  ! (3.4mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (2750000, 77000000)  ! (2.75mm, 77mm)
+.PROXIMITY
+..VIO_XY (3725029, 76033331)  ! (3.725mm, 76.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 75409010)  ! (3.409mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (4781999, 75414921)  ! (4.782mm, 75.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 74750000)  ! (5mm, 74.75mm)
+.PROXIMITY
+..VIO_XY (64959572, 66517271)  ! (64.96mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (65875000, 66650000)  ! (65.875mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (64175000, 66000000)  ! (64.175mm, 66mm)
+.PROXIMITY
+..VIO_XY (50709572, 66517271)  ! (50.71mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (51625000, 66650000)  ! (51.625mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (49925000, 66000000)  ! (49.925mm, 66mm)
+.PROXIMITY
+..VIO_XY (36459572, 66517271)  ! (36.46mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (37375000, 66650000)  ! (37.375mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (35675000, 66000000)  ! (35.675mm, 66mm)
+.PROXIMITY
+..VIO_XY (22209572, 66517271)  ! (22.21mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 4
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (23125000, 66650000)  ! (23.125mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 4
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (21425000, 66000000)  ! (21.425mm, 66mm)
+.PROXIMITY
+..VIO_XY (73966669, 95725029)  ! (73.967mm, 95.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 95409010)  ! (74.591mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (74550254, 97000000)  ! (74.55mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (75250000, 97000000)  ! (75.25mm, 97mm)
+.PROXIMITY
+..VIO_XY (73966669, 98274971)  ! (73.967mm, 98.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 98590990)  ! (74.591mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (72781999, 98585079)  ! (72.782mm, 98.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 99250000)  ! (73mm, 99.25mm)
+.PROXIMITY
+..VIO_XY (71725029, 97966669)  ! (71.725mm, 97.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 98590990)  ! (71.409mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (71400000, 97000000)  ! (71.4mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (70750000, 97000000)  ! (70.75mm, 97mm)
+.PROXIMITY
+..VIO_XY (71725029, 96033331)  ! (71.725mm, 96.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 95409010)  ! (71.409mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (72781999, 95414921)  ! (72.782mm, 95.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 94750000)  ! (73mm, 94.75mm)
+.PROXIMITY
+..VIO_XY (5966669, 75725029)  ! (5.967mm, 75.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 75409010)  ! (6.591mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (6550254, 77000000)  ! (6.55mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (7250000, 77000000)  ! (7.25mm, 77mm)
+.PROXIMITY
+..VIO_XY (5966669, 78274971)  ! (5.967mm, 78.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 78590990)  ! (6.591mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (4781999, 78585079)  ! (4.782mm, 78.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 79250000)  ! (5mm, 79.25mm)
+.PROXIMITY
+..VIO_XY (3725029, 77966669)  ! (3.725mm, 77.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 78590990)  ! (3.409mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (3400000, 77000000)  ! (3.4mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (2750000, 77000000)  ! (2.75mm, 77mm)
+.PROXIMITY
+..VIO_XY (3725029, 76033331)  ! (3.725mm, 76.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 75409010)  ! (3.409mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (4781999, 75414921)  ! (4.782mm, 75.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 74750000)  ! (5mm, 74.75mm)
+.PROXIMITY
+..VIO_XY (64959572, 66517271)  ! (64.96mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (65875000, 66650000)  ! (65.875mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (64175000, 66000000)  ! (64.175mm, 66mm)
+.PROXIMITY
+..VIO_XY (50709572, 66517271)  ! (50.71mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (51625000, 66650000)  ! (51.625mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (49925000, 66000000)  ! (49.925mm, 66mm)
+.PROXIMITY
+..VIO_XY (36459572, 66517271)  ! (36.46mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (37375000, 66650000)  ! (37.375mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (35675000, 66000000)  ! (35.675mm, 66mm)
+.PROXIMITY
+..VIO_XY (22209572, 66517271)  ! (22.21mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 5
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (23125000, 66650000)  ! (23.125mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 5
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (21425000, 66000000)  ! (21.425mm, 66mm)
+.PROXIMITY
+..VIO_XY (39029000, -7257750)  ! (39.029mm, -7.258mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "X3"
+.....REF_TYPE SILK
+.....SIDE BOTTOM
+..OBJECT_2
+...OBJECT
+....GRAPHICS MASK
+.....SIDE BOTTOM
+.....REF_DES "X3"
+.....XY (26450000, -7100000)  ! (26.45mm, -7.1mm)
+.PROXIMITY
+..VIO_XY (53800052, 77998852)  ! (53.8mm, 77.999mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....REF_DES "C54"
+.....REF_TYPE SILK
+.....SIDE BOTTOM
+..OBJECT_2
+...OBJECT
+....REF_DES "C49"
+.....REF_TYPE SILK
+.....SIDE BOTTOM
+.PROXIMITY
+..VIO_XY (13349254, -7257750)  ! (13.349mm, -7.258mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....TEXT "A1"
+.....SIDE BOTTOM
+.....HGT 1000000
+.....WDT 2107350
+.....TEXT_TYPE SILK
+.....REF_DES "X3"
+.....XY (14350000, -6250000)  ! (14.35mm, -6.25mm)
+..OBJECT_2
+...OBJECT
+....GRAPHICS MASK
+.....SIDE BOTTOM
+.....REF_DES "X3"
+.....XY (13350000, -7100000)  ! (13.35mm, -7.1mm)
+.PROXIMITY
+..VIO_XY (21276806, 86990593)  ! (21.277mm, 86.991mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE BOTTOM
+.....REF_DES "C11"
+.....XY (22351806, 86990593)  ! (22.352mm, 86.991mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C11"
+.....REF_TYPE SILK
+.....SIDE BOTTOM
+.PROXIMITY
+..VIO_XY (12522585, 86990593)  ! (12.523mm, 86.991mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE BOTTOM
+.....REF_DES "C13"
+.....XY (13597585, 86990593)  ! (13.598mm, 86.991mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C13"
+.....REF_TYPE SILK
+.....SIDE BOTTOM
+.PROXIMITY
+..VIO_XY (26726150, 86990593)  ! (26.726mm, 86.991mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE BOTTOM
+.....REF_DES "C19"
+.....XY (27801150, 86990593)  ! (27.801mm, 86.991mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C19"
+.....REF_TYPE SILK
+.....SIDE BOTTOM
+.PROXIMITY
+..VIO_XY (35476879, 86990593)  ! (35.477mm, 86.991mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE BOTTOM
+.....REF_DES "C21"
+.....XY (36551879, 86990593)  ! (36.552mm, 86.991mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C21"
+.....REF_TYPE SILK
+.....SIDE BOTTOM
+.PROXIMITY
+..VIO_XY (49726942, 86990593)  ! (49.727mm, 86.991mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE BOTTOM
+.....REF_DES "C27"
+.....XY (50801942, 86990593)  ! (50.802mm, 86.991mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C27"
+.....REF_TYPE SILK
+.....SIDE BOTTOM
+.PROXIMITY
+..VIO_XY (40973488, 86990593)  ! (40.973mm, 86.991mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE BOTTOM
+.....REF_DES "C29"
+.....XY (42048488, 86990593)  ! (42.048mm, 86.991mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C29"
+.....REF_TYPE SILK
+.....SIDE BOTTOM
+.PROXIMITY
+..VIO_XY (63974275, 86990593)  ! (63.974mm, 86.991mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE BOTTOM
+.....REF_DES "C35"
+.....XY (65049275, 86990593)  ! (65.049mm, 86.991mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C35"
+.....REF_TYPE SILK
+.....SIDE BOTTOM
+.PROXIMITY
+..VIO_XY (55221750, 86990593)  ! (55.222mm, 86.991mm)
+..CLEARANCE 1000  ! 0.001mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.001mm "
+..OBJECT_1
+...OBJECT
+....OUTLINE_OBJ SILK
+.....SIDE BOTTOM
+.....REF_DES "C37"
+.....XY (56296750, 86990593)  ! (56.297mm, 86.991mm)
+..OBJECT_2
+...OBJECT
+....REF_DES "C37"
+.....REF_TYPE SILK
+.....SIDE BOTTOM
+.PROXIMITY
+..VIO_XY (73966669, 95725029)  ! (73.967mm, 95.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 95409010)  ! (74.591mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (74550254, 97000000)  ! (74.55mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (75250000, 97000000)  ! (75.25mm, 97mm)
+.PROXIMITY
+..VIO_XY (73966669, 98274971)  ! (73.967mm, 98.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (74590990, 98590990)  ! (74.591mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (72781999, 98585079)  ! (72.782mm, 98.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 99250000)  ! (73mm, 99.25mm)
+.PROXIMITY
+..VIO_XY (71725029, 97966669)  ! (71.725mm, 97.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 98590990)  ! (71.409mm, 98.591mm)
+.PROXIMITY
+..VIO_XY (71400000, 97000000)  ! (71.4mm, 97mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (70750000, 97000000)  ! (70.75mm, 97mm)
+.PROXIMITY
+..VIO_XY (71725029, 96033331)  ! (71.725mm, 96.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (71409010, 95409010)  ! (71.409mm, 95.409mm)
+.PROXIMITY
+..VIO_XY (72781999, 95414921)  ! (72.782mm, 95.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 97000000)  ! (73mm, 97mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X1"
+.....XY (73000000, 94750000)  ! (73mm, 94.75mm)
+.PROXIMITY
+..VIO_XY (5966669, 75725029)  ! (5.967mm, 75.725mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 75409010)  ! (6.591mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (6550254, 77000000)  ! (6.55mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (7250000, 77000000)  ! (7.25mm, 77mm)
+.PROXIMITY
+..VIO_XY (5966669, 78274971)  ! (5.967mm, 78.275mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (6590990, 78590990)  ! (6.591mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (4781999, 78585079)  ! (4.782mm, 78.585mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 79250000)  ! (5mm, 79.25mm)
+.PROXIMITY
+..VIO_XY (3725029, 77966669)  ! (3.725mm, 77.967mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 78590990)  ! (3.409mm, 78.591mm)
+.PROXIMITY
+..VIO_XY (3400000, 77000000)  ! (3.4mm, 77mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (2750000, 77000000)  ! (2.75mm, 77mm)
+.PROXIMITY
+..VIO_XY (3725029, 76033331)  ! (3.725mm, 76.033mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (3409010, 75409010)  ! (3.409mm, 75.409mm)
+.PROXIMITY
+..VIO_XY (4781999, 75414921)  ! (4.782mm, 75.415mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 77000000)  ! (5mm, 77mm)
+..OBJECT_2
+...OBJECT
+....HOLE PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....REF_DES "X2"
+.....XY (5000000, 74750000)  ! (5mm, 74.75mm)
+.PROXIMITY
+..VIO_XY (64959572, 66517271)  ! (64.96mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (65875000, 66650000)  ! (65.875mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (64175000, 66000000)  ! (64.175mm, 66mm)
+.PROXIMITY
+..VIO_XY (50709572, 66517271)  ! (50.71mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (51625000, 66650000)  ! (51.625mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (49925000, 66000000)  ! (49.925mm, 66mm)
+.PROXIMITY
+..VIO_XY (36459572, 66517271)  ! (36.46mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (37375000, 66650000)  ! (37.375mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (35675000, 66000000)  ! (35.675mm, 66mm)
+.PROXIMITY
+..VIO_XY (22209572, 66517271)  ! (22.21mm, 66.517mm)
+..CLEARANCE 500000  ! 0.5mm
+!..CLEARANCE_STRING "Element-To-Element Matrix : Clearance=0.5mm   "
+..OBJECT_1
+...OBJECT
+....HOLE MOUNTING
+.....LYR 6
+.....NET "(Net0)"
+.....NETCLASS "(Default)"
+.....REF_DES "XS1"
+.....XY (23125000, 66650000)  ! (23.125mm, 66.65mm)
+..OBJECT_2
+...OBJECT
+....PAD PART
+.....LYR 6
+.....NET "GND"
+.....NETCLASS "PWR"
+.....NAME "Round 0.88"
+.....REF_DES "XS1"
+.....XY (21425000, 66000000)  ! (21.425mm, 66mm)
+.TRACE_LOOP
+..SINGLE NO
+..XY (17825000, 74018712)
+..OBJECT
+...TRACE REGULAR
+....LYR 6
+....NET "P_3V3_VCCR_1"
+....NETCLASS "PWR_SFP"
+....XY (17825000, 74018712) (17825000, 74700228)
+.TRACE_LOOP
+..SINGLE NO
+..XY (32075000, 74018712)
+..OBJECT
+...TRACE REGULAR
+....LYR 6
+....NET "P_3V3_VCCR_3"
+....NETCLASS "PWR_SFP"
+....XY (32075000, 74018712) (32075000, 74700228)
+.TRACE_LOOP
+..SINGLE NO
+..XY (46325000, 74018712)
+..OBJECT
+...TRACE REGULAR
+....LYR 6
+....NET "P_3V3_VCCR_5"
+....NETCLASS "PWR_SFP"
+....XY (46325000, 74018712) (46325000, 74700228)
+.TRACE_LOOP
+..SINGLE NO
+..XY (60575000, 74018712)
+..OBJECT
+...TRACE REGULAR
+....LYR 6
+....NET "P_3V3_VCCR_7"
+....NETCLASS "PWR_SFP"
+....XY (60575000, 74018712) (60575000, 74700228)
+.TRACE_LOOP
+..SINGLE NO
+..XY (17025000, 74700228)
+..OBJECT
+...TRACE REGULAR
+....LYR 6
+....NET "P_3V3_VCCT_1"
+....NETCLASS "PWR_SFP"
+....XY (17025000, 74700228) (17025000, 74018712)
+.TRACE_LOOP
+..SINGLE NO
+..XY (31275000, 74700228)
+..OBJECT
+...TRACE REGULAR
+....LYR 6
+....NET "P_3V3_VCCT_3"
+....NETCLASS "PWR_SFP"
+....XY (31275000, 74700228) (31275000, 74018712)
+.TRACE_LOOP
+..SINGLE NO
+..XY (45525000, 74700228)
+..OBJECT
+...TRACE REGULAR
+....LYR 6
+....NET "P_3V3_VCCT_5"
+....NETCLASS "PWR_SFP"
+....XY (45525000, 74700228) (45525000, 74018712)
+.TRACE_LOOP
+..SINGLE NO
+..XY (59775000, 74700228)
+..OBJECT
+...TRACE REGULAR
+....LYR 6
+....NET "P_3V3_VCCT_7"
+....NETCLASS "PWR_SFP"
+....XY (59775000, 74700228) (59775000, 74018712)
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 200000
+..OBJECT
+...TRACE REGULAR
+....XY (47026223, 62228426) (47026223, 62228426)
+....LYR 4
+....WDT 100000
+....NET "RXLOS_4"
+....NETCLASS "(Default)"
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 200000
+..OBJECT
+...TRACE REGULAR
+....XY (30315000, 63962768) (30315000, 63962768)
+....LYR 4
+....WDT 100000
+....NET "TXDIS_3"
+....NETCLASS "(Default)"
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 200000
+..OBJECT
+...TRACE REGULAR
+....XY (46606436, 67161198) (46606436, 67161198)
+....LYR 4
+....WDT 100000
+....NET "TXDIS_5"
+....NETCLASS "(Default)"
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 200000
+..OBJECT
+...TRACE REGULAR
+....XY (45031156, 66723844) (45031156, 66723844)
+....LYR 4
+....WDT 100000
+....NET "TXDIS_5"
+....NETCLASS "(Default)"
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 200000
+..OBJECT
+...TRACE REGULAR
+....XY (61441818, 66590000) (61441818, 66590000)
+....LYR 4
+....WDT 100000
+....NET "TXDIS_7"
+....NETCLASS "(Default)"
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 200000
+..OBJECT
+...TRACE REGULAR
+....XY (46083036, 65725753) (46083036, 65725753)
+....LYR 4
+....WDT 100000
+....NET "TXFLT_5"
+....NETCLASS "(Default)"
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 200000
+..OBJECT
+...TRACE REGULAR
+....XY (44165000, 65410000) (44165000, 65410000)
+....LYR 4
+....WDT 100000
+....NET "TXFLT_5"
+....NETCLASS "(Default)"
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 200000
+..OBJECT
+...TRACE REGULAR
+....XY (60953660, 67111887) (60953660, 67111887)
+....LYR 4
+....WDT 100000
+....NET "TXFLT_7"
+....NETCLASS "(Default)"
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 230000
+..OBJECT
+...TRACE REGULAR
+....XY (16005120, 9953199) (16005120, 9953199)
+....LYR 1
+....WDT 300000
+....NET "SW_3V3"
+....NETCLASS "(Default)"
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 230000
+..OBJECT
+...TRACE REGULAR
+....XY (16005120, 11048282) (16005120, 11048282)
+....LYR 1
+....WDT 300000
+....NET "SW_3V3"
+....NETCLASS "(Default)"
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 230000
+..OBJECT
+...TRACE REGULAR
+....XY (16005120, 11048282) (16005120, 11048282)
+....LYR 1
+....WDT 300000
+....NET "SW_3V3"
+....NETCLASS "(Default)"
+.TRACE_WIDTH
+..WDT_MIN 200000
+..WDT_MAX 230000
+..OBJECT
+...TRACE REGULAR
+....XY (70482941, 14765374) (70482941, 14765374)
+....LYR 2
+....WDT 150000
+....NET "LED_3_TX"
+....NETCLASS "(Default)"

@@ -1,0 +1,38 @@
+
+                              SILKSCREEN GENERATOR
+                              --------------------
+
+                          12:30 PM Friday, May 05, 2023
+             Job Name: U:\git\lbcg\xped-lbxg-v1\PCB\xped-lbxg-v1.pcb
+
+
+    Silkscreen Side To Process           : BOTH
+
+    Process All Cell Types               : YES
+
+    Top Silkscreen For Selected Cells    : Silkscreen Reference Designator Top
+                                         : Silkscreen Outline Top
+
+    Bottom Silkscreen For Selected Cells : Silkscreen Reference Designator Bottom
+                                         : Silkscreen Outline Bottom
+
+    Break Silkscreen Using               : Soldermask Pads
+
+    Break Graphics Pad Clearance         : 0.1mm
+
+    Break Graphics Via Clearance         : NA
+
+    Break Text Pad Clearance             : 0.1mm
+
+    Break Text Via Clearance             : NA
+
+    Broken Graphics Line Width           : 0.15mm
+
+    Broken Text Line Width               : 0.15mm
+    
+
+
+    TOP Silkscreen Data Created Successfully (881 Geometries).
+
+
+    BOTTOM Silkscreen Data Created Successfully (217 Geometries).

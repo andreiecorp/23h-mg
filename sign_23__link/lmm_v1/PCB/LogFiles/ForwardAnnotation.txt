@@ -1,0 +1,584 @@
+
+                               Forward Annotation
+                               ------------------
+
+                        05:08 PM Friday, August 11, 2023
+       Job Name: C:\Work_project\LMM\Exp_ver_LMM\LMM_v1_exp\PCB\LMM_v1.pcb
+
+
+Version:  01.01.00
+
+     The PDBs listed in the project file will be searched to satisfy the parts
+      requirements of the iCDB and to replace any duplicates found in the
+      Target PDB.
+
+     The schematic source is a Common Data Base.
+
+     The AllowAlphaRefDes status indicates that reference
+      designators containing all alpha characters should be deleted
+      and the relevant symbols repackaged.
+
+
+
+     Common Data Base has been read
+
+     Target PDB Name: Work\Layout_Temp\PartsDB.pdb
+
+     Number of Part Numbers: 79
+          Part Numb: ACA-SPI-006-P06 -> Vend Part: ACA-SPI-006-P06 
+          Part Numb: BAT54C,215 -> Vend Part: BAT54C,215 
+          Part Numb: BLM18EG101TN1 -> Vend Part: BLM18EG101TN1 
+          Part Numb: BLM18PG121SN1 -> Vend Part: BLM18PG121SN1 
+          Part Numb: BLM18PG221SN1 -> Vend Part: BLM18PG221SN1 
+          Part Numb: BLM31PG121SN1 -> Vend Part: BLM31PG121SN1 
+          Part Numb: CL31A226KOHNNNE -> Vend Part: CL31A226KOHNNNE 
+          Part Numb: CR0402-FX-49R9-G -> Vend Part: CR0402-FX-49R9-G 
+          Part Numb: CR0402-FX-1001-G -> Vend Part: CR0402-FX-1001-G 
+          Part Numb: CR0402-FX-1053-G -> Vend Part: CR0402-FX-1053-G 
+          Part Numb: CR0402-FX-1200-G -> Vend Part: CR0402-FX-1200-G 
+          Part Numb: CR0402-FX-1910-G -> Vend Part: CR0402-FX-1910-G 
+          Part Numb: CR0402-FX-2000-G -> Vend Part: CR0402-FX-2000-G 
+          Part Numb: CR0402-FX-2001-G -> Vend Part: CR0402-FX-2001-G 
+          Part Numb: CR0402-FX-2002-G -> Vend Part: CR0402-FX-2002-G 
+          Part Numb: CR0402-FX-3092-G -> Vend Part: CR0402-FX-3092-G 
+          Part Numb: CR0402-FX-4222-G -> Vend Part: CR0402-FX-4222-G 
+          Part Numb: CR0402-FX-4422-G -> Vend Part: CR0402-FX-4422-G 
+          Part Numb: CR0402-FX-5100-G -> Vend Part: CR0402-FX-5100-G 
+          Part Numb: CR0402-FX-6041-G -> Vend Part: CR0402-FX-6041-G 
+          Part Numb: CR0402-FX-6191-G -> Vend Part: CR0402-FX-6191-G 
+          Part Numb: CR0402-FX-6202-G -> Vend Part: CR0402-FX-6202-G 
+          Part Numb: CR0402-JW-000-G -> Vend Part: CR0402-JW-000-G 
+          Part Numb: CR0402-JW-102-G -> Vend Part: CR0402-JW-102-G 
+          Part Numb: CR0402-JW-103-G -> Vend Part: CR0402-JW-103-G 
+          Part Numb: CR0402-JW-330-G -> Vend Part: CR0402-JW-330-G 
+          Part Numb: CR0402-JW-472-G -> Vend Part: CR0402-JW-472-G 
+          Part Numb: CR0805-FX-75R0-E -> Vend Part: CR0805-FX-75R0-E 
+          Part Numb: C0402C100D8GAC -> Vend Part: C0402C100D8GAC 
+          Part Numb: C1005X7S0J225M050BC -> Vend Part: C1005X7S0J225M050BC 
+          Part Numb: C3510-20SPGB00R -> Vend Part: C3510-20SPGB00R 
+          Part Numb: DLW21SN900SQ2L -> Vend Part: DLW21SN900SQ2L 
+          Part Numb: DSX321G-8MHZ -> Vend Part: DSX321G-8MHZ 
+          Part Numb: DSX321G-25MHZ -> Vend Part: DSX321G-25MHZ 
+          Part Numb: DS1013-06S -> Vend Part: DS1013-06S 
+          Part Numb: ESD7L5.0DT5G -> Vend Part: ESD7L5.0DT5G 
+          Part Numb: ESD9M5.0ST5G -> Vend Part: ESD9M5.0ST5G 
+          Part Numb: GRM15XR71C472KA86 -> Vend Part: GRM15XR71C472KA86 
+          Part Numb: GRM21BR70J106KE76L -> Vend Part: GRM21BR70J106KE76L 
+          Part Numb: GRM155R60J105KE19 -> Vend Part: GRM155R60J105KE19 
+          Part Numb: GRM155R60J224KE01 -> Vend Part: GRM155R60J224KE01 
+          Part Numb: GRM155R61A474KE15 -> Vend Part: GRM155R61A474KE15 
+          Part Numb: GRM155R61H104KE19 -> Vend Part: GRM155R61H104KE19 
+          Part Numb: GRM155R71C103KA01D -> Vend Part: GRM155R71C103KA01D 
+          Part Numb: GRM188R60J106ME47 -> Vend Part: GRM188R60J106ME47 
+          Part Numb: GRM188R61A475ME15 -> Vend Part: GRM188R61A475ME15 
+          Part Numb: HR911105A -> Vend Part: HR911105A 
+          Part Numb: IHLP2020CZER2R2M11 -> Vend Part: IHLP2020CZER2R2M11 
+          Part Numb: IP101GR -> Vend Part: IP101GR 
+          Part Numb: KSZ9897STXC -> Vend Part: KSZ9897STXC 
+          Part Numb: LAN7430T/Y9X -> Vend Part: LAN7430T/Y9X 
+          Part Numb: LTST-C190KGKT -> Vend Part: LTST-C190KGKT 
+          Part Numb: MAX3051ESA+T -> Vend Part: MAX3051ESA+T 
+          Part Numb: MAX3232ECUE+ -> Vend Part: MAX3232ECUE+ 
+          Part Numb: MH1608-800Y -> Vend Part: MH1608-800Y 
+          Part Numb: NCP380HSNAJAAT1G -> Vend Part: NCP380HSNAJAAT1G 
+          Part Numb: NUP2114UPXV5T1G -> Vend Part: NUP2114UPXV5T1G 
+          Part Numb: OVZ331M0JTR-0608 -> Vend Part: OVZ331M0JTR-0608 
+          Part Numb: PLS-2 -> Vend Part: PLS-2 
+          Part Numb: RS2102XN -> Vend Part: RS2102XN 
+          Part Numb: SM51625EL -> Vend Part: SM51625EL 
+          Part Numb: SRP4030FA-3R3M -> Vend Part: SRP4030FA-3R3M 
+          Part Numb: STM32F439ZGT6 -> Vend Part: STM32F439ZGT6 
+          Part Numb: ST1S10PHR -> Vend Part: ST1S10PHR 
+          Part Numb: TestPin -> Vend Part: TestPin 
+          Part Numb: TPS7A8101DRBT -> Vend Part: TPS7A8101DRBT 
+          Part Numb: 1-2199230-6 -> Vend Part: 1-2199230-6 
+          Part Numb: 2-406549-1 -> Vend Part: 2-406549-1 
+          Part Numb: 3-5353652-6 -> Vend Part: 3-5353652-6 
+          Part Numb: 1206GC102KAT1A -> Vend Part: 1206GC102KAT1A 
+          Part Numb: 1271.1000 -> Vend Part: 1271.1000 
+          Part Numb: 67643-0910 -> Vend Part: 67643-0910 
+          Part Numb: 67997-414HLF -> Vend Part: 67997-414HLF 
+          Part Numb: 68000-104HLF -> Vend Part: 68000-104HLF 
+          Part Numb: 75561-1500 -> Vend Part: 75561-1500 
+          Part Numb: 76153-1002 -> Vend Part: 76153-1002 
+          Part Numb: 76850-5038 -> Vend Part: 76850-5038 
+          Part Numb: 1775485-2 -> Vend Part: 1775485-2 
+          Part Numb: 1825027-8 -> Vend Part: 1825027-8 
+
+     Number of Part Names: 0
+
+     Number of Part Labels: 0
+
+
+     Checking for value differences between symbol properties and PartsDB properties
+
+    WARNING: Block Schematic1, Page 2_COMex_CONN, Symbol $3I6406:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 3-5353652-6
+      Symbol Property: DESCRIPTION = CONN PLUG 440POS 0.5MM DUAL SMT
+     PartsDB Property: DESCRIPTION = .5FHP05H,440,B,GIG,08/Sn,HT,NS
+
+    WARNING: Block Schematic1, Page 2_COMex_CONN, Symbol $3I6166:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 3-5353652-6
+      Symbol Property: DESCRIPTION = CONN PLUG 440POS 0.5MM DUAL SMT
+     PartsDB Property: DESCRIPTION = .5FHP05H,440,B,GIG,08/Sn,HT,NS
+
+    WARNING: Block Schematic1, Page 2_COMex_CONN, Symbol $3I6046:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 3-5353652-6
+      Symbol Property: DESCRIPTION = CONN PLUG 440POS 0.5MM DUAL SMT
+     PartsDB Property: DESCRIPTION = .5FHP05H,440,B,GIG,08/Sn,HT,NS
+
+    WARNING: Block Schematic1, Page 2_COMex_CONN, Symbol $3I5926:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 3-5353652-6
+      Symbol Property: DESCRIPTION = CONN PLUG 440POS 0.5MM DUAL SMT
+     PartsDB Property: DESCRIPTION = .5FHP05H,440,B,GIG,08/Sn,HT,NS
+
+    WARNING: Block Schematic1, Page 2_COMex_CONN, Symbol $3I5806:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 3-5353652-6
+      Symbol Property: DESCRIPTION = CONN PLUG 440POS 0.5MM DUAL SMT
+     PartsDB Property: DESCRIPTION = .5FHP05H,440,B,GIG,08/Sn,HT,NS
+
+    WARNING: Block Schematic1, Page 5_MCU_100Mb_ETH, Symbol $5I16428:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 5_MCU_100Mb_ETH, Symbol $5I16428:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 5_MCU_100Mb_ETH, Symbol $5I16427:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 5_MCU_100Mb_ETH, Symbol $5I16427:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15930:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15930:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15912:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15912:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15894:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15894:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15858:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15858:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15840:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15840:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15822:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15822:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15804:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15804:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15786:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15786:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15768:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15768:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15750:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15750:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15729:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15729:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 1_FRONT_PANEL, Symbol $8I10758:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 1_FRONT_PANEL, Symbol $8I10758:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 1_FRONT_PANEL, Symbol $8I10741:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 1_FRONT_PANEL, Symbol $8I10741:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 1_FRONT_PANEL, Symbol $8I10724:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 1_FRONT_PANEL, Symbol $8I10724:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 1_FRONT_PANEL, Symbol $8I10705:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 1_FRONT_PANEL, Symbol $8I10705:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15876:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: DESCRIPTION = TVS DIODE UNIDI 12W SOT-723
+     PartsDB Property: DESCRIPTION = TVS DIODE 5V 10.4V SOT-723
+
+    WARNING: Block Schematic1, Page 3_GBE_SWITCH, Symbol $4I15876:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = ESD7L5.0DT5G
+      Symbol Property: Part Label = TVS Diode UNIDI 12W
+     PartsDB Property: Part Label = TVS Diode UNI 5V 10.4V
+
+    WARNING: Block Schematic1, Page 1_FRONT_PANEL, Symbol $8I516:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = NUP2114UPXV5T1G
+      Symbol Property: CHECKED = unverified
+     PartsDB Property: CHECKED = +
+
+    WARNING: Block Schematic1, Page 8_PWR, Symbol $1I36686:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 76153-1002
+      Symbol Property: DESCRIPTION = IMPACT BACKPLANE CONNECTOR, 11.00 MM STAND ALONE, CANNON WIDE GUIDE MODULE
+     PartsDB Property: DESCRIPTION = CONN IMPACT BACKPLANE CONNECTOR, 11.00 MM, STAND ALONE GUIDE W/ESD
+
+    WARNING: Block Schematic1, Page 1_FRONT_PANEL, Symbol $8I14169:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = MAX3232ECUE+
+      Symbol Property: CHECKED = unverified
+     PartsDB Property: CHECKED = +
+
+    WARNING: Block Schematic1, Page 5_MCU_100Mb_ETH, Symbol $5I12733:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = DSX321G-8MHZ
+      Symbol Property: DESCRIPTION = CRYSTAL 8MHZ 8,10,12PF 4-SMD
+     PartsDB Property: DESCRIPTION = CRYSTAL 8MHZ 12PF 4-SMD
+
+     Checking the validity of the packaging of prepackaged schematic
+      symbols.  Only the first error in symbols having the same
+      Reference Designator will be reported.
+
+     The packaging of all prepackaged schematic symbols is consistent
+      with the Parts DataBase data for the cross mapping of
+      symbol pin names to Part Number pin numbers.
+      Symbols that were not prepackaged will now be packaged correctly.
+      
+     No errors in Existing Schematic Packaging.
+
+     WARNING: Unable to find the following cell(s) in central library
+	(_VB_DRILL_DRAWING_)THRU
+	(_VB_DRILL_SYMBOLS_)THRU
+	C0402_own_ least
+	DXF_logo
+	HDRV2W64P254_1X2_508X241X858P_solder_jump
+	MENTOR_1271.1000
+	MOLEX_761531002
+	Molex_0755611500
+	Molex_676430910
+	PCB_for_MEC1_108
+	SULLINS_MalePCB_for_GBE07DHAN
+	SW_36-2110
+	Test_Pin_05R025
+	Test_Pin_10R6
+	Test_Pin_11R6
+	Test_Pin_12R7
+	Test_Pin_15R10
+	Test_Pin_21R15
+	Test_Pin_8R5
+	Test_Pin_r2.0
+	Test_Pin_r3.0
+	Test_Pin_r4.0
+	Test_Pin_s10R6
+	Test_Pin_s12R7
+	bourns_SM51625EL
+	samtec_mec1-108-02-f-d-ra1-sl
+	
+
+
+     The Common DataBase has been read and will be packaged.
+     Clustering 483 Symbols:
+             483  ********************************
+             450  **************************************************
+             400  **************************************************
+             350  **************************************************
+             300  **************************************************
+             250  **************************************************
+             200  **************************************************
+             150  **************************************************
+             100  **************************************************
+              50  **************************************************
+     Clustering is Complete
+
+     Packager Assignments successfully completed
+
+
+
+     389 nets were found containing 1686 pins
+     476 components were found
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name C0402_own_ least will not be used for Part
+      Number C1005X7S0J225M050BC.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_s12R7 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_s10R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_12R7 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_10R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_05R025 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_11R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_21R15 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_15R10 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r2.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r4.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r3.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_8R5 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     Creating a formatted Schematic Netlist (LogFiles\SchematicNetlist.txt)...
+     A formatted Schematic Netlist has been created.
+
+     The Logic DataBase has been compiled from the Schematic Design.
+      Use Netload to bring the Component Design into sync.
+
+     This Logic Data was Compiled with 59 warnings.
+      Erroneous results may occur if not fixed.
+
+                                     NetLoad
+                                     -------
+
+                        05:08 PM Friday, August 11, 2023
+       Job Name: C:\Work_project\LMM\Exp_ver_LMM\LMM_v1_exp\PCB\LMM_v1.pcb
+
+
+Version:  02.11.12
+
+	Netloading the Layout.  Unused components will be deleted.
+
+	Unconnected pins will be set to net "(Net0)".
+
+	Schematic reference designator changes will be forward annotated.
+
+
+     "E1" is being converted from a spare to a "1271.1000" part.
+
+     "E2" is being converted from a spare to a "1271.1000" part.
+
+     The following 4 components have not been placed:
+
+        R183
+        R184
+        R185
+        R186
+
+     Netload completed successfully with 0 warning(s).
+     
+     Back Annotating...
+
+  Updating Logic Database...
+
+     Version:  99.00.05
+
+     No changes made to Existing Schematic Packaging.
+
+
+     There is no symbol data to be back annotated to the schematic source.
+
+
+     The Logic DataBase has been updated and the Common DataBase has
+      automatically been brought into sync with the Logic DataBase.
+      Please proceed with your design.
+
+     Finished updating the Logic Database.
+
+     Creating a formatted Schematic Netlist (LogFiles\AfterBakAnnoNetlist.txt)...
+     A formatted Schematic Netlist has been created.
+
+            Creating a new netlist text file (LogFiles\KeyinNetList.txt)
+            from the Logic Database (Work\Layout_Temp\LogicDB.lgc)...
+  A new netlist text file has been generated.
+
+
+
+                 Beginning Netload on the Layout Design.
+           ---------------------------------------------------
+
+Forward-Annotation on the Layout Design has been successfully completed.
+
+There were 0 reassignments of nets.
+There were 0 traces broken back.
+There were 0 nets removed from the Layout Design.

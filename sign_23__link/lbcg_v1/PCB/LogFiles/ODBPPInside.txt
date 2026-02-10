@@ -1,0 +1,28 @@
+
+
+Deleting directory .\Output\ODBpp\ODBPPIns_GN\
+
+??????????? ???????? ???????? ?????? ??????? ??? ODB + +
+Generating NCDrill Output ...
+Monday, April 03, 2023 11:59 AM
+Merging NCDrill Output files ...
+
+        Renaming NCDrill Output files "ThruHoleNonPlated.ncd" to "d_1_2.ncd"
+
+        Merged NCDrill Output files "d_1_2.ncd" - "ThruHolePlated.ncd"
+        Deleting NCDrill Output files "ThruHolePlated.ncd"
+Completed NCDrill Output ...
+Monday, April 03, 2023 11:59 AM
+
+Generating Gerber Output ...
+Monday, April 03, 2023 11:59 AM
+
+Completed Gerber Output ...
+Monday, April 03, 2023 11:59 AM
+        Deleting Gerber file "assemb.gdo" as it is not present in ODB++ output.
+        Deleting Gerber file "spb.gdo" as it is not present in ODB++ output.
+        Deleting Gerber file "ssb.gdo" as it is not present in ODB++ output.
+
+Invoking ODB++ Inside utility...
+
+Completed running ODB++ Inside utility

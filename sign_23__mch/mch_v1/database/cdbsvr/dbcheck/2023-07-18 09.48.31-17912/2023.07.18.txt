@@ -1,0 +1,363 @@
+[2023.07.18 09:48:31] [0000m.00s.452ms] [0] WELCOME
+[2023.07.18 09:48:31] [0000m.00s.452ms] [1] iCDB Diagnostic ver.2.208, 5rMF46BATRyLeSytL5vq7A, build:17676445 created 2020-12-09 20:38:56, sources stamp:5rMF46BATRyLeSytL5vq7A
+[2023.07.18 09:48:31] [0000m.00s.452ms] [1] Copyright Siemens 2020\r\n\r\nTHIS WORK CONTAINS TRADE SECRET AND CONFIDENTIAL\r\nINFORMATION WHICH ARE THE PROPERTY OF MENTOR\r\nGRAPHICS CORPORATION OR ITS LICENSORS AND IS\r\nSUBJECT TO LICENSE TERMS.
+[2023.07.18 09:48:31] [0000m.00s.452ms] [1] Base flow version [VX.2.8]
+[2023.07.18 09:48:31] [0000m.00s.452ms] [1] Install Id [2255194], Flow Id [X-ENTP VX.2.8], Full Flow Name [Xpedition Enterprise X-ENTP VX.2.8], Exact Access Date [2020/10/01]
+[2023.07.18 09:48:31] [0000m.00s.452ms] [1] UPDATE Install Info, Install Id [2286898], UPDATE Name [Xpedition Enterprise X-ENTP VX.2.8 - Update 2]
+[2023.07.18 09:48:31] [0000m.00s.453ms] [1] Machine [DESKTOP-K0QBDL7]  IP [127.0.0.1,192.168.1.4]  User [Victor]  PID [17912]
+[2023.07.18 09:48:31] [0000m.00s.453ms] [1] Operating system [Microsoft Windows 10 Business Edition, 64-bit (build 22621)]
+[2023.07.18 09:48:31] [0000m.00s.453ms] [1] Current working dir [C:\WDIR\MCH23\PRJ\PCB]
+[2023.07.18 09:48:31] [0000m.00s.453ms] [1] PATH [C:\MentorGraphics\EEVX.2.8\SDD_HOME\xe\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\jre\default\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win32\lib;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\wg\win64\lib;C:\Program Files\Microsoft MPI\Bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\Victor\AppData\Local\Microsoft\WindowsApps;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common3D\win64\lib]
+[2023.07.18 09:48:31] [0000m.00s.453ms] [1] SDD_HOME [C:\MentorGraphics\EEVX.2.8\SDD_HOME] on file system [NTFS]
+[2023.07.18 09:48:31] [0000m.00s.453ms] [1] SDD_PLATFORM [win64]
+[2023.07.18 09:48:31] [0000m.00s.453ms] [1] WDIR [C:\WDIR\EEVX.2.8;C:\MentorGraphics\EEVX.2.8\SDD_HOME\standard;]
+[2023.07.18 09:48:31] [0000m.00s.453ms] [1] Local iCDB working dir [C:\WDIR\EEVX.2.8\iCDB] on file system [NTFS]
+[2023.07.18 09:48:32] [0000m.00s.539ms] [2] Diagnostic: Checking snapshot [1:DxD] integrity
+[2023.07.18 09:48:32] [0000m.00s.539ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 09:48:32] [0000m.00s.539ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.540ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.07.18 09:48:32] [0000m.00s.540ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.07.18 09:48:32] [0000m.00s.540ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.07.18 09:48:32] [0000m.00s.540ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.07.18 09:48:32] [0000m.00s.540ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.07.18 09:48:32] [0000m.00s.540ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.07.18 09:48:32] [0000m.00s.540ms] [1] Diagnostic: Warning: {[TextDxD] [6] } --> UID does not exist
+[2023.07.18 09:48:32] [0000m.00s.540ms] [1] Diagnostic: Warning: {[TextDxD] [5] } --> UID does not exist
+[2023.07.18 09:48:32] [0000m.00s.540ms] [1] Diagnostic: Warning: {[TextDxD] [4] } --> UID does not exist
+[2023.07.18 09:48:32] [0000m.00s.540ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 09:48:32] [0000m.00s.540ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.07.18 09:48:32] [0000m.00s.541ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 09:48:32] [0000m.00s.541ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 09:48:32] [0000m.00s.541ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 09:48:32] [0000m.00s.542ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 09:48:32] [0000m.00s.542ms] [2] Diagnostic: Block: main
+[2023.07.18 09:48:32] [0000m.00s.542ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 09:48:32] [0000m.00s.543ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 09:48:32] [0000m.00s.543ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 09:48:32] [0000m.00s.544ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 09:48:32] [0000m.00s.544ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.546ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 09:48:32] [0000m.00s.546ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.07.18 09:48:32] [0000m.00s.547ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.07.18 09:48:32] [0000m.00s.547ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.07.18 09:48:32] [0000m.00s.548ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 09:48:32] [0000m.00s.552ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 09:48:32] [0000m.00s.553ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 09:48:32] [0000m.00s.553ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 09:48:32] [0000m.00s.554ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 09:48:32] [0000m.00s.554ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 09:48:32] [0000m.00s.554ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 09:48:32] [0000m.00s.554ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 09:48:32] [0000m.00s.555ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 09:48:32] [0000m.00s.556ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 09:48:32] [0000m.00s.556ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 09:48:32] [0000m.00s.556ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 09:48:32] [0000m.00s.556ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 09:48:32] [0000m.00s.556ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 09:48:32] [0000m.00s.556ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 09:48:32] [0000m.00s.556ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 09:48:32] [0000m.00s.556ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 09:48:32] [0000m.00s.556ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.557ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 09:48:32] [0000m.00s.557ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 09:48:32] [0000m.00s.558ms] [1] Diagnostic: Snapshot [1:DxD] integrity check FAILED
+[2023.07.18 09:48:32] [0000m.00s.568ms] [2] Diagnostic: Checking snapshot [2:__ise_DxD] integrity
+[2023.07.18 09:48:32] [0000m.00s.568ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 09:48:32] [0000m.00s.568ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.568ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 09:48:32] [0000m.00s.568ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 09:48:32] [0000m.00s.568ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 09:48:32] [0000m.00s.568ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 09:48:32] [0000m.00s.568ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 09:48:32] [0000m.00s.568ms] [2] Diagnostic: Snapshot [2:__ise_DxD] integrity check PASSED in [141us]
+[2023.07.18 09:48:32] [0000m.00s.598ms] [2] Diagnostic: Checking snapshot [3:mch_v1_layout_temp] integrity
+[2023.07.18 09:48:32] [0000m.00s.598ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 09:48:32] [0000m.00s.598ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.598ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.07.18 09:48:32] [0000m.00s.598ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.07.18 09:48:32] [0000m.00s.598ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.07.18 09:48:32] [0000m.00s.598ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.07.18 09:48:32] [0000m.00s.598ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.07.18 09:48:32] [0000m.00s.598ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.07.18 09:48:32] [0000m.00s.598ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 09:48:32] [0000m.00s.598ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.07.18 09:48:32] [0000m.00s.599ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 09:48:32] [0000m.00s.599ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 09:48:32] [0000m.00s.599ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 09:48:32] [0000m.00s.600ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 09:48:32] [0000m.00s.600ms] [2] Diagnostic: Block: main
+[2023.07.18 09:48:32] [0000m.00s.600ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 09:48:32] [0000m.00s.600ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 09:48:32] [0000m.00s.600ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 09:48:32] [0000m.00s.601ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 09:48:32] [0000m.00s.601ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.602ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 09:48:32] [0000m.00s.602ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 09:48:32] [0000m.00s.604ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 09:48:32] [0000m.00s.605ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 09:48:32] [0000m.00s.605ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 09:48:32] [0000m.00s.606ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 09:48:32] [0000m.00s.606ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 09:48:32] [0000m.00s.607ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 09:48:32] [0000m.00s.607ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 09:48:32] [0000m.00s.607ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 09:48:32] [0000m.00s.608ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.609ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 09:48:32] [0000m.00s.609ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 09:48:32] [0000m.00s.609ms] [1] Diagnostic: Snapshot [3:mch_v1_layout_temp] integrity check FAILED
+[2023.07.18 09:48:32] [0000m.00s.642ms] [2] Diagnostic: Checking snapshot [4:mch_v1] integrity
+[2023.07.18 09:48:32] [0000m.00s.642ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 09:48:32] [0000m.00s.642ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.643ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.07.18 09:48:32] [0000m.00s.643ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.07.18 09:48:32] [0000m.00s.643ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.07.18 09:48:32] [0000m.00s.643ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.07.18 09:48:32] [0000m.00s.643ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.07.18 09:48:32] [0000m.00s.643ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.07.18 09:48:32] [0000m.00s.643ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 09:48:32] [0000m.00s.643ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.07.18 09:48:32] [0000m.00s.643ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 09:48:32] [0000m.00s.643ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 09:48:32] [0000m.00s.643ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 09:48:32] [0000m.00s.644ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 09:48:32] [0000m.00s.644ms] [2] Diagnostic: Block: main
+[2023.07.18 09:48:32] [0000m.00s.644ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 09:48:32] [0000m.00s.644ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 09:48:32] [0000m.00s.644ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 09:48:32] [0000m.00s.645ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 09:48:32] [0000m.00s.645ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.646ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 09:48:32] [0000m.00s.646ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 09:48:32] [0000m.00s.648ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 09:48:32] [0000m.00s.650ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 09:48:32] [0000m.00s.650ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 09:48:32] [0000m.00s.651ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 09:48:32] [0000m.00s.651ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 09:48:32] [0000m.00s.651ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 09:48:32] [0000m.00s.651ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 09:48:32] [0000m.00s.652ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.653ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 09:48:32] [0000m.00s.654ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 09:48:32] [0000m.00s.654ms] [1] Diagnostic: Snapshot [4:mch_v1] integrity check FAILED
+[2023.07.18 09:48:32] [0000m.00s.713ms] [2] Diagnostic: Checking snapshot [5:mch_v1_RefSync] integrity
+[2023.07.18 09:48:32] [0000m.00s.713ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 09:48:32] [0000m.00s.713ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.714ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.07.18 09:48:32] [0000m.00s.714ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.07.18 09:48:32] [0000m.00s.714ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.07.18 09:48:32] [0000m.00s.714ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.07.18 09:48:32] [0000m.00s.714ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.07.18 09:48:32] [0000m.00s.714ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.07.18 09:48:32] [0000m.00s.714ms] [1] Diagnostic: Warning: {[TextDxD] [6] } --> UID does not exist
+[2023.07.18 09:48:32] [0000m.00s.714ms] [1] Diagnostic: Warning: {[TextDxD] [5] } --> UID does not exist
+[2023.07.18 09:48:32] [0000m.00s.714ms] [1] Diagnostic: Warning: {[TextDxD] [4] } --> UID does not exist
+[2023.07.18 09:48:32] [0000m.00s.714ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 09:48:32] [0000m.00s.714ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.07.18 09:48:32] [0000m.00s.715ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 09:48:32] [0000m.00s.715ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 09:48:32] [0000m.00s.715ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 09:48:32] [0000m.00s.716ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 09:48:32] [0000m.00s.716ms] [2] Diagnostic: Block: main
+[2023.07.18 09:48:32] [0000m.00s.716ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 09:48:32] [0000m.00s.716ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 09:48:32] [0000m.00s.716ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 09:48:32] [0000m.00s.717ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 09:48:32] [0000m.00s.717ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.718ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 09:48:32] [0000m.00s.718ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.07.18 09:48:32] [0000m.00s.719ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.07.18 09:48:32] [0000m.00s.720ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.07.18 09:48:32] [0000m.00s.720ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 09:48:32] [0000m.00s.722ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 09:48:32] [0000m.00s.723ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 09:48:32] [0000m.00s.723ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 09:48:32] [0000m.00s.724ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 09:48:32] [0000m.00s.724ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 09:48:32] [0000m.00s.724ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 09:48:32] [0000m.00s.724ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 09:48:32] [0000m.00s.725ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.726ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 09:48:32] [0000m.00s.727ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 09:48:32] [0000m.00s.727ms] [1] Diagnostic: Snapshot [5:mch_v1_RefSync] integrity check FAILED
+[2023.07.18 09:48:32] [0000m.00s.794ms] [2] Diagnostic: Checking snapshot [6:mch_v1_LDDTemp] integrity
+[2023.07.18 09:48:32] [0000m.00s.794ms] [2] Diagnostic: SnapshotCheck: CDBImplBlock
+[2023.07.18 09:48:32] [0000m.00s.794ms] [2] Diagnostic: SnapshotCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.794ms] [2] Diagnostic: SnapshotCheck: DxDCompView (cached)
+[2023.07.18 09:48:32] [0000m.00s.794ms] [2] Diagnostic: DxDCheck: LineDxD
+[2023.07.18 09:48:32] [0000m.00s.794ms] [2] Diagnostic: DxDCheck: CircleDxD
+[2023.07.18 09:48:32] [0000m.00s.794ms] [2] Diagnostic: DxDCheck: ArcDxD
+[2023.07.18 09:48:32] [0000m.00s.794ms] [2] Diagnostic: DxDCheck: RectDxD
+[2023.07.18 09:48:32] [0000m.00s.794ms] [2] Diagnostic: DxDCheck: TextDxD
+[2023.07.18 09:48:32] [0000m.00s.794ms] [1] Diagnostic: Warning: {[TextDxD] [6] } --> UID does not exist
+[2023.07.18 09:48:32] [0000m.00s.794ms] [1] Diagnostic: Warning: {[TextDxD] [5] } --> UID does not exist
+[2023.07.18 09:48:32] [0000m.00s.794ms] [1] Diagnostic: Warning: {[TextDxD] [4] } --> UID does not exist
+[2023.07.18 09:48:32] [0000m.00s.794ms] [2] Diagnostic: SnapshotCheck: CDBImplGroup
+[2023.07.18 09:48:32] [0000m.00s.794ms] [1] Diagnostic: Warning: group claims owner but it does not exist in ICDB
+[2023.07.18 09:48:32] [0000m.00s.795ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (regular)
+[2023.07.18 09:48:32] [0000m.00s.795ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (regular)
+[2023.07.18 09:48:32] [0000m.00s.795ms] [2] Diagnostic: SnapshotCheck: CDBImplPin (cached)
+[2023.07.18 09:48:32] [0000m.00s.796ms] [2] Diagnostic: SnapshotCheck: AttributesUtility (cached)
+[2023.07.18 09:48:32] [0000m.00s.796ms] [2] Diagnostic: Block: main
+[2023.07.18 09:48:32] [0000m.00s.796ms] [2] Diagnostic: BlockCheck: CDBImplNet
+[2023.07.18 09:48:32] [0000m.00s.796ms] [2] Diagnostic: BlockCheck: CDBImplBus
+[2023.07.18 09:48:32] [0000m.00s.796ms] [2] Diagnostic: BlockCheck: CDBImplPin
+[2023.07.18 09:48:32] [0000m.00s.797ms] [2] Diagnostic: BlockCheck: CDBImplPort
+[2023.07.18 09:48:32] [0000m.00s.797ms] [2] Diagnostic: BlockCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.799ms] [2] Diagnostic: BlockCheck: AttributesUtility
+[2023.07.18 09:48:32] [0000m.00s.799ms] [2] Diagnostic: BlockCheck: CDBImplBlockViewDxD
+[2023.07.18 09:48:32] [0000m.00s.800ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplNetDxD
+[2023.07.18 09:48:32] [0000m.00s.800ms] [2] Diagnostic: BlockViewDxDCheck: CDBImplRipperDxD
+[2023.07.18 09:48:32] [0000m.00s.800ms] [2] Diagnostic: CesConfigCheck: CesConstraint
+[2023.07.18 09:48:32] [0000m.00s.802ms] [2] Diagnostic: CesConfigCheck: CesPin
+[2023.07.18 09:48:32] [0000m.00s.803ms] [2] Diagnostic: CesConfigCheck: CesFromTo
+[2023.07.18 09:48:32] [0000m.00s.803ms] [2] Diagnostic: CesConfigCheck: CesPhysicalNet
+[2023.07.18 09:48:32] [0000m.00s.804ms] [2] Diagnostic: CesConfigCheck: CesPinPair
+[2023.07.18 09:48:32] [0000m.00s.804ms] [2] Diagnostic: CesConfigCheck: CesElectricalNet
+[2023.07.18 09:48:32] [0000m.00s.805ms] [2] Diagnostic: CesConfigCheck: CesDiffPair
+[2023.07.18 09:48:32] [0000m.00s.805ms] [2] Diagnostic: CesConfigCheck: CesComponent
+[2023.07.18 09:48:32] [0000m.00s.805ms] [2] Diagnostic: CesConfigCheck: CesPartPin
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesPartPinPair
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesPart
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesDesign
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesLayerClearRule
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesSchemeClearRule
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesViaAssign
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesLayerRule
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesSchemeNetClassRule
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesScheme
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesLayer
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesNetClass
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesClearRule
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesConstraintClass
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesViaSpan
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesGenClear
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesPartTech
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesConstVar
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesC2CClearRule
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesPkgTypeClearRule
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesP2PClearRule
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesParRuleSection
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesParRuleDef
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesNoiseRule
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesGenObj
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesGenCompObj
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesGenObjType
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesVia
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesZAxisLayerRule
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: CesConfigCheck: CesZAxisClearRule
+[2023.07.18 09:48:32] [0000m.00s.806ms] [2] Diagnostic: ConfigCheck: CDBImplComp
+[2023.07.18 09:48:32] [0000m.00s.807ms] [2] Diagnostic: ConfigCheck: CDBImplNet
+[2023.07.18 09:48:32] [0000m.00s.807ms] [2] Diagnostic: ConfigCheck: CDBImplPin
+[2023.07.18 09:48:32] [0000m.00s.808ms] [1] Diagnostic: Snapshot [6:mch_v1_LDDTemp] integrity check FAILED
+[2023.07.18 09:48:32] [0000m.00s.819ms] [0] Diagnostic: FINISH
+[2023.07.18 09:48:32] [0000m.00s.819ms] [0] .

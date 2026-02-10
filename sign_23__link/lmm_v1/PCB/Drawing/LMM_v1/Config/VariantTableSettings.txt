@@ -1,0 +1,35 @@
+.FILETYPE VARIANT_TABLE_SETTINGS
+.VERSION "WG2004"
+.CREATOR "Mentor Graphics Corporation"
+.DATE "Tuesday September 06 11:44:03 2022"
+
+! This file contains settings for the most recent Place Variant Table
+
+.DesignUnit           mm
+
+.Tables
+ ..Table
+  ...Design           "Board1"
+  ...Sheet            "Sheet_2"
+  ...Layer            "DXF_Layer 1"
+  ...Variants          "DNP_10G" 
+  ...Location         50.000000, 50.000000
+  ...Header           "Unplaced component"
+
+.Settings
+ ..FontName            "GOST Type BU"
+ ..FontSize            2.500000
+ ..PenWidth            0.100000
+ ..LineSpacing         0.500000
+ ..LineSeparatorH      1
+ ..LineSeparatorV      1
+ ..ColumnAlignment     Left
+ ..SortColumn          Reference
+ ..DoNotPopulateText   ""
+ ..EliminateEmptyRows  1
+
+.LastScheme
+ ..SchemeName          ""
+ ..SchemeLocation      
+
+.UserSchemes

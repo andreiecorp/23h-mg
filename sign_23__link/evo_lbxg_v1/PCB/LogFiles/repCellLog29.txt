@@ -1,0 +1,22 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+
+
+Job Directory:  Z:\a.kondratenko\xped-lbxg-v1\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog29.txt
+
+Thu May  4 14:47:07 2023
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------    Thu May  4 14:47:07 2023  ---------------
+
+

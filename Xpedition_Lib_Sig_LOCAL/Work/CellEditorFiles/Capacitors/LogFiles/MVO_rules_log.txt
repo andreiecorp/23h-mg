@@ -1,0 +1,6 @@
+
+Can not open Multiple Via Rules file. File doesn't exist:
+       'L:\Work\CellEditorFiles\Capacitors\Config\MultiViaRules.txt'
+
+Can not open Multiple Via Rules file. File doesn't exist:
+       'L:\Work\CellEditorFiles\Capacitors\Layout\MVO_Rules.txt'

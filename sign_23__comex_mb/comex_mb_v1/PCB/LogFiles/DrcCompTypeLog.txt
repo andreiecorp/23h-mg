@@ -1,0 +1,33 @@
+
+DRC PROXIMITY COMPONENT TYPE CHECKS
+===================================
+
+Side               = TOP
+Component1CellName = Amphenol_U77-A461M-2081_with_4xUE76-A20-3000T
+Component2CellName = CKSwitches_HDT0001
+Component1RefDes   = XS2
+Component2RefDes   = SB1
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Other (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Other" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0.254mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0.254mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Amphenol_U77-A461M-2081_with_4xUE76-A20-3000T
+Component2CellName = CKSwitches_HDT0001
+Component1RefDes   = XS2
+Component2RefDes   = SB1
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Other (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Other" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0.254mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0.254mm (DefaultClearance).

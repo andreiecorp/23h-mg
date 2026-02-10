@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                        11:44 AM Wednesday, May 24, 2023
+Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\Work\CellEditorFiles\CellDB\BGA135C80P15X9_1320X820X250.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                        11:44 AM Wednesday, May 24, 2023
+Job Name: U:\git\LBCG\xped-sys-lbcg-v1\PCB\Work\CellEditorFiles\CellDB\BGA135C80P15X9_1320X820X250.pcb
+

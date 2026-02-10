@@ -1,0 +1,41 @@
+========================================================================
+Xpedition Layout - 10.2.8.17862348
+========================================================================
+
+Job Directory:        U:\git\LBCG\xped-lbxg-v1\PCB\
+
+Group Status Report:  U:\git\LBCG\xped-lbxg-v1\PCB\LogFiles\xped-lbxg-v1_GroupStatus_00.txt
+
+Tue Apr 25 10:29:31 2023
+
+========================================================================
+GROUP STATUS
+========================================================================
+
+Name:  xped-lbxg-v1
+State: Placed
+
+Location (mm)
+             X: 32.115
+             Y: 38.735
+
+Rotation (deg):0
+
+
+Placement Settings
+    Facement:      Top
+    Angle (deg):   0
+
+Sub groups and Placement Settings
+    Name                                      Facement   Angle (deg)   
+
+
+Components
+    Total components in group ............. 207
+    Total components in all sub groups .... 0
+
+Max height of group (mm) .................. 13.1
+
+Routing Objects in Group
+    Total traces .......................... 0
+    Total vias ............................ 0

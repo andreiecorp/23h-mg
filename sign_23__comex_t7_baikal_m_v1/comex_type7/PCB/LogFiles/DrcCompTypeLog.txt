@@ -1,0 +1,498 @@
+
+DRC PROXIMITY COMPONENT TYPE CHECKS
+===================================
+
+Side               = TOP
+Component1CellName = Tyco_2309411-1
+Component2CellName = CAPC2013X95N
+Component1RefDes   = XS3
+Component2RefDes   = C450
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Tyco_2309411-1
+Component2CellName = CAPC2013X95N
+Component1RefDes   = XS3
+Component2RefDes   = C450
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = 60R32MH_8VIA
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = X2
+Component2RefDes   = R75
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = 60R32MH_8VIA
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = X2
+Component2RefDes   = R75
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Tyco_2309411-1
+Component2CellName = CAPC2013X95N
+Component1RefDes   = XS3
+Component2RefDes   = C451
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 180.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Tyco_2309411-1
+Component2CellName = CAPC2013X95N
+Component1RefDes   = XS3
+Component2RefDes   = C451
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 180.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Tyco_2309411-1
+Component2CellName = 60R32MH_8VIA
+Component1RefDes   = XS3
+Component2RefDes   = X4
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Tyco_2309411-1
+Component2CellName = Test_Pin_r0.5
+Component1RefDes   = XS3
+Component2RefDes   = P35
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Discrete - Other (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Discrete - Other" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Tyco_2309411-1
+Component2CellName = Tyco_2309407-1
+Component1RefDes   = XS3
+Component2RefDes   = XS2
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Tyco_2309411-1
+Component2CellName = Tyco_2309407-1
+Component1RefDes   = XS3
+Component2RefDes   = XS2
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = CLOSED-0,2
+Component2CellName = C0402_own_round
+Component1RefDes   = P47
+Component2RefDes   = C88
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 90.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = XS1
+Component2RefDes   = R162
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 0.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = XS1
+Component2RefDes   = R162
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 0.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XS1
+Component2RefDes   = C462
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XS1
+Component2RefDes   = C462
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Test_Pin_r0.5
+Component2CellName = RC0402_own_round
+Component1RefDes   = P8
+Component2RefDes   = R133
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 90.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Test_Pin_r0.5
+Component2CellName = RC0402_own_round
+Component1RefDes   = P9
+Component2RefDes   = R133
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 90.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = XS1
+Component2RefDes   = R163
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 180.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = XS1
+Component2RefDes   = R163
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 180.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XS1
+Component2RefDes   = C463
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XS1
+Component2RefDes   = C463
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Test_Pin_r0.5
+Component2CellName = RC0402_own_round
+Component1RefDes   = P8
+Component2RefDes   = R134
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 90.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XS1
+Component2RefDes   = C464
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XS1
+Component2RefDes   = C464
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = C0603_own_nominal
+Component1RefDes   = XS1
+Component2RefDes   = C145
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 270.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = C0603_own_nominal
+Component1RefDes   = XS1
+Component2RefDes   = C145
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 270.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Test_Pin_r0.5
+Component2CellName = RC0402_own_round
+Component1RefDes   = P9
+Component2RefDes   = R195
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 90.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XS1
+Component2RefDes   = C465
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XS1
+Component2RefDes   = C465
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = XS1
+Component2RefDes   = R21
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 270.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = Tyco_3-1827231-6
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = XS1
+Component2RefDes   = R21
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 270.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = RC0402_own_round
+Component2CellName = Test_Pin_r0.5
+Component1RefDes   = R32
+Component2RefDes   = P9
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = Discrete - Other (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 90.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "Discrete - Other" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = BOTTOM
+Component1CellName = RC0402_own_round
+Component2CellName = Test_Pin_r0.5
+Component1RefDes   = R30
+Component2RefDes   = P9
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = Discrete - Other (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 90.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "Discrete - Other" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).

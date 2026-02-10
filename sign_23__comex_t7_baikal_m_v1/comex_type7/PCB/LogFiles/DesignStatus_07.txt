@@ -1,0 +1,225 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+Job Directory:        C:\WDIR\xped-come-t7-baikal-m-v1\Project\PCB\
+
+Design Status Report: C:\WDIR\xped-come-t7-baikal-m-v1\Project\PCB\LogFiles\DesignStatus_07.txt
+
+Mon Mar 27 18:21:43 2023
+
+=======================================================================
+DESIGN STATUS
+=======================================================================
+Board Size Extents  ............ 125 X 95 (mm)
+Route Border Extents  .......... 124.5 X 94.5 (mm)
+Actual Board Area  ............. 11,861.2834 (mm)
+Actual Route Area  ............. 11,752.9519 (mm)
+
+Placement Areas: Name             Available         Required          Required/Available
+                 Entire Board     23,722.5668 Sq. (mm)12,699.1973 Sq. (mm)53.53 %
+
+Pins  .......................... 5044
+Pins per Route Area  ........... 0.4292 Pins/Sq. (mm)
+
+Layers  ........................ 12
+    Layer 1 is a signal layer
+        Trace Widths  .......... 0.1, 0.15, 0.2, 0.25, 0.254, 0.3
+    Layer 2 is a Positive Plane Layer with nets
+        GND
+        Trace Widths  .......... None.
+    Layer 3 is a signal layer
+        Trace Widths  .......... 0.1, 0.11, 0.15
+    Layer 4 is a Positive Plane Layer with nets
+        GND
+        Trace Widths  .......... None.
+    Layer 5 is a signal layer
+        Trace Widths  .......... 0.1, 0.11, 0.15
+    Layer 6 is a Positive Plane Layer with nets
+        (Shield Area)
+        P_0V95
+        Trace Widths  .......... None.
+    Layer 7 is a Positive Plane Layer with nets
+        (Shield Area)
+        P_0V95_USB2
+        P_0V95_XG1
+        P_0V95_SATA
+        P_0V95_USB3TX
+        P_0V95_USB3VP
+        Trace Widths  .......... None.
+    Layer 8 is a signal layer
+        Trace Widths  .......... 0.1, 0.11, 0.15
+    Layer 9 is a Positive Plane Layer with nets
+        GND
+        P_2V5
+        V_0V6_VREF
+        Trace Widths  .......... None.
+    Layer 10 is a signal layer
+        Trace Widths  .......... 0.1, 0.11, 0.15
+    Layer 11 is a Positive Plane Layer with nets
+        GND
+        Trace Widths  .......... None.
+    Layer 12 is a signal layer
+        Trace Widths  .......... 0.1, 0.15, 0.25, 0.3, 0.45
+
+Nets  .......................... 784
+Connections  ................... 3786
+Open Connections  .............. 729
+Differential Pairs  ............ 102
+Differential Pair Names:   $19N301   $19N302
+                           $19N303   $19N304
+                           $19N1571   $19N1572
+                           $19N1573   $19N1574
+                           $25N581   $25N611
+                           $25N699   $25N700
+                           $36N5738   $36N5740
+                           $36N5914   $36N5915
+                           DDR0_CK0   DDR0_CK0#
+                           DDR0_CK1   DDR0_CK1#
+                           DDR0_CK2   DDR0_CK2#
+                           DDR0_CK3   DDR0_CK3#
+                           DDR0_DQS0   DDR0_DQS0#
+                           DDR0_DQS1   DDR0_DQS1#
+                           DDR0_DQS2   DDR0_DQS2#
+                           DDR0_DQS3   DDR0_DQS3#
+                           DDR0_DQS4   DDR0_DQS4#
+                           DDR0_DQS5   DDR0_DQS5#
+                           DDR0_DQS6   DDR0_DQS6#
+                           DDR0_DQS7   DDR0_DQS7#
+                           DDR0_DQS8   DDR0_DQS8#
+                           EC_USB_DM   EC_USB_DP
+                           GBE0_MDI0_N   GBE0_MDI0_P
+                           GBE0_MDI1_N   GBE0_MDI1_P
+                           GBE0_MDI2_N   GBE0_MDI2_P
+                           GBE0_MDI3_N   GBE0_MDI3_P
+                           PCIE_CK_REF_N   PCIE_CK_REF_P
+                           PCIE0_REFCLK_N   PCIE0_REFCLK_P
+                           PCIE1_REFCLK_N   PCIE1_REFCLK_P
+                           PCIe4_0_C_TXN0   PCIe4_0_C_TXP0
+                           PCIe4_0_C_TXN1   PCIe4_0_C_TXP1
+                           PCIe4_0_C_TXN2   PCIe4_0_C_TXP2
+                           PCIe4_0_C_TXN3   PCIe4_0_C_TXP3
+                           PCIe4_1_C_TXN0   PCIe4_1_C_TXP0
+                           PCIe4_1_C_TXN1   PCIe4_1_C_TXP1
+                           PCIe4_1_C_TXN2   PCIe4_1_C_TXP2
+                           PCIe4_1_C_TXN3   PCIe4_1_C_TXP3
+                           PCIe8_C_TXN0   PCIe8_C_TXP0
+                           PCIe8_C_TXN1   PCIe8_C_TXP1
+                           PCIe8_C_TXN2   PCIe8_C_TXP2
+                           PCIe8_C_TXN3   PCIe8_C_TXP3
+                           PCIe8_C_TXN4   PCIe8_C_TXP4
+                           PCIe8_C_TXN5   PCIe8_C_TXP5
+                           PCIe8_C_TXN6   PCIe8_C_TXP6
+                           PCIe8_C_TXN7   PCIe8_C_TXP7
+                           PCIE8_REFCLK_N   PCIE8_REFCLK_P
+                           PER0_N   PER0_P
+                           PER1_N   PER1_P
+                           PER2_N   PER2_P
+                           PER3_N   PER3_P
+                           PER4_N   PER4_P
+                           PER5_N   PER5_P
+                           PER6_N   PER6_P
+                           PER7_N   PER7_P
+                           PER8_N   PER8_P
+                           PER9_N   PER9_P
+                           PER10_N   PER10_P
+                           PER11_N   PER11_P
+                           PER12_N   PER12_P
+                           PER13_N   PER13_P
+                           PER14_N   PER14_P
+                           PER15_N   PER15_P
+                           PET0_N   PET0_P
+                           PET1_N   PET1_P
+                           PET2_N   PET2_P
+                           PET3_N   PET3_P
+                           PET4_N   PET4_P
+                           PET5_N   PET5_P
+                           PET6_N   PET6_P
+                           PET7_N   PET7_P
+                           PET8_N   PET8_P
+                           PET9_N   PET9_P
+                           PET10_N   PET10_P
+                           PET11_N   PET11_P
+                           PET12_N   PET12_P
+                           PET13_N   PET13_P
+                           PET14_N   PET14_P
+                           PET15_N   PET15_P
+                           SATA_REFCLK_N   SATA_REFCLK_P
+                           SATA0_RX_N   SATA0_RX_P
+                           SATA0_TX_N   SATA0_TX_P
+                           SATA1_RX_N   SATA1_RX_P
+                           SATA1_TX_N   SATA1_TX_P
+                           USB0_C_SSTX_N   USB0_C_SSTX_P
+                           USB0_DM   USB0_DP
+                           USB0_REFCLK_N   USB0_REFCLK_P
+                           USB0_SSRX_N   USB0_SSRX_P
+                           USB0_SSTX_N   USB0_SSTX_P
+                           USB1_C_SSTX_N   USB1_C_SSTX_P
+                           USB1_DM   USB1_DP
+                           USB1_REFCLK_N   USB1_REFCLK_P
+                           USB1_SSRX_N   USB1_SSRX_P
+                           USB1_SSTX_N   USB1_SSTX_P
+                           USB2_DM   USB2_DP
+                           USB3_DM   USB3_DP
+                           XG0_REFCLKN   XG0_REFCLKP
+                           XG1_REFCLKN   XG1_REFCLKP
+                           XI_G100   XO_G100
+                           10G_KR_RX0_N   10G_KR_RX0_P
+                           10G_KR_RX1_N   10G_KR_RX1_P
+                           10G_KR_TX0_N   10G_KR_TX0_P
+                           10G_KR_TX1_N   10G_KR_TX1_P
+                           
+Percent Routed  ................ 80.74 %
+
+Netline Length  ................ 6,900.2986 (mm)
+Netline Manhattan Length  ...... 8,593.5603 (mm)
+Total Trace Length  ............ 28,935.6527 (mm)
+
+Trace Widths Used (mm)  ........ 0.1, 0.11, 0.15, 0.2, 0.25, 0.254, 0.3, 0.45
+Vias  .......................... 3467
+Via Span  Name                   Quantity
+   1-12   4R2VIA                 19
+          5R2_5VIA               4
+          6R3VIA                 9
+          4_5R2VIA               3435
+
+Teardrops....................... 0
+    Pad Teardrops............... 0
+    Trace Teardrops............. 0
+    Custom Teardrops............ 0
+Tracedrops...................... 0
+
+Virtual Pins.................... 0
+Guide Pins ..................... 0
+
+Parts Placed  .................. 1044
+    Parts Mounted on Top  ...... 300
+        SMD  ................... 291
+        Through  ............... 9
+        Test Points  ........... 0
+        Mechanical  ............ 0
+    Parts Mounted on Bottom  ... 744
+        SMD  ................... 743
+        Through  ............... 1
+        Test Points  ........... 0
+        Mechanical  ............ 0
+    Embedded Components ........ 0
+        Capacitors ............. 0
+        Resistors .............. 0
+    RF Shapes .................. 0
+
+    Edge Connector Parts  ...... 0
+
+Parts not Placed  .............. 0
+
+Nested Cells  .................. 0
+
+Jumpers  ....................... 0
+
+Through Holes  ................. 3540
+    Holes per Board Area  ...... 0.2984 Holes/Sq. (mm)
+Mounting Holes  ................ 13
+
+Wirebonds
+    Bond Fingers ............... 0
+    Bond Wires ................. 0

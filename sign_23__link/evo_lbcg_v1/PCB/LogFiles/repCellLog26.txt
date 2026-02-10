@@ -1,0 +1,51 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+RELOAD CELLS
+
+Job Directory:  U:\git\LBCG\xped-lbcg-v1\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog26.txt
+
+Wed May 10 12:39:33 2023
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RELOAD CELLS  Wed May 10 12:39:33 2023  ---------------
+
+
+
+
+---------------    Wed May 10 12:39:33 2023  ---------------
+
+
+
+
+---------------  REPLACE CELL  Wed May 10 12:40:04 2023  ---------------
+
+
+DD4                             BGA135C80P15X9_1320X820X250       BGA135C80P15X9_1320X820X250_no_fiducials
+
+
+---------------    Wed May 10 12:40:04 2023  ---------------
+
+
+
+
+---------------  REPLACE CELL  Wed May 10 12:40:34 2023  ---------------
+
+
+DD1                             BGA135C80P15X9_1320X820X250       BGA135C80P15X9_1320X820X250_no_fiducials
+DD2                             BGA135C80P15X9_1320X820X250       BGA135C80P15X9_1320X820X250_no_fiducials
+DD3                             BGA135C80P15X9_1320X820X250       BGA135C80P15X9_1320X820X250_no_fiducials
+
+
+---------------    Wed May 10 12:40:34 2023  ---------------
+
+

@@ -1,0 +1,22 @@
+; Version : LOCAL
+; Job     : C:\WDIR\MCH23\PRJ\PCB\MCH_v.1.pcb
+; User    : VTRM-1:vparubin
+; Date    : Thu Aug 03 16:26:31 2023
+; Format  : 3.3 / Absolute / MM / Leading
+; Contents: Thru / Mill / Non-Plated
+M48
+METRIC,TZ
+FMAT,2
+ICI,OFF
+T12C1.6000
+%
+M71
+G90
+G93X0Y0
+T12
+G00X68700Y163500
+M15
+G01Y154500
+M17
+T00
+M30

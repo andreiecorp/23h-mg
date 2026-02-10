@@ -1,0 +1,26 @@
+; Version : LOCAL
+; Job     : C:\Work_project\KA_MOD_X\pads-ka-modx-4pe2sg-v2-1\PCB\pads-ka-modx-4pe2sg-v2-1.pcb
+; User    : VTRM-6:pmaerovskaya
+; Date    : Wed May 31 14:22:16 2023
+; Format  : 3.3 / Absolute / MM / Leading
+; Contents: Thru / Drill / Non-Plated
+M48
+METRIC,TZ
+FMAT,2
+ICI,OFF
+T14C1.5500
+T15C3.2500
+%
+M71
+G90
+G93X0Y0
+T14
+X48260Y96950
+X44400
+X27600
+X23740
+T15
+X68715Y108180
+X57285
+T00
+M30

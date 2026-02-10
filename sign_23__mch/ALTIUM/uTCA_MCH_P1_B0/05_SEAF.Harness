@@ -1,0 +1,12 @@
+diff=_P,_N
+E_DATA=CLK,CTRL,D0,D1,D2,D3
+E_IO=INT#,RST#
+HALF={1:diff},{0:diff}
+I2C=SCL,SDA
+I2C_INT#=SDA,SCL,INT#
+QUAD={0:diff},{1:diff},{2:diff},{3:diff}
+RGMII={RX:E_DATA},{TX:E_DATA}
+S__TX_R={TX:diff},{RX:diff}
+TX_RX_HALF={TX:HALF},{RX:HALF}
+TX_RX_QUAD={TX:QUAD},{RX:QUAD}
+USART=TX,RX

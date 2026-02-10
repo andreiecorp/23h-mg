@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                        05:16 PM Friday, August 11, 2023
+       Job Name: C:\Work_project\LMM\Exp_ver_LMM\LMM_v1_exp\PCB\LMM_v1.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                        05:33 PM Friday, August 11, 2023
+       Job Name: C:\Work_project\LMM\Exp_ver_LMM\LMM_v1_exp\PCB\LMM_v1.pcb
+

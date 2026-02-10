@@ -1,0 +1,360 @@
+[2023.08.02 13:12:26] [0000m.00s.008ms] [0] WELCOME
+[2023.08.02 13:12:26] [0000m.00s.009ms] [1] iCDB Server ver.2.208, 5rMF46BATRyLeSytL5vq7A, build:17676445 created 2020-12-09 20:38:56, sources stamp:5rMF46BATRyLeSytL5vq7A
+[2023.08.02 13:12:26] [0000m.00s.009ms] [1] Copyright Siemens 2020\r\n\r\nTHIS WORK CONTAINS TRADE SECRET AND CONFIDENTIAL\r\nINFORMATION WHICH ARE THE PROPERTY OF MENTOR\r\nGRAPHICS CORPORATION OR ITS LICENSORS AND IS\r\nSUBJECT TO LICENSE TERMS.
+[2023.08.02 13:12:26] [0000m.00s.009ms] [1] Base flow version [VX.2.8]
+[2023.08.02 13:12:26] [0000m.00s.009ms] [1] Install Id [2255194], Flow Id [X-ENTP VX.2.8], Full Flow Name [Xpedition Enterprise X-ENTP VX.2.8], Exact Access Date [2020/10/01]
+[2023.08.02 13:12:26] [0000m.00s.009ms] [1] UPDATE Install Info, Install Id [2286898], UPDATE Name [Xpedition Enterprise X-ENTP VX.2.8 - Update 2]
+[2023.08.02 13:12:26] [0000m.00s.013ms] [1] Machine [VTRM-6]  IP [10.210.26.88,127.0.0.1,192.168.56.1]  User [pmaerovskaya]  PID [18384]
+[2023.08.02 13:12:26] [0000m.00s.013ms] [1] Operating system [Microsoft Windows 10 Business Edition, 64-bit (build 19045)]
+[2023.08.02 13:12:26] [0000m.00s.013ms] [1] Current working dir [C:\Work_project\COMex__Carrier_Board\comex_mb_v1]
+[2023.08.02 13:12:26] [0000m.00s.013ms] [1] PATH [C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\lib;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\jre\default\bin;C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win32\lib;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\EEVX.2.8\MGC_HOME.ixw\lib;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;C:\Program Files (x86)\HP\IdrsOCR_15.3.1129.0\;C:\Users\pmayarkovskaya\AppData\Local\Microsoft\WindowsApps;C:\Users\pmayarkovskaya\AppData\Local\Programs\Git\cmd]
+[2023.08.02 13:12:26] [0000m.00s.013ms] [1] SDD_HOME [C:\MentorGraphics\EEVX.2.8\SDD_HOME] on file system [NTFS]
+[2023.08.02 13:12:26] [0000m.00s.013ms] [1] SDD_PLATFORM [win64]
+[2023.08.02 13:12:26] [0000m.00s.013ms] [1] WDIR [C:\WDIR\EEVX.2.8;C:\MentorGraphics\EEVX.2.8\SDD_HOME\standard;]
+[2023.08.02 13:12:26] [0000m.00s.013ms] [1] Local iCDB working dir [C:\WDIR\EEVX.2.8\iCDB] on file system [NTFS]
+[2023.08.02 13:12:26] [0000m.00s.013ms] [2] S: Loading config files
+[2023.08.02 13:12:26] [0000m.00s.015ms] [1] Config file [C:\Work_project\COMex__Carrier_Board\comex_mb_v1\database\cdbsvr\Server.cfg] not found
+[2023.08.02 13:12:26] [0000m.00s.017ms] [3] S: Config loaded
+[2023.08.02 13:12:26] [0000m.00s.020ms] [0] S: Project path [C:\Work_project\COMex__Carrier_Board\comex_mb_v1\database] on file system [NTFS]
+[2023.08.02 13:12:26] [0000m.00s.020ms] [0] S: Project local path [W:\COMex__Carrier_Board\comex_mb_v1\database] on file system [NTFS]
+[2023.08.02 13:12:26] [0000m.00s.020ms] [0] S: Project file (.prj) path [C:\Work_project\COMex__Carrier_Board\comex_mb_v1\comex_mb_v1.prj] on file system [NTFS]
+[2023.08.02 13:12:26] [0000m.00s.020ms] [0] S: Project file (.prj) local path [W:\COMex__Carrier_Board\comex_mb_v1\comex_mb_v1.prj] on file system [NTFS]
+[2023.08.02 13:12:26] [0000m.00s.021ms] [1] S: WARNING: Database auto-repair support DISABLED
+[2023.08.02 13:12:26] [0000m.00s.021ms] [0] S: Single-user mode (auto)
+[2023.08.02 13:12:26] [0000m.00s.021ms] [0] S: Event polling mode autodetection
+[2023.08.02 13:12:26] [0000m.00s.021ms] [0] S: Started up automatically by iCDB Client: VTRM-6:pmaerovskaya:9372
+[2023.08.02 13:12:26] [0000m.00s.021ms] [0] S: Auto close mode
+[2023.08.02 13:12:26] [0000m.00s.021ms] [0] S: Database ID [4df6-2ee2-1ee9-615f-a0c2-ac40-1c2a-c460-de76-0554-0cac-69e8]
+[2023.08.02 13:12:26] [0000m.00s.021ms] [0] PathTranslator: BEGIN dumping
+[2023.08.02 13:12:26] [0000m.00s.021ms] [0] PathTranslator: Local -> global path prefix list
+[2023.08.02 13:12:26] [0000m.00s.021ms] [0] PathTranslator: [Z:\] -> [\\10.210.25.244\files$\]
+[2023.08.02 13:12:26] [0000m.00s.021ms] [0] PathTranslator: [L:\] -> [C:\Work]
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] PathTranslator: [W:\] -> [C:\Work_project]
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] PathTranslator: Global -> local path prefix list
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] PathTranslator: [\\10.210.25.244\files$\] -> [Z:\]
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] PathTranslator: [C:\Work_project] -> [W:\]
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] PathTranslator: [C:\Work] -> [L:\]
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] PathTranslator: END dumping
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] S: START
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] S: Server startup lock file created
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] S: Listening for client connections on port [10001]
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] S: Server network ID [VTRM-6:10.210.26.88,192.168.56.1,VTRM-6,VTRM-6.signaltek.lan:10001]
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] S: Server GUID [9baf-8d9d-9109-7d87-a0c2-ac40-1c2a-c460-92a9-0554-0cac-69e8]
+[2023.08.02 13:12:26] [0000m.00s.022ms] [0] S: Project GUID [4df6-2ee2-1ee9-615f-a0c2-ac40-1c2a-c460-de76-0554-0cac-69e8]
+[2023.08.02 13:12:26] [0000m.00s.023ms] [0] S: Wrote data to server address file
+[2023.08.02 13:12:26] [0000m.00s.023ms] [0] S: Server startup lock file removed
+[2023.08.02 13:12:26] [0000m.00s.023ms] [1] ProjectBackupManager: Setting project file (.prj) path: [W:\COMex__Carrier_Board\comex_mb_v1\comex_mb_v1.prj]
+[2023.08.02 13:12:26] [0000m.00s.052ms] [0] S: Plugins loaded: [PIM] [ENetGen70] 
+[2023.08.02 13:12:26] [0000m.00s.052ms] [1] ServerToolkit: INFO: Plugin not found in SDD_ICDB_BIN [C:\MentorGraphics\EEVX.2.8\SDD_HOME\iCDB\win64\bin]
+[2023.08.02 13:12:26] [0000m.00s.052ms] [1] ServerToolkit: INFO: Plugin not found in SDD_COMMON_BIN [C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin]
+[2023.08.02 13:12:26] [0000m.00s.053ms] [1] ServerToolkit: INFO: Plugin not found in PATH
+[2023.08.02 13:12:26] [0000m.00s.053ms] [1] ServerToolkit: INFO: Plugin not found in CWD
+[2023.08.02 13:12:26] [0000m.00s.053ms] [1] ServerToolkit: INFO: returning just plugin exe name!
+[2023.08.02 13:12:26] [0000m.00s.053ms] [0] S: Local disc access time: 30 us
+[2023.08.02 13:12:26] [0000m.00s.053ms] [0] S: File server access time: 26 us
+[2023.08.02 13:12:26] [0000m.00s.053ms] [0] Single file [W:\COMex__Carrier_Board\comex_mb_v1\database\icdb.dat] size [1852544 (1.8 MB)]
+[2023.08.02 13:12:26] [0000m.00s.053ms] [1] Single file [W:\COMex__Carrier_Board\comex_mb_v1\database\icdb.dat] opened in read-write mode
+[2023.08.02 13:12:26] [0000m.00s.053ms] [0] SingleFile: [0000-0000-0000-0000] SFI header version check [1009] [1009]
+[2023.08.02 13:12:26] [0000m.00s.053ms] [0] Database GUARD OK: [1852544]
+[2023.08.02 13:12:26] [0000m.00s.054ms] [0] SingleFile: [0000-0000-0000-0000] SFI header version check [1009] [1009]
+[2023.08.02 13:12:26] [0000m.00s.054ms] [0] Database GUARD OK: [1852544]
+[2023.08.02 13:12:26] [0000m.00s.054ms] [0] SingleFile: [0000-0000-0000-0000] SFI header version check [1009] [1009]
+[2023.08.02 13:12:26] [0000m.00s.054ms] [0] Database GUARD OK: [1852544]
+[2023.08.02 13:12:26] [0000m.00s.054ms] [0] SingleFile: [0000-0000-0000-0000] SFI header version check [1009] [1009]
+[2023.08.02 13:12:26] [0000m.00s.054ms] [0] Database GUARD OK: [1852544]
+[2023.08.02 13:12:26] [0000m.00s.054ms] [0] SingleFile: [0000-0000-0000-0000] SFI header version check [1009] [1009]
+[2023.08.02 13:12:26] [0000m.00s.054ms] [0] Database GUARD OK: [1852544]
+[2023.08.02 13:12:26] [0000m.00s.054ms] [0] SingleFile: [ea56-5e88-9965-73e0] SFI version check [1009] [1009]
+[2023.08.02 13:12:26] [0000m.00s.059ms] [0] SingleFile: [ea56-5e88-9965-73e0] Database SFI header has been read in [4ms 871us]
+[2023.08.02 13:12:26] [0000m.00s.062ms] [0] iCDB Server PI: Server & plugin session [651]
+[2023.08.02 13:12:26] [0000m.00s.062ms] [0] iCDB Server PI: Opening database [W:\COMex__Carrier_Board\comex_mb_v1\database]
+[2023.08.02 13:12:26] [0000m.00s.062ms] [0] iCDB Server PI: Database [W:\COMex__Carrier_Board\comex_mb_v1\database] opened
+[2023.08.02 13:12:26] [0000m.00s.073ms] [0] iCDB Database: Checking existence of constraint definitions
+[2023.08.02 13:12:26] [0000m.00s.073ms] [0] iCDB Database: Checking constraint definitions version
+[2023.08.02 13:12:26] [0000m.00s.099ms] [1] iCDB Database: Constraint definitions version [ce_ee.cns=7.10.75;user.cns=9c39-2f92-4bb2-355a-0dae-8c46-dae8-c460-5f89-0554-0cac-69e8] up to date
+[2023.08.02 13:12:26] [0000m.00s.118ms] [0] iCDB Server PI: Initializing plugins
+[2023.08.02 13:12:26] [0000m.00s.118ms] [0] iCDB Server PI: Plugins initialized
+[2023.08.02 13:12:26] [0000m.00s.119ms] [0] S: iCDB database loaded
+[2023.08.02 13:12:26] [0000m.00s.119ms] [0] S: Starting threads
+[2023.08.02 13:12:26] [0000m.00s.119ms] [0] BT: Listening for broadcast messages on port [10000]
+[2023.08.02 13:12:26] [0000m.00s.120ms] [1] CMT: There are no clients - waiting [10 seconds]
+[2023.08.02 13:12:26] [0000m.00s.120ms] [0] IT: Session [652] for host [VTRM-6] user [pmaerovskaya] client type[0] clsvrPluginID[0] with process ID [9372] created
+[2023.08.02 13:12:26] [0000m.00s.120ms] [1] SCL: WARNING: Could not find client [652] stat data
+[2023.08.02 13:12:26] [0000m.00s.122ms] [0] MWT: WindowProc: WM_NCCREATE
+[2023.08.02 13:12:26] [0000m.00s.139ms] [1] SC[652]: Registered sub-client [DxD] with ID [1] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.234ms] [1] CMT: There are [1] clients now: 652
+[2023.08.02 13:12:26] [0000m.00s.235ms] [1] SC[652]: Registered sub-client [TransactionRollbackSubClient] with ID [2] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.238ms] [1] SC[652]: Registered sub-client [SymbolEditor] with ID [3] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.241ms] [1] SC[652]: Registered sub-client [SelectionHolder] with ID [4] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.263ms] [1] SC[652]: Registered sub-client [EEVM_EEVM_836874496] with ID [5] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.264ms] [1] SC[652]: UnRegistered sub-client [EEVM_EEVM_836874496] with ID [5] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.265ms] [1] SC[652]: Registered sub-client [EEVM_EEVM_836874496] with ID [6] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.291ms] [1] SC[652]: UnRegistered sub-client [EEVM_EEVM_836874496] with ID [6] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.293ms] [1] SC[652]: Registered sub-client [EEVM_EEVM_836876336] with ID [7] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.294ms] [1] SC[652]: UnRegistered sub-client [EEVM_EEVM_836876336] with ID [7] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.295ms] [1] SC[652]: Registered sub-client [EEVM_EEVM_836876336] with ID [8] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.323ms] [1] SC[652]: UnRegistered sub-client [EEVM_EEVM_836876336] with ID [8] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.349ms] [1] SC[652]: Registered sub-client [Core::DesignListener-812611552-0] with ID [9] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.351ms] [1] SC[652]: Registered sub-client [BlockCacheDxD:812612272] with ID [10] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.352ms] [1] SC[652]: Registered sub-client [Core::NetFlatData-16127] with ID [11] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.356ms] [1] SC[652]: Registered sub-client [SystemDesignDll] with ID [12] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.358ms] [1] SC[652]: UnRegistered sub-client [SystemDesignDll] with ID [12] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:26] [0000m.00s.359ms] [1] SC[652]: Registered sub-client [SystemDesignDll] with ID [13] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:28] [0000m.01s.782ms] [1] SC[652]: Registered sub-client [DesignSearcher2] with ID [14] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:28] [0000m.01s.798ms] [1] SC[652]: Registered sub-client [HdlProject] with ID [15] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:28] [0000m.01s.801ms] [1] SC[652]: Registered sub-client [Navigator] with ID [16] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:28] [0000m.01s.810ms] [1] SC[652]: Registered sub-client [OutputWindow] with ID [17] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:28] [0000m.01s.812ms] [1] SC[652]: Registered sub-client [PlaceDevice] with ID [18] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:28] [0000m.01s.841ms] [1] PrjBackupMgr: Successfully created Project Backup [W:\COMex__Carrier_Board\comex_mb_v1\ProjectBackup\backups\2023-08-02 13.12.26 - auto.zip] with GUID [d550-3086-58d3-d6a5-a0c2-ac40-1c2a-c460-55f7-0554-0cac-69e8]
+[2023.08.02 13:12:28] [0000m.01s.841ms] [0] PrjBackupMgr: Removing excessive backup:  BackupGUID[d4ae-5e0d-315c-dd46-e250-ac44-350a-c460-1869-0554-0cac-69e8] CreationTime[Wednesday, August 02, 2023 07:26:38] Type[Autosave] Creator[iCDB Server (2023-08-02 10.26.38-9504)] ApplicationName[iCDB Server (2023-08-02 10.26.38-9504)] UserName[pmaerovskaya] MachineName[VTRM-6] Description[Autosave] FullFlowName[Xpedition Enterprise X-ENTP VX.2.8; Xpedition Enterprise X-ENTP VX.2.8 - Update 2] FlowId[EEVX.2.8] GBSInstallId[2255194; 2286898] GBSBuildId[17676445] IcdbVersion[3900] ReferenceLogFilePath[] BackupFilePath[W:\COMex__Carrier_Board\comex_mb_v1\ProjectBackup\backups\2023-08-02 10.26.38 - auto.zip] BackupFileSize[43996600] Persistent[FALSE]
+[2023.08.02 13:12:28] [0000m.01s.845ms] [0] PrjBackupMgr: Project Backup file [W:\COMex__Carrier_Board\comex_mb_v1\ProjectBackup\backups\2023-08-02 10.26.38 - auto.zip] with GUID [d4ae-5e0d-315c-dd46-e250-ac44-350a-c460-1869-0554-0cac-69e8] removed
+[2023.08.02 13:12:28] [0000m.01s.845ms] [0] PrjBackupEngine: Successfully created backup:  BackupGUID[d550-3086-58d3-d6a5-a0c2-ac40-1c2a-c460-55f7-0554-0cac-69e8] CreationTime[Wednesday, August 02, 2023 10:12:26] Type[Autosave] Creator[iCDB Server (2023-08-02 13.12.26-18384)] ApplicationName[iCDB Server (2023-08-02 13.12.26-18384)] UserName[pmaerovskaya] MachineName[VTRM-6] Description[Autosave] FullFlowName[Xpedition Enterprise X-ENTP VX.2.8; Xpedition Enterprise X-ENTP VX.2.8 - Update 2] FlowId[EEVX.2.8] GBSInstallId[2255194; 2286898] GBSBuildId[17676445] IcdbVersion[3900] ReferenceLogFilePath[] BackupFilePath[W:\COMex__Carrier_Board\comex_mb_v1\ProjectBackup\backups\2023-08-02 13.12.26 - auto.zip] BackupFileSize[44043890] Persistent[FALSE]
+[2023.08.02 13:12:28] [0000m.01s.946ms] [1] SC[652]: Registered sub-client [FFSearch_RBHost] with ID [19] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:28] [0000m.01s.950ms] [1] SC[652]: Registered sub-client [LocalSymbolsDataProvider] with ID [20] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.515ms] [1] SC[652]: Registered sub-client [FFSSelListener] with ID [21] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.518ms] [1] SC[652]: Registered sub-client [SAE] with ID [22] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.520ms] [1] SC[652]: Registered sub-client [CCZAddin] with ID [23] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.522ms] [1] SC[652]: Registered sub-client [DxThumbnails] with ID [24] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.523ms] [1] SC[652]: Registered sub-client [MyParts] with ID [25] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.530ms] [1] SC[652]: Registered sub-client [PinsList] with ID [26] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.594ms] [1] SC[652]: Registered sub-client [toolboxes] with ID [27] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.622ms] [1] SC[652]: Registered sub-client [IBDInstanceDialog] with ID [28] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.624ms] [1] SC[652]: Registered sub-client [ProjectIntegrationIcdbCacheDxD:862323072] with ID [29] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.659ms] [1] SC[652]: Registered sub-client [SheetConnectorsCacheDxD:1690971149] with ID [30] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.676ms] [1] SC[652]: Registered sub-client [NetsNamesCollectorDxD:1690971149] with ID [31] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.687ms] [1] SC[652]: Registered sub-client [PartReplaceUtils] with ID [32] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.689ms] [1] SC[652]: Registered sub-client [PartReplaceUtilsSelectionListener] with ID [33] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.696ms] [1] SC[652]: Registered sub-client [xprob] with ID [34] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.763ms] [1] SC[652]: Registered sub-client [StartServerClient1368] with ID [35] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.02s.763ms] [1] SC[652]: UnRegistered sub-client [StartServerClient1368] with ID [35] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.03s.182ms] [1] SC[652]: Registered sub-client [ObjectHolder_364731600] with ID [36] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.03s.184ms] [1] SC[652]: Registered sub-client [BlockCacheDxD:917872688] with ID [37] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.03s.185ms] [1] SC[652]: Registered sub-client [GlobalNetAliasUpdater_853787392] with ID [38] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.03s.187ms] [1] SC[652]: Registered sub-client [IcdbNetProcessorSubClientDxD:865989408] with ID [39] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.03s.205ms] [1] SC[652]: Registered sub-client [SharedBlockDataProvider] with ID [40] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.03s.205ms] [1] SC[652]: UnRegistered sub-client [SharedBlockDataProvider] with ID [40] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.03s.207ms] [1] SC[652]: Registered sub-client [SharedBlockDataProvider] with ID [41] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.03s.207ms] [1] SC[652]: UnRegistered sub-client [SharedBlockDataProvider] with ID [41] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:12:29] [0000m.03s.454ms] [1] SC[652]: Registered sub-client [DxDbSearch] with ID [42] for session ID [652] host [VTRM-6] user [pmaerovskaya] process ID [9372]
+[2023.08.02 13:14:43] [0002m.17s.131ms] [0] DFAMT: File server access time: 34 us
+[2023.08.02 13:27:27] [0015m.01s.437ms] [1] PrjBackupMgr: Successfully created Project Backup [W:\COMex__Carrier_Board\comex_mb_v1\ProjectBackup\backups\2023-08-02 13.27.26 - auto.zip] with GUID [ce3e-04cb-2c18-06c9-e8f2-ac44-9f2a-c460-55f7-0554-0cac-69e8]
+[2023.08.02 13:27:27] [0015m.01s.437ms] [0] PrjBackupMgr: Removing excessive backup:  BackupGUID[d60b-d826-62e9-29fd-c9a0-ac42-aa0a-c460-9c7a-0554-0cac-69e8] CreationTime[Wednesday, August 02, 2023 07:49:48] Type[Autosave] Creator[iCDB Server (2023-08-02 10.49.48-21484)] ApplicationName[iCDB Server (2023-08-02 10.49.48-21484)] UserName[pmaerovskaya] MachineName[VTRM-6] Description[Autosave] FullFlowName[Xpedition Enterprise X-ENTP VX.2.8; Xpedition Enterprise X-ENTP VX.2.8 - Update 2] FlowId[EEVX.2.8] GBSInstallId[2255194; 2286898] GBSBuildId[17676445] IcdbVersion[3900] ReferenceLogFilePath[] BackupFilePath[W:\COMex__Carrier_Board\comex_mb_v1\ProjectBackup\backups\2023-08-02 10.49.48 - auto.zip] BackupFileSize[44002331] Persistent[FALSE]
+[2023.08.02 13:27:27] [0015m.01s.440ms] [0] PrjBackupMgr: Project Backup file [W:\COMex__Carrier_Board\comex_mb_v1\ProjectBackup\backups\2023-08-02 10.49.48 - auto.zip] with GUID [d60b-d826-62e9-29fd-c9a0-ac42-aa0a-c460-9c7a-0554-0cac-69e8] removed
+[2023.08.02 13:27:27] [0015m.01s.440ms] [0] PrjBackupEngine: Successfully created backup:  BackupGUID[ce3e-04cb-2c18-06c9-e8f2-ac44-9f2a-c460-55f7-0554-0cac-69e8] CreationTime[Wednesday, August 02, 2023 10:27:26] Type[Autosave] Creator[iCDB Server (2023-08-02 13.12.26-18384)] ApplicationName[iCDB Server (2023-08-02 13.12.26-18384)] UserName[pmaerovskaya] MachineName[VTRM-6] Description[Autosave] FullFlowName[Xpedition Enterprise X-ENTP VX.2.8; Xpedition Enterprise X-ENTP VX.2.8 - Update 2] FlowId[EEVX.2.8] GBSInstallId[2255194; 2286898] GBSBuildId[17676445] IcdbVersion[3900] ReferenceLogFilePath[] BackupFilePath[W:\COMex__Carrier_Board\comex_mb_v1\ProjectBackup\backups\2023-08-02 13.27.26 - auto.zip] BackupFileSize[44052982] Persistent[FALSE]
+[2023.08.02 13:56:56] [0044m.30s.088ms] [0] MWT: PBT_APMSTANDBY || PBT_APMSUSPEND
+[2023.08.02 13:56:56] [0044m.30s.088ms] [0] MWT: Requesting emergency server stop: System goes to SLEEP
+[2023.08.02 13:56:56] [0044m.30s.088ms] [0] Removing server address file.
+[2023.08.02 13:56:56] [0044m.30s.189ms] [0] S: Closing server
+[2023.08.02 13:56:56] [0044m.30s.189ms] [4] SMCL: Distributing notify to registered [General] iCDB Server Manager clients [NotifyServerStatus @ Version[1] # Id[Sender GUID[9baf-8d9d-9109-7d87-a0c2-ac40-1c2a-c460-92a9-0554-0cac-69e8] Command number[67744]] # Proxy[EMPTY] # RequestId[Sender GUID[0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000] Command number[0]] # ReplyPort[10001] # Status [Closing]]
+[2023.08.02 13:56:56] [0044m.30s.189ms] [3] IT: FREE
+[2023.08.02 13:56:56] [0044m.30s.189ms] [4] IT: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.189ms] [4] IT: Empty client connection popped from the waiting queue
+[2023.08.02 13:56:56] [0044m.30s.189ms] [2] IT: STOP
+[2023.08.02 13:56:56] [0044m.30s.189ms] [3] ET: Suspend request
+[2023.08.02 13:56:56] [0044m.30s.189ms] [2] ET: SUSPENDED
+[2023.08.02 13:56:56] [0044m.30s.189ms] [3] ET: Suspend request finished
+[2023.08.02 13:56:56] [0044m.30s.189ms] [2] SCL: Removing all clients
+[2023.08.02 13:56:56] [0044m.30s.189ms] [3] SC[652]: FREE
+[2023.08.02 13:56:56] [0044m.30s.189ms] [4] SMCL: Distributing notify to registered [ClientList] iCDB Server Manager clients [NotifyServerClientRemove @ Version[1] # Id[Sender GUID[9baf-8d9d-9109-7d87-a0c2-ac40-1c2a-c460-92a9-0554-0cac-69e8] Command number[67745]] # Proxy[EMPTY] # RequestId[Sender GUID[0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000] Command number[0]] # ReplyPort[10001] # Client [Address[VTRM-6] User[pmaerovskaya] PID[9372] Session[652] Status[Active] Dead elapsed time sec[0] Version[2.208] Sub-clients[ ( Sub-client[Name[DxD] Id[1]], Sub-client[Name[TransactionRollbackSubClient] Id[2]], Sub-client[Name[SymbolEditor] Id[3]], Sub-client[Name[SelectionHolder] Id[4]], Sub-client[Name[Core::DesignListener-812611552-0] Id[9]], Sub-client[Name[BlockCacheDxD:812612272] Id[10]], Sub-client[Name[Core::NetFlatData-16127] Id[11]], Sub-client[Name[SystemDesignDll] Id[13]], Sub-client[Name[DesignSearcher2] Id[14]], Sub-client[Name[HdlProject] Id[15]], Sub-client[Name[Navigator] Id[16]], Sub-client[Name[OutputWindow] Id[17]], Sub-client[Name[PlaceDevice] Id[18]], Sub-client[Name[FFSearch_RBHost] Id[19]], Sub-client[Name[LocalSymbolsDataProvider] Id[20]], Sub-client[Name[FFSSelListener] Id[21]], Sub-client[Name[SAE] Id[22]], Sub-client[Name[CCZAddin] Id[23]], Sub-client[Name[DxThumbnails] Id[24]], Sub-client[Name[MyParts] Id[25]], Sub-client[Name[PinsList] Id[26]], Sub-client[Name[toolboxes] Id[27]], Sub-client[Name[IBDInstanceDialog] Id[28]], Sub-client[Name[ProjectIntegrationIcdbCacheDxD:862323072] Id[29]], Sub-client[Name[SheetConnectorsCacheDxD:1690971149] Id[30]], Sub-client[Name[NetsNamesCollectorDxD:1690971149] Id[31]], Sub-client[Name[PartReplaceUtils] Id[32]], Sub-client[Name[PartReplaceUtilsSelectionListener] Id[33]], Sub-client[Name[xprob] Id[34]], Sub-client[Name[ObjectHolder_364731600] Id[36]], Sub-client[Name[BlockCacheDxD:917872688] Id[37]], Sub-client[Name[GlobalNetAliasUpdater_853787392] Id[38]], Sub-client[Name[IcdbNetProcessorSubClientDxD:865989408] Id[39]], Sub-client[Name[DxDbSearch] Id[42]])]]]
+[2023.08.02 13:56:56] [0044m.30s.189ms] [3] CRT[652]: FREE
+[2023.08.02 13:56:56] [0044m.30s.189ms] [4] CRT[652]: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.206ms] [5] SC[652]: Received command: Server # ClientCommandID[67659] # SubClientID[1] @ PIMCommand # CDBCommand.Size[35]
+[2023.08.02 13:56:56] [0044m.30s.206ms] [2] CRT[652]: STOP
+[2023.08.02 13:56:56] [0044m.30s.206ms] [3] CST[652]: FREE
+[2023.08.02 13:56:56] [0044m.30s.206ms] [4] CST[652]: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.206ms] [2] CST[652]: STOP
+[2023.08.02 13:56:56] [0044m.30s.206ms] [1] SC[652]: WARNING: Session is still active while destroying
+[2023.08.02 13:56:56] [0044m.30s.206ms] [2] SC[652]: Disconnecting from peer
+[2023.08.02 13:56:56] [0044m.30s.206ms] [6] iCDB Server PI: ReleaseOpenSnapshotRefCount [1]: 0
+[2023.08.02 13:56:56] [0044m.30s.206ms] [3] iCDB Server PI: No one is using snapshot [1] - removing from cache
+[2023.08.02 13:56:56] [0044m.30s.207ms] [6] iCDB Storage Server: Checking existence of file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbblks\2000000010000050.blk\rbcatl.v]
+[2023.08.02 13:56:56] [0044m.30s.207ms] [6] iCDB Storage Server: File [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbblks\2000000010000050.blk\rbcatl.v] doesn't exist
+[2023.08.02 13:56:56] [0044m.30s.207ms] [6] iCDB Storage Server: Checking existence of file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbblks\9720000010000050.blk\rbcatl.v]
+[2023.08.02 13:56:56] [0044m.30s.207ms] [6] iCDB Storage Server: File [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbblks\9720000010000050.blk\rbcatl.v] doesn't exist
+[2023.08.02 13:56:56] [0044m.30s.215ms] [6] iCDB Storage Server: Checking existence of file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\uids]
+[2023.08.02 13:56:56] [0044m.30s.215ms] [6] iCDB Storage Server: File [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\uids] exists
+[2023.08.02 13:56:56] [0044m.30s.215ms] [4] iCDB SnapshotMap: Snapshot [1] removed
+[2023.08.02 13:56:56] [0044m.30s.215ms] [6] iCDB Storage Server: Unloading directory [W:\COMex__Carrier_Board\comex_mb_v1\database\s1]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbblks\2000000010000050.blk\blk_obj_state]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbblks\2000000010000050.blk\blkatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbblks\2000000010000050.blk\dxdatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbblks\9720000010000050.blk\blk_obj_state]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbblks\9720000010000050.blk\blkatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbblks\9720000010000050.blk\dxdatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcatlg\catlgatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcatlg\grpatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcatlg\grpobj]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcmpcache\cmp_obj_state]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcmpcache\cmpatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcmpcache\dxdatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcmps\cmpatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcnfgs\2000000010000050.blk\ces_obj_state]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcnfgs\2000000010000050.blk\cesatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcnfgs\2000000010000050.blk\cnfg_obj_state]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcnfgs\2000000010000050.blk\cnfgatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcnfgs\2000000010000050.blk\var_obj_state]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcnfgs\2000000010000050.blk\varatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcnfgs\9720000010000050.blk\ces_obj_state]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcnfgs\9720000010000050.blk\cesatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcnfgs\9720000010000050.blk\cnfg_obj_state]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcnfgs\9720000010000050.blk\cnfgatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\cdbcnfgs\9720000010000050.blk\varatl.v]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\dsgn_obj_state]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\oryg]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s1\uids]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [5] iCDB Server PI: Snapshot [1] removed from cache
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Server PI: ReleaseOpenSnapshotRefCount [2]: 0
+[2023.08.02 13:56:56] [0044m.30s.216ms] [3] iCDB Server PI: No one is using snapshot [2] - removing from cache
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Checking existence of file [W:\COMex__Carrier_Board\comex_mb_v1\database\s2\uids]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: File [W:\COMex__Carrier_Board\comex_mb_v1\database\s2\uids] exists
+[2023.08.02 13:56:56] [0044m.30s.216ms] [4] iCDB SnapshotMap: Snapshot [2] removed
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading directory [W:\COMex__Carrier_Board\comex_mb_v1\database\s2]
+[2023.08.02 13:56:56] [0044m.30s.216ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s2\cdbcatlg\catlgatl.v]
+[2023.08.02 13:56:56] [0044m.30s.217ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s2\cdbcatlg\grpatl.v]
+[2023.08.02 13:56:56] [0044m.30s.217ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s2\cdbcatlg\grpobj]
+[2023.08.02 13:56:56] [0044m.30s.217ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s2\cdbcmpcache\cmpatl.v]
+[2023.08.02 13:56:56] [0044m.30s.217ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s2\cdbcmps\cmpatl.v]
+[2023.08.02 13:56:56] [0044m.30s.217ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s2\oryg]
+[2023.08.02 13:56:56] [0044m.30s.217ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s2\params]
+[2023.08.02 13:56:56] [0044m.30s.217ms] [6] iCDB Storage Server: Unloading file [W:\COMex__Carrier_Board\comex_mb_v1\database\s2\uids]
+[2023.08.02 13:56:56] [0044m.30s.217ms] [5] iCDB Server PI: Snapshot [2] removed from cache
+[2023.08.02 13:56:56] [0044m.30s.217ms] [3] ET: Discarding pending commands
+[2023.08.02 13:56:56] [0044m.30s.217ms] [3] ET: Resume request
+[2023.08.02 13:56:56] [0044m.30s.217ms] [3] ET: Resume request finished
+[2023.08.02 13:56:56] [0044m.30s.217ms] [2] ET: RESUMED
+[2023.08.02 13:56:56] [0044m.30s.217ms] [2] ET: WARNING: Discarding client [652] command: Server # ClientCommandID[67659] # SubClientID[1] @ PIMCommand # CDBCommand.Size[35]
+[2023.08.02 13:56:56] [0044m.30s.221ms] [2] PrjBackupEngine: STOP
+[2023.08.02 13:56:56] [0044m.30s.221ms] [3] PrjBackupEngine: FREE
+[2023.08.02 13:56:56] [0044m.30s.221ms] [4] PrjBackupEngine: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.221ms] [3] ET: FREE
+[2023.08.02 13:56:56] [0044m.30s.221ms] [4] ET: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.221ms] [2] ET: STOP
+[2023.08.02 13:56:56] [0044m.30s.221ms] [2] SCL: Stopping all send threads
+[2023.08.02 13:56:56] [0044m.30s.221ms] [3] CMT: FREE
+[2023.08.02 13:56:56] [0044m.30s.221ms] [4] CMT: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.285ms] [2] CMT: STOP
+[2023.08.02 13:56:56] [0044m.30s.285ms] [3] DMT: FREE
+[2023.08.02 13:56:56] [0044m.30s.285ms] [4] DMT: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.285ms] [2] DMT: STOP
+[2023.08.02 13:56:56] [0044m.30s.285ms] [3] DFAMT: FREE
+[2023.08.02 13:56:56] [0044m.30s.285ms] [4] DFAMT: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.300ms] [2] DFAMT: Filer project path [W:\COMex__Carrier_Board\comex_mb_v1\database] access monitoring ended
+[2023.08.02 13:56:56] [0044m.30s.300ms] [2] DFAMT: STOP
+[2023.08.02 13:56:56] [0044m.30s.300ms] [4] DFAMT: FINISHED
+[2023.08.02 13:56:56] [0044m.30s.300ms] [3] DiagSystemMemoryMonitorThread: FREE
+[2023.08.02 13:56:56] [0044m.30s.300ms] [4] DiagSystemMemoryMonitorThread: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.316ms] [2] DiagSystemMemoryMonitorThread: System memory usage monitoring ended
+[2023.08.02 13:56:56] [0044m.30s.316ms] [2] DiagSystemMemoryMonitorThread: STOP
+[2023.08.02 13:56:56] [0044m.30s.316ms] [4] DiagSystemMemoryMonitorThread: FINISHED
+[2023.08.02 13:56:56] [0044m.30s.316ms] [4] DMT: FINISHED
+[2023.08.02 13:56:56] [0044m.30s.316ms] [2] SCL: Removing all clients
+[2023.08.02 13:56:56] [0044m.30s.316ms] [2] iCDB Server PI: Unloading observers
+[2023.08.02 13:56:56] [0044m.30s.316ms] [2] iCDB Server PI: Observers unloaded
+[2023.08.02 13:56:56] [0044m.30s.316ms] [0] iCDB Server PI: Closing plugins
+[2023.08.02 13:56:56] [0044m.30s.316ms] [2] iCDB Server PI: Closing PIM plugin
+[2023.08.02 13:56:56] [0044m.30s.316ms] [5] iCDB PIM Wrapper: FREE
+[2023.08.02 13:56:56] [0044m.30s.316ms] [2] iCDB Server PI: Closing ENetGen plugin
+[2023.08.02 13:56:56] [0044m.30s.316ms] [5] iCDB ENetGen Wrapper: FREE
+[2023.08.02 13:56:56] [0044m.30s.316ms] [0] iCDB Server PI: Plugins closed
+[2023.08.02 13:56:56] [0044m.30s.316ms] [0] iCDB Server PI: Unloading database
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] DCM: CDBCesDefConstraintManager::LoadVersionInfo(force[0] cumulativesaveVersion[0000000000000000] transporter[0000000000000000]) -- isModified[0] upgradeFlag[0]
+[2023.08.02 13:56:56] [0044m.30s.316ms] [6] iCDB Storage Server: Saving all modified files
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] SingleFile: [ea56-5e88-9965-73e0] RTS: switched to: [1]
+[2023.08.02 13:56:56] [0044m.30s.316ms] [0] iCDB Server PI: Saving storage
+[2023.08.02 13:56:56] [0044m.30s.316ms] [6] iCDB Storage Server: Saving all modified files
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] SingleFile: [ea56-5e88-9965-73e0] RTS: switched to: [1]
+[2023.08.02 13:56:56] [0044m.30s.316ms] [0] iCDB Server PI: Closing database
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] Holes::writing holes [10] prev [0] from [2506876] 
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] Holes::write <391660,445483>
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] Holes::write <471020,507883>
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] Holes::write <548844,572203>
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] Holes::write <572460,613419>
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] Holes::write <621612,665963>
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] Holes::write <689644,712043>
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] Holes::write <1852924,1853051>
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] Holes::write <1853628,2201787>
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] Holes::write <2238652,2289467>
+[2023.08.02 13:56:56] [0044m.30s.316ms] [7] Holes::write <2297404,2302587>
+[2023.08.02 13:56:56] [0044m.30s.318ms] [7] Holes have been successfully saved 10 CRC [4142647660]
+[2023.08.02 13:56:56] [0044m.30s.318ms] [1] iCDB Server PI: Stats: Database defragmentation: max[2] avg[1] holes[17%] data[99%]
+[2023.08.02 13:56:56] [0044m.30s.318ms] [1] iCDB Server PI: Stats: Database file size [2506960 (2.4 MB)]
+[2023.08.02 13:56:56] [0044m.30s.318ms] [7] Holes::writing holes [10] prev [10] from [2506956] 
+[2023.08.02 13:56:56] [0044m.30s.318ms] [7] Holes::write <391660,445483>
+[2023.08.02 13:56:56] [0044m.30s.319ms] [7] Holes::write <471020,507883>
+[2023.08.02 13:56:56] [0044m.30s.319ms] [7] Holes::write <548844,572203>
+[2023.08.02 13:56:56] [0044m.30s.319ms] [7] Holes::write <572460,613419>
+[2023.08.02 13:56:56] [0044m.30s.319ms] [7] Holes::write <621612,665963>
+[2023.08.02 13:56:56] [0044m.30s.319ms] [7] Holes::write <689644,712043>
+[2023.08.02 13:56:56] [0044m.30s.319ms] [7] Holes::write <1852924,1853051>
+[2023.08.02 13:56:56] [0044m.30s.319ms] [7] Holes::write <1853628,2201787>
+[2023.08.02 13:56:56] [0044m.30s.319ms] [7] Holes::write <2238652,2289467>
+[2023.08.02 13:56:56] [0044m.30s.319ms] [7] Holes::write <2297404,2302587>
+[2023.08.02 13:56:56] [0044m.30s.320ms] [7] Holes have been successfully saved 10 CRC [4142647660]
+[2023.08.02 13:56:56] [0044m.30s.320ms] [1] iCDB Server PI: WARNING: Database needs defragmentation!
+[2023.08.02 13:56:56] [0044m.30s.320ms] [4] iCDB SnapshotMap: No Snapshot removed: map is empty
+[2023.08.02 13:56:56] [0044m.30s.320ms] [7] DCM: CDBCesDefConstraintManager::LoadVersionInfo(force[0] cumulativesaveVersion[0000000000000000] transporter[0000000000000000]) -- isModified[0] upgradeFlag[0]
+[2023.08.02 13:56:56] [0044m.30s.320ms] [7] DCM: CDBCesDefConstraintManager::UnLoad()
+[2023.08.02 13:56:56] [0044m.30s.321ms] [3] iCDB Storage Server: FREE
+[2023.08.02 13:56:56] [0044m.30s.321ms] [3] iCDB Storage Server Save Thread: FREE
+[2023.08.02 13:56:56] [0044m.30s.321ms] [4] iCDB Storage Server Save Thread: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.321ms] [2] iCDB Storage Server Save Thread: STOP
+[2023.08.02 13:56:56] [0044m.30s.321ms] [3] iCDB Storage Server Backup Thread: FREE
+[2023.08.02 13:56:56] [0044m.30s.321ms] [4] iCDB Storage Server Backup Thread: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.321ms] [2] iCDB Storage Server Backup Thread: STOP
+[2023.08.02 13:56:56] [0044m.30s.322ms] [3] SingleFile: [0000-0000-0000-0000] Modification time updated for file [W:\COMex__Carrier_Board\comex_mb_v1\database\icdb.dat]
+[2023.08.02 13:56:56] [0044m.30s.322ms] [3] SingleFile: [0000-0000-0000-0000] Closing file [W:\COMex__Carrier_Board\comex_mb_v1\database\icdb.dat] restrained
+[2023.08.02 13:56:56] [0044m.30s.322ms] [0] iCDB Server PI: Database closed
+[2023.08.02 13:56:56] [0044m.30s.322ms] [1] iCDB Server PI: Stats: Total iCDB execution time: [611641] ticks
+[2023.08.02 13:56:56] [0044m.30s.322ms] [1] iCDB Server PI: Stats: Total iCDB execution time: [61164] microseconds
+[2023.08.02 13:56:56] [0044m.30s.322ms] [1] iCDB Server PI: Stats: Total iCDB commands count: [73]
+[2023.08.02 13:56:56] [0044m.30s.322ms] [1] iCDB Server PI: Stats: Average iCDB speed:        [1193] commands per second
+[2023.08.02 13:56:56] [0044m.30s.322ms] [1] iCDB Server PI: Stats: Mem[15998976]
+[2023.08.02 13:56:56] [0044m.30s.322ms] [1] iCDB Server PI: Stats: MemPeak[57032704]
+[2023.08.02 13:56:56] [0044m.30s.322ms] [0] Single file [W:\COMex__Carrier_Board\comex_mb_v1\database\icdb.dat] closed with size [2506960 (2.4 MB)]
+[2023.08.02 13:56:56] [0044m.30s.323ms] [2] SDL: Removing all connected iCDB Server Monitor
+[2023.08.02 13:56:56] [0044m.30s.323ms] [2] S: Unloading ENetGen plugin from file [C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin\..\lib\ENetGen70.dll]
+[2023.08.02 13:56:56] [0044m.30s.323ms] [2] S: Unloading PIM plugin from file [C:\MentorGraphics\EEVX.2.8\SDD_HOME\common\win64\bin\..\lib\PIM.dll]
+[2023.08.02 13:56:56] [0044m.30s.324ms] [3] ST: FREE
+[2023.08.02 13:56:56] [0044m.30s.324ms] [4] ST: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.324ms] [2] ST: STOP
+[2023.08.02 13:56:56] [0044m.30s.325ms] [3] MET: FREE
+[2023.08.02 13:56:56] [0044m.30s.325ms] [4] MET: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.325ms] [2] MET: STOP
+[2023.08.02 13:56:56] [0044m.30s.325ms] [3] MCE: FREE
+[2023.08.02 13:56:56] [0044m.30s.325ms] [3] ELMT: FREE
+[2023.08.02 13:56:56] [0044m.30s.325ms] [4] ELMT: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.325ms] [2] ELMT: STOP
+[2023.08.02 13:56:56] [0044m.30s.325ms] [3] EventLogDataFile: EventLog data file [W:\COMex__Carrier_Board\comex_mb_v1\database\cdbsvr\events\events.dat] closed
+[2023.08.02 13:56:56] [0044m.30s.325ms] [3] EventLogIndexFile: EventLog index file [W:\COMex__Carrier_Board\comex_mb_v1\database\cdbsvr\events\events.idx] closed
+[2023.08.02 13:56:56] [0044m.30s.325ms] [4] ELMT: FINISHED
+[2023.08.02 13:56:56] [0044m.30s.325ms] [3] AT: FREE
+[2023.08.02 13:56:56] [0044m.30s.325ms] [4] AT: Waiting for finish
+[2023.08.02 13:56:56] [0044m.30s.427ms] [2] AT: Removing server address file [W:\COMex__Carrier_Board\comex_mb_v1\database\cdbsvr\sAddress.adr]
+[2023.08.02 13:56:56] [0044m.30s.427ms] [0] AT: ERROR: Could not remove server address file [W:\COMex__Carrier_Board\comex_mb_v1\database\cdbsvr\sAddress.adr]
+[2023.08.02 13:56:56] [0044m.30s.427ms] [2] AT: STOP
+[2023.08.02 13:56:56] [0044m.30s.427ms] [3] BT: FREE
+[2023.08.02 13:56:56] [0044m.30s.427ms] [4] BT: Waiting for finish
+[2023.08.02 13:57:01] [0044m.34s.924ms] [5] BT: Received iCDB Server Manager command [NotifyProjectGlobalStatus @ Version[1] # Id[Sender GUID[11c5-89cd-c30b-5607-c4b2-ac42-5b2a-c460-d969-0554-0cac-69e8] Command number[107]] # Proxy[EMPTY] # RequestId[Sender GUID[0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000] Command number[0]] # ReplyPort[0] # ProjectId [GUID[3771-8eb7-f0bb-77dc-ada2-ac40-ea2a-c460-d1f8-0554-0cac-69e8] Address[Host[VTRM-6] Port[10000]] IsLauncher[FALSE] Launcher[GUID[0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000] Address[Host[] Port[0]]] Path[C:\Work_project\MB_server_BM\exp__MB\MB_server_BM_v11234567\database] ReadOnly[FALSE] Server GUID[11c5-89cd-c30b-5607-c4b2-ac42-5b2a-c460-d969-0554-0cac-69e8]] # Status [Shutdown]] from host [VTRM-6:10000]
+[2023.08.02 13:57:01] [0044m.34s.924ms] [4] BT: Sending broadcast on port [10000]: NotifyProjectGlobalStatus @ Version[1] # Id[Sender GUID[9baf-8d9d-9109-7d87-a0c2-ac40-1c2a-c460-92a9-0554-0cac-69e8] Command number[67748]] # Proxy[EMPTY] # RequestId[Sender GUID[0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000] Command number[0]] # ReplyPort[0] # ProjectId [GUID[4df6-2ee2-1ee9-615f-a0c2-ac40-1c2a-c460-de76-0554-0cac-69e8] Address[Host[VTRM-6] Port[10001]] IsLauncher[FALSE] Launcher[GUID[0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000-0000] Address[Host[] Port[0]]] Path[C:\Work_project\COMex__Carrier_Board\comex_mb_v1\database] ReadOnly[FALSE] Server GUID[9baf-8d9d-9109-7d87-a0c2-ac40-1c2a-c460-92a9-0554-0cac-69e8]] # Status [Shutdown]
+[2023.08.02 13:57:01] [0044m.34s.924ms] [2] BT: STOP
+[2023.08.02 13:57:01] [0044m.34s.924ms] [3] MWT: FREE
+[2023.08.02 13:57:01] [0044m.34s.924ms] [4] MWT: Waiting for finish
+[2023.08.02 13:57:01] [0044m.34s.924ms] [0] MWT: Destroy the shutdown block reason.
+[2023.08.02 13:57:01] [0044m.34s.925ms] [0] MWT: STOP
+[2023.08.02 13:57:01] [0044m.34s.925ms] [0] S: STOP
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] S: FREE
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] S: FREE: Server implementation
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] CLSVRM: FREE
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] SDSM: FREE
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] SDL: FREE
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] SCL: FREE
+[2023.08.02 13:57:01] [0044m.34s.925ms] [6] SSM: FREE
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] SMCL: FREE
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] SS: FREE
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] SM: FREE
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] SingleMessageSender: Send thread: FREE
+[2023.08.02 13:57:01] [0044m.34s.925ms] [4] SingleMessageSender: Send thread: Waiting for finish
+[2023.08.02 13:57:01] [0044m.34s.925ms] [2] SingleMessageSender: Send thread: STOP
+[2023.08.02 13:57:01] [0044m.34s.925ms] [4] SingleMessageSender: Send thread: FINISHED
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] SCQ: FREE
+[2023.08.02 13:57:01] [0044m.34s.925ms] [3] MCQ: FREE

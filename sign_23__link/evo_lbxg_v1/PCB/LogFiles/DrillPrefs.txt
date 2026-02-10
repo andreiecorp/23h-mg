@@ -1,0 +1,17 @@
+ ----------------------------
+|      Drill Prefs Log       |
+|          Started           |
+|  Thu May 04 18:02:13 2023  |
+ ----------------------------
+
+ ----------------------------
+|      Drill Prefs Log       |
+|          Finished          |
+|  Thu May 04 18:02:13 2023  |
+ ----------------------------
+
+Error: Expected <1> arguments
+   in keyword <..ALIGNMENT> above line # 37
+
+Error, There were 1 Drill Preference errors detected
+  in file "U:\git\LBCG\xped-lbxg-v1\PCB\Config\Default.dsf"

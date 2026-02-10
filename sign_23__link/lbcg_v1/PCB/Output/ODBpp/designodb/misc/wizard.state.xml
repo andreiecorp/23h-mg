@@ -1,0 +1,37 @@
+<wfState parentWizardPath="C:/MentorGraphics/EEVX.2.8/SDD_HOME/odb4exp/sys/wizards/odb4exp.xmlz">
+    <variables>
+        <variable value="U:/git/xped-sys-lbcg/xped-sys-lbcg-v1/PCB/Output/ODBpp/ODBPPIns_GN" name="pCamFilesPath"/>
+        <variable value="U:/git/xped-sys-lbcg/xped-sys-lbcg-v1/PCB/Output/ODBpp" name="pOutputPath"/>
+        <variable value="U:/git/xped-sys-lbcg/xped-sys-lbcg-v1/PCB/Output/ODBpp/designodb" name="pEDASourcePath"/>
+        <variable value="mentor_boardstation" name="oEDA"/>
+        <variable value="" name="elDPRS"/>
+        <variable value="silent" name="textCurrentMode"/>
+        <variable value="num_diffs 0 net_stat 0" name="textCOMANS"/>
+        <variable value="tar_gzip" name="oCompression"/>
+        <variable value="cam_compare" name="oInvocationMode"/>
+        <variable value="false" name="bIsPrivileged"/>
+        <variable value="0" name="intSTATUS"/>
+        <variable value="false" name="bNetlist"/>
+        <variable value="false" name="bAttrAssignment"/>
+        <variable value="" name="listDBList"/>
+        <variable value="xped-sys-lbcg-v1" name="tStepName"/>
+        <variable value="fatf" name="oASM"/>
+        <variable value="true" name="boolIsDirectMode"/>
+        <variable value="" name="textCurrentDC"/>
+        <variable value="false" name="bIsFile"/>
+        <variable value="" name="pIPCPath"/>
+        <variable value="designodb" name="elJOB"/>
+        <variable value="xped-sys-lbcg-v1" name="elSTEP"/>
+        <variable value="false" name="bIPC"/>
+        <variable value="designodb" name="tDesignName"/>
+    </variables>
+    <stages>
+        <stage skip="false" name="Settings_Preferences">
+            <variables>
+                <variable value="1" name="iNumSteps"/>
+                <variable value="no" name="tGuiLessModeYesNo"/>
+            </variables>
+        </stage>
+    </stages>
+    <executionState running="true" nextCmdIndex="2" nextStageIndex="0" nextStageName="Settings_Preferences" executionMode="silent" nextBlockIndex="9" designCenter=""/>
+</wfState>

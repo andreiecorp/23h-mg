@@ -1,0 +1,16 @@
+Cell Editor Version: 120.0.1729.7471
+
+
+
+Environment Variables:
+----------------------
+VALOR_ENV_FILE = "C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\Valor_NPI\env"
+HOMEDRIVE = "C:"
+HOMEPATH = "\Users\pmayarkovskaya"
+MGC_HOME = "C:\MentorGraphics\PADSProVX.2.8\MGC_HOME.ixw"
+MGC_PCB_LANGUAGE = "English"
+OS = "Windows_NT"
+PATH = "C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\common\win64\lib;C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\common\win64\jre\default\bin;C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\common\win32\lib;C:\MentorGraphics\PADSProVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\PADSProVX.2.8\MGC_HOME.ixw\lib;C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\wg\win64\lib;C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\common\win64\bin;C:\MentorGraphics\PADSProVX.2.8\MGC_HOME.ixw\bin;C:\MentorGraphics\PADSProVX.2.8\MGC_HOME.ixw\lib;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files (x86)\HP\Common\HPDestPlgIn\;C:\Program Files (x86)\HP\IdrsOCR_15.3.1129.0\;C:\Users\pmayarkovskaya\AppData\Local\Microsoft\WindowsApps;C:\Users\pmayarkovskaya\AppData\Local\Programs\Git\cmd;C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\common3D\win64\lib"
+SDD_HOME = "C:\MentorGraphics\PADSProVX.2.8\SDD_HOME"
+TEMP = "C:\Users\PMAYAR~1\AppData\Local\Temp"
+TMP = "C:\Users\PMAYAR~1\AppData\Local\Temp"

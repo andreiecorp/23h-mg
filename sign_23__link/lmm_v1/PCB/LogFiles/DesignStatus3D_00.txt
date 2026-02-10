@@ -1,0 +1,89 @@
+==============================================================================
+PADS Professional Layout - Version 10.2.8.17297471
+==============================================================================
+Job Name:                  C:\Work_project\LMM\LMM_v1.0\PCB\LMM_v1.pcb
+
+3D Design Status Report:   C:\Work_project\LMM\LMM_v1.0\PCB\LogFiles\DesignStatus3D_00.txt
+
+05:26:26 PM Friday, June 30, 2023
+
+==============================================================================
+3D DESIGN STATUS
+==============================================================================
+
+Design Z Extents ......... -2.948 mm to 26.462 mm
+
+Part models found ........ 10
+   Part Number             3D Model
+   1-2199230-6             C:\Work_project\LMM\LMM_v1.0\PCB\Layout\3D\ImportedPartModels\1-2199230-6.stp
+   1271.1000               C:\Work_project\LMM\LMM_v1.0\PCB\Layout\3D\ImportedPartModels\1271.1000.stp
+   1775485-2               C:\Work_project\LMM\LMM_v1.0\PCB\Layout\3D\ImportedPartModels\1775485-2.stp
+   1825027-8               C:\Work_project\LMM\LMM_v1.0\PCB\Layout\3D\ImportedPartModels\1825027-8.stp
+   2-406549-1              C:\Work_project\LMM\LMM_v1.0\PCB\Layout\3D\ImportedPartModels\2-406549-1.stp
+   3-5353652-6             C:\Work_project\LMM\LMM_v1.0\PCB\Layout\3D\ImportedPartModels\3-5353652-6.stp
+   67643-0910              C:\Work_project\LMM\LMM_v1.0\PCB\Layout\3D\ImportedPartModels\676430910.stp
+   75561-1500              C:\Work_project\LMM\LMM_v1.0\PCB\Layout\3D\ImportedPartModels\755611500.stp
+   76153-1002              C:\Work_project\LMM\LMM_v1.0\PCB\Layout\3D\ImportedPartModels\761531002.stp
+   76850-5038              C:\Work_project\LMM\LMM_v1.0\PCB\Layout\3D\ImportedPartModels\768505038.stp
+
+Part models not found .... 58
+   Part Number
+   68000-104HLF
+   BAT54C,215
+   BLM18EG101TN1
+   BLM18PG121SN1
+   BLM18PG221SN1
+   BLM31PG121SN1
+   C0402C100D8GAC
+   C1005X7S0J225M050BC
+   C3510-20SPGB00R
+   CL31A226KOHNNNE
+   CR0402-FX-1001-G
+   CR0402-FX-1053-G
+   CR0402-FX-1200-G
+   CR0402-FX-1910-G
+   CR0402-FX-2000-G
+   CR0402-FX-2002-G
+   CR0402-FX-4222-G
+   CR0402-FX-4422-G
+   CR0402-FX-49R9-G
+   CR0402-FX-5100-G
+   CR0402-FX-6041-G
+   CR0402-FX-6202-G
+   CR0402-JW-000-G
+   CR0402-JW-102-G
+   CR0402-JW-103-G
+   CR0402-JW-330-G
+   CR0402-JW-472-G
+   CR0805-FX-75R0-E
+   DLW21SN900SQ2L
+   DS1013-06S
+   DSX321G-25MHZ
+   DSX321G-8MHZ
+   ESD7L5.0DT5G
+   ESD9M5.0ST5G
+   GR442QR73D102KW01L
+   GRM155R60J105KE19
+   GRM155R60J224KE01
+   GRM155R61H104KE19
+   GRM155R71C103KA01D
+   GRM15XR71C472KA86
+   GRM188R60J106ME47
+   GRM188R61A475ME15
+   GRM21BR70J106KE76L
+   IHLP2020CZER2R2M11
+   KSZ9897STXC
+   LAN7430T/Y9X
+   LTST-C190KGKT
+   MAX3051ESA+T
+   MAX3232ECUE+
+   NCP380HSNAJAAT1G
+   NUP2114UPXV5T1G
+   OVZ331M0JTR-0608
+   RS2102XN
+   SM51625EL
+   SRP4030FA-3R3M
+   ST1S10PHR
+   STM32F439ZGT6
+   TestPin
+

@@ -1,0 +1,2 @@
+GND
+VCC_3V3_STBY

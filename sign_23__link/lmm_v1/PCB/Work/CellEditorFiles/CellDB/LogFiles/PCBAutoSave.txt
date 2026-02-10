@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                        12:32 PM Wednesday, July 05, 2023
+Job Name: C:\Work_project\LMM\LMM_v1.0\PCB\Work\CellEditorFiles\CellDB\QFN50P700X700X100-49AN.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                        12:33 PM Wednesday, July 05, 2023
+Job Name: C:\Work_project\LMM\LMM_v1.0\PCB\Work\CellEditorFiles\CellDB\QFN50P700X700X100-49AN.pcb
+

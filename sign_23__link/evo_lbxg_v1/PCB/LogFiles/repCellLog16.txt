@@ -1,0 +1,27 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+RELOAD CELLS
+
+Job Directory:  U:\git\xped-LBXG\xped-lbxg-v1\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog16.txt
+
+Tue Mar 28 15:51:19 2023
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RELOAD CELLS  Tue Mar 28 15:51:19 2023  ---------------
+
+
+
+
+---------------    Tue Mar 28 15:51:19 2023  ---------------
+
+

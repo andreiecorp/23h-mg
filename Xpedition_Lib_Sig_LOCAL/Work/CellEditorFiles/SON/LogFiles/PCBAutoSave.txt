@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                      01:16 PM Wednesday, November 30, 2022
+Job Name: D:\Xpedition\Xpedition_Lib_Sig\Work\CellEditorFiles\SON\SON95P300X300X100-7N.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                      01:18 PM Wednesday, November 30, 2022
+Job Name: D:\Xpedition\Xpedition_Lib_Sig\Work\CellEditorFiles\SON\SON95P300X300X100-7N.pcb
+

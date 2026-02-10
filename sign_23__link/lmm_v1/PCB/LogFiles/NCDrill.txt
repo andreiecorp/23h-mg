@@ -1,0 +1,55 @@
+ ----------------------------
+|      Drill Engine Log      |
+|          Started           |
+|  Fri Aug 11 17:32:22 2023  |
+ ----------------------------
+
+Removing Output/NCDrill/ThruHoleNonPlated.ncd
+Removing Output/NCDrill/ThruHolePlated.ncd
+
+Created drill file "Output\NCDrill\ThruHolePlated.ncd" for span from 1 to 6
+Total holes, contours in this file 1567, 0
+
+    Tool   Size (MM)    Tolerance (MM)     Plated   Count
+    ----   ---------   -----------------   ------   -----
+     15     0.2000        +/- 0.0750        YES     1242
+     16     0.3000        +/- 0.0750        YES     94
+     11     0.3900        +/- 0.0500        YES     96
+     10     0.9000        +/- 0.0500        YES     35
+     12     0.9200        +/- 0.0750        YES     4
+     01     1.0000        +/- 0.0500        YES     28
+     07     1.0200        +/- 0.0500        YES     1
+     08     1.0200        +/- 0.0750        YES     17
+     04     1.0900        +/- 0.0800        YES     12
+     05     1.1000        +/- 0.0750        YES     8
+     06     1.1100        +/- 0.0750        YES     4
+     02     1.3000        +/- 0.0500        YES     2
+     09     1.5700        +/- 0.0500        YES     4
+     14     1.6500        +/- 0.0500        YES     2
+     13     2.3000        +/- 0.1000        YES     2
+     03     2.4500        +/- 0.0500        YES     2
+     17     3.2000        +/- 0.0750        YES     14
+
+
+Created drill file "Output\NCDrill\ThruHoleNonPlated.ncd" for span from 1 to 6
+Total holes, contours in this file 22, 0
+
+    Tool   Size (MM)    Tolerance (MM)     Plated   Count
+    ----   ---------   -----------------   ------   -----
+     23     0.9000        +/- 0.0750        NO      2
+     25     1.1000        +/- 0.0500        NO      1
+     26     1.6000        +/- 0.0500        NO      1
+     22     1.6000        +/- 0.0750        NO      2
+     20     1.7000        +/- 0.0750        NO      2
+     21     2.0300        +/- 0.0500        NO      1
+     19     2.4000        +/- 0.0750        NO      4
+     27     2.4500        +/- 0.0500        NO      2
+     24     3.2500        +/- 0.0500        NO      6
+     18     3.7000        +/- 0.0500        NO      1
+
+
+ ----------------------------
+|      Drill Engine Log      |
+|          Finished          |
+|  Fri Aug 11 17:32:24 2023  |
+ ----------------------------

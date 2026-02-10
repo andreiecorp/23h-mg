@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                         02:08 PM Tuesday, June 27, 2023
+Job Name: U:\0_sign\Xpedition_Lib_Sig_LOCAL\Work\CellEditorFiles\BGA\BGA260C100P18X18_1900X1900X181_no_fiducials.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                         02:13 PM Tuesday, June 27, 2023
+Job Name: U:\0_sign\Xpedition_Lib_Sig_LOCAL\Work\CellEditorFiles\BGA\BGA260C100P18X18_1900X1900X181_no_fiducials.pcb
+

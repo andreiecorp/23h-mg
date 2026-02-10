@@ -1,0 +1,6 @@
+
+Can not open Multiple Via Rules file. File doesn't exist:
+       'U:\mg\sign_23_link_xped__lbxg_v1\PCB\Config\MultiViaRules.txt'
+
+Can not open Multiple Via Rules file. File doesn't exist:
+       'U:\mg\sign_23_link_xped__lbxg_v1\PCB\Layout\MVO_Rules.txt'

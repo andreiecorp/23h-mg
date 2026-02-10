@@ -1,0 +1,1066 @@
+
+                               Forward Annotation
+                               ------------------
+
+                       02:19 PM Thursday, August 17, 2023
+       Job Name: U:\mg\sign_23_comex_xped__comex_mb_v1\PCB\comex_mb_v1.pcb
+
+
+Version:  01.01.00
+
+     A new Target PDB will be created from the Central Library to satisfy the parts
+      requirements of the iCDB.
+
+     The schematic source is a Common Data Base.
+
+     The AllowAlphaRefDes status indicates that reference
+      designators containing all alpha characters should be deleted
+      and the relevant symbols repackaged.
+
+
+
+     Common Data Base has been read
+
+     Target PDB Name: Work\Layout_Temp\PartsDB.pdb
+
+     Number of Part Numbers: 70
+          Part Numb: AAA-PCI-165-K01 -> Vend Part: AAA-PCI-165-K01 
+          Part Numb: APT1608CGCK -> Vend Part: APT1608CGCK 
+          Part Numb: APT1608SRCPRV -> Vend Part: APT1608SRCPRV 
+          Part Numb: BAT54A,215 -> Vend Part: BAT54A,215 
+          Part Numb: BAT54S,215 -> Vend Part: BAT54S,215 
+          Part Numb: BLM18PG121SN1 -> Vend Part: BLM18PG121SN1 
+          Part Numb: BSS138 -> Vend Part: BSS138 
+          Part Numb: BZX84-B3V3,215 -> Vend Part: BZX84-B3V3,215 
+          Part Numb: CR0402-FX-49R9-G -> Vend Part: CR0402-FX-49R9-G 
+          Part Numb: CR0402-FX-1000-G -> Vend Part: CR0402-FX-1000-G 
+          Part Numb: CR0402-FX-2102-G -> Vend Part: CR0402-FX-2102-G 
+          Part Numb: CR0402-FX-2211-G -> Vend Part: CR0402-FX-2211-G 
+          Part Numb: CR0402-FX-2491-G -> Vend Part: CR0402-FX-2491-G 
+          Part Numb: CR0402-FX-3092-G -> Vend Part: CR0402-FX-3092-G 
+          Part Numb: CR0402-FX-4701-G -> Vend Part: CR0402-FX-4701-G 
+          Part Numb: CR0402-FX-4750-G -> Vend Part: CR0402-FX-4750-G 
+          Part Numb: CR0402-FX-5100-G -> Vend Part: CR0402-FX-5100-G 
+          Part Numb: CR0402-FX-8251-G -> Vend Part: CR0402-FX-8251-G 
+          Part Numb: CR0402-JW-000-G -> Vend Part: CR0402-JW-000-G 
+          Part Numb: CR0402-JW-102-G -> Vend Part: CR0402-JW-102-G 
+          Part Numb: CR0402-JW-103-G -> Vend Part: CR0402-JW-103-G 
+          Part Numb: CR0402-JW-330-G -> Vend Part: CR0402-JW-330-G 
+          Part Numb: CR0603-FX-4701-E -> Vend Part: CR0603-FX-4701-E 
+          Part Numb: DLW21SN900SQ2L -> Vend Part: DLW21SN900SQ2L 
+          Part Numb: EEF-CD1C4R7R -> Vend Part: EEF-CD1C4R7R 
+          Part Numb: ESD5V3U2U-03LRH E6327 -> Vend Part: ESD5V3U2U-03LRH E6327 
+          Part Numb: FT232RQ-REEL -> Vend Part: FT232RQ-REEL 
+          Part Numb: GRM32ER61C226ME20K -> Vend Part: GRM32ER61C226ME20K 
+          Part Numb: GRM32ER71E226KE15L -> Vend Part: GRM32ER71E226KE15L 
+          Part Numb: GRM155R60J105KE19 -> Vend Part: GRM155R60J105KE19 
+          Part Numb: GRM155R61A474KE15 -> Vend Part: GRM155R61A474KE15 
+          Part Numb: GRM155R61H104KE19 -> Vend Part: GRM155R61H104KE19 
+          Part Numb: GRM188R60J106ME47 -> Vend Part: GRM188R60J106ME47 
+          Part Numb: GRM188R71E103MA01 -> Vend Part: GRM188R71E103MA01 
+          Part Numb: IN-S63ASG -> Vend Part: IN-S63ASG 
+          Part Numb: IN-S63AS5Y -> Vend Part: IN-S63AS5Y 
+          Part Numb: LQH32PN4R7NN0 -> Vend Part: LQH32PN4R7NN0 
+          Part Numb: LTST-C190KGKT -> Vend Part: LTST-C190KGKT 
+          Part Numb: MT25QU128ABA1EW7-0SIT -> Vend Part: MT25QU128ABA1EW7-0SIT 
+          Part Numb: NB3L204KMNG -> Vend Part: NB3L204KMNG 
+          Part Numb: NCP380HSNAJAAT1G -> Vend Part: NCP380HSNAJAAT1G 
+          Part Numb: NC7SZ14P5X -> Vend Part: NC7SZ14P5X 
+          Part Numb: NSR0530HT1G -> Vend Part: NSR0530HT1G 
+          Part Numb: NTJD4001NT1G -> Vend Part: NTJD4001NT1G 
+          Part Numb: NUP2114UPXV5T1G -> Vend Part: NUP2114UPXV5T1G 
+          Part Numb: OVZ271M1CTR-0812 -> Vend Part: OVZ271M1CTR-0812 
+          Part Numb: OVZ331M0JTR-0608 -> Vend Part: OVZ331M0JTR-0608 
+          Part Numb: PCA9554PW -> Vend Part: PCA9554PW 
+          Part Numb: PI3PCIE3242AZLEX -> Vend Part: PI3PCIE3242AZLEX 
+          Part Numb: PLD-10 -> Vend Part: PLD-10 
+          Part Numb: PLD-10_Modify_nc10pin -> Vend Part: PLD-10_Modify_nc10pin 
+          Part Numb: PLS-2 -> Vend Part: PLS-2 
+          Part Numb: S8401-46 -> Vend Part: S8401-46 
+          Part Numb: TestPin -> Vend Part: TestPin 
+          Part Numb: TPS7A8101DRBT -> Vend Part: TPS7A8101DRBT 
+          Part Numb: 1-2199230-6 -> Vend Part: 1-2199230-6 
+          Part Numb: 3-1827233-6 -> Vend Part: 3-1827233-6 
+          Part Numb: 24LC04B-I/SN -> Vend Part: 24LC04B-I/SN 
+          Part Numb: 39-29-9202 -> Vend Part: 39-29-9202 
+          Part Numb: 47053-1000 -> Vend Part: 47053-1000 
+          Part Numb: 67800-8025 -> Vend Part: 67800-8025 
+          Part Numb: 67803-8020 -> Vend Part: 67803-8020 
+          Part Numb: 67997-414HLF -> Vend Part: 67997-414HLF 
+          Part Numb: 74441-0010 -> Vend Part: 74441-0010 
+          Part Numb: 85793-1001 -> Vend Part: 85793-1001 
+          Part Numb: 87715-9106 -> Vend Part: 87715-9106 
+          Part Numb: 1825910-2 -> Vend Part: 1825910-2 
+          Part Numb: 5787617-1 -> Vend Part: 5787617-1 
+          Part Numb: 747370002 -> Vend Part: 747370002 
+          Part Numb: 692141030100 -> Vend Part: 692141030100 
+
+     Number of Part Names: 0
+
+     Number of Part Labels: 0
+
+
+     Checking for value differences between symbol properties and PartsDB properties
+
+    WARNING: Block main, Page 3_power, Symbol $10I9352:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0603-FX-4701-E
+      Symbol Property: Value = 4,7Kohms
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 7_espi; spi; uart, Symbol $3I11786:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 7_espi; spi; uart, Symbol $3I11786:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 7_espi; spi; uart, Symbol $3I11706:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 7_espi; spi; uart, Symbol $3I11706:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 7_espi; spi; uart, Symbol $3I11493:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 7_espi; spi; uart, Symbol $3I11493:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I10731:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I10731:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I10693:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I10693:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I9254:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I9254:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I9076:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I9076:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I9205:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I9205:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 7_espi; spi; uart, Symbol $3I9276:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 7_espi; spi; uart, Symbol $3I9276:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 7_espi; spi; uart, Symbol $3I8478:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 7_espi; spi; uart, Symbol $3I8478:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I13740:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I13740:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I13741:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I13741:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11448:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11448:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11443:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11443:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11429:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11429:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11447:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11447:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11446:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11446:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11427:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11427:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11428:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11428:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I14827:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I14827:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11267:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11267:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11231:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11231:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11213:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11213:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11171:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11171:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I10930:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I10930:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I10894:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I10894:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 8_10g, Symbol $4I10876:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 8_10g, Symbol $4I10876:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 5_pcie; sata, Symbol $6I14361:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 5_pcie; sata, Symbol $6I14361:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 4_comex, Symbol $7I15065:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 4_comex, Symbol $7I15065:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 4_comex, Symbol $7I15146:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 4_comex, Symbol $7I15146:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 5_pcie; sata, Symbol $6I14743:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 5_pcie; sata, Symbol $6I14743:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I8318:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4,7Kohms
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 3_power, Symbol $10I10030:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 3_power, Symbol $10I10030:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 4_comex, Symbol $7I15127:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: NOM = 
+     PartsDB Property: NOM = 4,7 êÎì ±1%
+
+    WARNING: Block main, Page 4_comex, Symbol $7I15127:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 3_power, Symbol $10I9826:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4,7Kohms
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 3_power, Symbol $10I9772:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4,7Kohms
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 3_power, Symbol $10I9658:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4,7Kohms
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 3_power, Symbol $10I9625:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-4701-G
+      Symbol Property: Value = 4,7Kohms
+     PartsDB Property: Value = 4.7Kohms
+
+    WARNING: Block main, Page 3_power, Symbol $10I9755:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = CR0402-FX-2491-G
+      Symbol Property: Value = 2,49Kohms
+     PartsDB Property: Value = 2.49Kohms
+
+    WARNING: Block main, Page 4_comex, Symbol $7I6327:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 3-1827233-6
+      Symbol Property: DESCRIPTION = CONN PLUG 440POS 0.5MM DUAL SMT
+     PartsDB Property: DESCRIPTION = .5FHP05H,440,B,GIG,08/Sn,HT,NS
+
+    WARNING: Block main, Page 4_comex, Symbol $7I6328:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 3-1827233-6
+      Symbol Property: DESCRIPTION = CONN PLUG 440POS 0.5MM DUAL SMT
+     PartsDB Property: DESCRIPTION = .5FHP05H,440,B,GIG,08/Sn,HT,NS
+
+    WARNING: Block main, Page 4_comex, Symbol $7I6326:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 3-1827233-6
+      Symbol Property: DESCRIPTION = CONN PLUG 440POS 0.5MM DUAL SMT
+     PartsDB Property: DESCRIPTION = .5FHP05H,440,B,GIG,08/Sn,HT,NS
+
+    WARNING: Block main, Page 4_comex, Symbol $7I6325:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 3-1827233-6
+      Symbol Property: DESCRIPTION = CONN PLUG 440POS 0.5MM DUAL SMT
+     PartsDB Property: DESCRIPTION = .5FHP05H,440,B,GIG,08/Sn,HT,NS
+
+    WARNING: Block main, Page 8_10g, Symbol $4I11402:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 747370002
+      Symbol Property: TIP = 2227303-3
+     PartsDB Property: TIP = 747370002
+
+    WARNING: Block main, Page 8_10g, Symbol $4I8343:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = 747370002
+      Symbol Property: TIP = 2227303-3
+     PartsDB Property: TIP = 747370002
+
+    WARNING: Block main, Page 8_10g, Symbol $4I14459:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = IN-S63AS5Y
+      Symbol Property: Part Label = LED 2V 5mA YELLOW COLOR R/A
+     PartsDB Property: Part Label = LED YELLOW CLEAR 0603 SMD R/A
+
+    WARNING: Block main, Page 8_10g, Symbol $4I14660:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = IN-S63AS5Y
+      Symbol Property: Part Label = LED 2V 5mA YELLOW COLOR R/A
+     PartsDB Property: Part Label = LED YELLOW CLEAR 0603 SMD R/A
+
+    WARNING: Block main, Page 8_10g, Symbol $4I14445:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = IN-S63ASG
+      Symbol Property: Part Label = LED 3.2V 20mA GREEN COLOR R/A
+     PartsDB Property: Part Label = LED GREEN CLEAR 0603 SMD R/A
+
+    WARNING: Block main, Page 8_10g, Symbol $4I14659:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = IN-S63ASG
+      Symbol Property: Part Label = LED 3.2V 20mA GREEN COLOR R/A
+     PartsDB Property: Part Label = LED GREEN CLEAR 0603 SMD R/A
+
+    WARNING: Block main, Page 2_board; misc, Symbol $1I9715:
+	Symbol / PartsDB property mismatch:
+      Resolved PartNumber = PLD-10_Modify_nc10pin
+      Symbol Property: CHECKED = unverified
+     PartsDB Property: CHECKED = +
+
+     Checking the validity of the packaging of prepackaged schematic
+      symbols.  Only the first error in symbols having the same
+      Reference Designator will be reported.
+
+     The packaging of all prepackaged schematic symbols is consistent
+      with the Parts DataBase data for the cross mapping of
+      symbol pin names to Part Number pin numbers.
+      Symbols that were not prepackaged will now be packaged correctly.
+      
+     No errors in Existing Schematic Packaging.
+
+     WARNING: Unable to find the following cell(s) in central library
+	DXF_B
+	Test_Pin_05R025
+	Test_Pin_10R6
+	Test_Pin_11R6
+	Test_Pin_12R7
+	Test_Pin_15R10
+	Test_Pin_21R15
+	Test_Pin_8R5
+	Test_Pin_r2.0
+	Test_Pin_r3.0
+	Test_Pin_r4.0
+	Test_Pin_s10R6
+	Test_Pin_s12R7
+	
+
+
+     The Common DataBase has been read and will be packaged.
+     Clustering 302 Symbols:
+             302  *
+             300  **************************************************
+             250  **************************************************
+             200  **************************************************
+             150  **************************************************
+             100  **************************************************
+              50  **************************************************
+     Clustering is Complete
+
+     Packager Assignments successfully completed
+
+
+
+     332 nets were found containing 1426 pins
+     295 components were found
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_s12R7 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_s10R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_12R7 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_10R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_05R025 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_11R6 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_21R15 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_15R10 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r2.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r4.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_r3.0 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     PDB Warning:  Missing cell or cell pin data.
+      ALTSHAPE with cell name Test_Pin_8R5 will not be used for Part
+      Number TestPin.  When cell problems have been fixed, please
+      run DataBase Load if you wish to make use of this cell.
+
+     Creating a formatted Schematic Netlist (LogFiles\SchematicNetlist.txt)...
+     A formatted Schematic Netlist has been created.
+
+     The Logic DataBase has been compiled from the Schematic Design.
+      Use Netload to bring the Component Design into sync.
+
+     This Logic Data was Compiled with 97 warnings.
+      Erroneous results may occur if not fixed.
+
+                                     NetLoad
+                                     -------
+
+                       02:19 PM Thursday, August 17, 2023
+       Job Name: U:\mg\sign_23_comex_xped__comex_mb_v1\PCB\comex_mb_v1.pcb
+
+
+Version:  02.11.12
+
+	Netloading the Layout.  Unused components will be deleted.
+
+	Unconnected pins will be set to net "(Net0)".
+
+	Schematic reference designator changes will be forward annotated.
+
+
+     WARNING:  The "C0402_own_ nominal" cell used by "C7" in Layout does not
+      not match the "C0402_own_round" cell specified in the schematic.
+
+     WARNING:  The "C0402_own_ nominal" cell used by "C8" in Layout does not
+      not match the "C0402_own_round" cell specified in the schematic.
+
+     WARNING:  The "C0402_own_ nominal" cell used by "C9" in Layout does not
+      not match the "C0402_own_round" cell specified in the schematic.
+
+     WARNING:  The "CAPC2013X135N" cell used by "C2" in Layout does not
+      not match the "C0603_own_nominal" cell specified in the schematic.
+
+     WARNING:  The "CAPC2013X135N" cell used by "C2" in the Layout is not
+      valid for a "GRM188R60J106ME47" Part Number.
+     INFO: Cell "CAPC2013X135N" is being replaced by cell "C0603_own_nominal".
+
+     WARNING:  The "CAPC2013X135N" cell used by "C3" in Layout does not
+      not match the "C0603_own_nominal" cell specified in the schematic.
+
+     WARNING:  The "CAPC2013X135N" cell used by "C3" in the Layout is not
+      valid for a "GRM188R60J106ME47" Part Number.
+     INFO: Cell "CAPC2013X135N" is being replaced by cell "C0603_own_nominal".
+
+     WARNING:  The "C0402_own_ nominal" cell used by "C10" in Layout does not
+      not match the "C0402_own_round" cell specified in the schematic.
+
+     WARNING:  The "INDC3225X170N_LQH32P" cell used by "L16" in the Layout is not
+      valid for a "BLM18PG121SN1" Part Number.
+      Since this cell is unplaced, it will be removed and reinserted as a
+      valid unplaced cell.
+     INFO: Cell "INDC3225X170N_LQH32P" is being replaced by cell "INDC1608X95N".
+
+     WARNING:  The "INDC3225X170N_LQH32P" cell used by "L17" in the Layout is not
+      valid for a "BLM18PG121SN1" Part Number.
+      Since this cell is unplaced, it will be removed and reinserted as a
+      valid unplaced cell.
+     INFO: Cell "INDC3225X170N_LQH32P" is being replaced by cell "INDC1608X95N".
+
+     The following 246 components have not been placed:
+
+        C1
+        C14
+        C15
+        C16
+        C17
+        C18
+        C19
+        C20
+        C21
+        C22
+        C23
+        C24
+        C25
+        C26
+        C27
+        C28
+        C29
+        C30
+        C31
+        C32
+        C33
+        C34
+        C35
+        C36
+        C37
+        C38
+        C39
+        C40
+        C41
+        C42
+        C43
+        C44
+        C45
+        C46
+        C47
+        C48
+        C49
+        C50
+        C51
+        C52
+        C53
+        C54
+        C55
+        C56
+        C57
+        C58
+        C59
+        C60
+        C61
+        C62
+        C63
+        C64
+        C65
+        C66
+        C67
+        C68
+        C69
+        C70
+        C71
+        C72
+        C73
+        C74
+        C75
+        C76
+        C77
+        C78
+        C79
+        C80
+        DD2
+        DD3
+        DD4
+        DD9
+        DD10
+        DD11
+        DD12
+        DD13
+        DD14
+        L1
+        L2
+        L3
+        L4
+        L5
+        L6
+        L7
+        L8
+        L9
+        L10
+        L11
+        L12
+        L13
+        L14
+        L15
+        L16
+        L17
+        L18
+        L19
+        P1
+        P2
+        P3
+        P4
+        P5
+        P6
+        P7
+        P8
+        P9
+        P10
+        P17
+        P18
+        R3
+        R4
+        R5
+        R6
+        R7
+        R8
+        R9
+        R10
+        R11
+        R12
+        R13
+        R14
+        R15
+        R16
+        R17
+        R18
+        R19
+        R20
+        R21
+        R22
+        R23
+        R24
+        R25
+        R26
+        R27
+        R28
+        R29
+        R30
+        R31
+        R32
+        R34
+        R41
+        R42
+        R43
+        R47
+        R48
+        R49
+        R50
+        R51
+        R52
+        R53
+        R54
+        R55
+        R56
+        R57
+        R58
+        R59
+        R60
+        R65
+        R66
+        R71
+        R72
+        R73
+        R74
+        R75
+        R76
+        R77
+        R78
+        R79
+        R80
+        R81
+        R82
+        R83
+        R84
+        R85
+        R86
+        R87
+        R88
+        R89
+        R90
+        R91
+        R92
+        R93
+        R94
+        R95
+        R96
+        R97
+        R98
+        R99
+        R100
+        R101
+        R103
+        R104
+        R105
+        R106
+        R107
+        SB1
+        SB2
+        SB3
+        VD3
+        VD5
+        VD14
+        VD15
+        VD16
+        VD17
+        VD18
+        VD19
+        VD20
+        VD21
+        VD22
+        VD23
+        VD24
+        VD25
+        VD26
+        VD27
+        VD28
+        VD29
+        VD30
+        VD31
+        VT2
+        VT3
+        VT4
+        VT5
+        XP1
+        XP2
+        XP3
+        XP4
+        XP5
+        XP6
+        XP7
+        XP8
+        XP9
+        XP10
+        XS1
+        XS2
+        XS3
+        XS4
+        XS5
+        XS6
+        XS7
+        XS8
+        XS9
+        XS10
+        XS11
+        XS12
+        XS13
+        XS14
+        XS15
+
+     Netload completed successfully with 10 warning(s).
+     
+     Back Annotating...
+
+  Updating Logic Database...
+
+     Version:  99.00.05
+
+     No changes made to Existing Schematic Packaging.
+
+
+     There is no symbol data to be back annotated to the schematic source.
+
+
+     The Logic DataBase has been updated and the Common DataBase has
+      automatically been brought into sync with the Logic DataBase.
+      Please proceed with your design.
+
+     Finished updating the Logic Database.
+
+     Creating a formatted Schematic Netlist (LogFiles\AfterBakAnnoNetlist.txt)...
+     A formatted Schematic Netlist has been created.
+
+            Creating a new netlist text file (LogFiles\KeyinNetList.txt)
+            from the Logic Database (Work\Layout_Temp\LogicDB.lgc)...
+  A new netlist text file has been generated.
+
+
+
+                 Beginning Netload on the Layout Design.
+           ---------------------------------------------------
+
+Some nets were completely deleted from the Layout Design....
+	Deleted net 3V3_CLK, which has no pins, from the Layout Design.
+
+Forward-Annotation on the Layout Design has been successfully completed.
+
+There were 0 reassignments of nets.
+There were 0 traces broken back.
+There were 1 nets removed from the Layout Design.

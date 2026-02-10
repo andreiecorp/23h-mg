@@ -1,0 +1,176 @@
+ ----------------------------
+|    Gerber Plotting Log     |
+|          Started           |
+|  Mon Apr 03 11:59:15 2023  |
+ ----------------------------
+
+
+Processing sst.gdo
+    Number of Apertures     = 1
+    Number of Moves         = 69
+    Number of Draws         = 1004
+    Number of Arcs          = 0
+    Number of Flashes       = 0
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 845.458 (MM)
+    Total Move Length       = 4826.11 (MM)
+
+Processing ssb.gdo
+    Number of Apertures     = 0
+    Number of Moves         = 0
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 0
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (MM)
+    Total Move Length       = 0 (MM)
+
+Processing spt.gdo
+    Number of Apertures     = 1
+    Number of Moves         = 76
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 76
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (MM)
+    Total Move Length       = 315.238 (MM)
+
+Processing spb.gdo
+    Number of Apertures     = 0
+    Number of Moves         = 0
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 0
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (MM)
+    Total Move Length       = 0 (MM)
+
+Processing smt.gdo
+    Number of Apertures     = 13
+    Number of Moves         = 359
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 359
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (MM)
+    Total Move Length       = 8233.59 (MM)
+
+Processing smb.gdo
+    Number of Apertures     = 12
+    Number of Moves         = 283
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 283
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (MM)
+    Total Move Length       = 7839.84 (MM)
+
+Processing odb_board_outline.gdo
+    Number of Apertures     = 1
+    Number of Moves         = 1
+    Number of Draws         = 20
+    Number of Arcs          = 8
+    Number of Flashes       = 0
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 1097.77 (MM)
+    Total Move Length       = 312.406 (MM)
+
+Design has zero width element(s).Replacing with default width (0.000127 MM) from gmf file.
+
+Processing l2_bottom.gdo
+    Number of Apertures     = 7
+    Number of Moves         = 328
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 328
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (MM)
+    Total Move Length       = 11886.5 (MM)
+
+Design has zero width element(s).Replacing with default width (0.000127 MM) from gmf file.
+
+Processing l1_top.gdo
+    Number of Apertures     = 8
+    Number of Moves         = 404
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 404
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (MM)
+    Total Move Length       = 12160 (MM)
+
+Design has zero width element(s).Replacing with default width (0.000127 MM) from gmf file.
+
+Processing assemt.gdo
+    Number of Apertures     = 3
+    Number of Moves         = 213
+    Number of Draws         = 5368
+    Number of Arcs          = 64
+    Number of Flashes       = 0
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 1876.96 (MM)
+    Total Move Length       = 9521.59 (MM)
+
+Design has zero width element(s).Replacing with default width (0.000127 MM) from gmf file.
+
+Processing assemb.gdo
+    Number of Apertures     = 0
+    Number of Moves         = 0
+    Number of Draws         = 0
+    Number of Arcs          = 0
+    Number of Flashes       = 0
+    Number of Comments      = 5
+    Number of Drawn Pads    = 0
+    Number of Filled Shapes = 0
+    Number of Dcode Warnings= 0
+    Number of Dcode Errors  = 0
+    Total Draw Length       = 0 (MM)
+    Total Move Length       = 0 (MM)
+
+Design has zero width element(s).Replacing with default width (0.000127 MM) from gmf file.
+
+ ---------------------------
+|    Gerber Plotting Log     |
+|          Finished          |
+|  Mon Apr 03 11:59:17 2023  |
+ ----------------------------

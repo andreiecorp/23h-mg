@@ -1,0 +1,14 @@
+
+                                Autosave Log File
+                                -----------------
+
+                         05:58 PM Monday, July 31, 2023
+Job Name: U:\0_sign\Xpedition_Lib_Sig_LOCAL\Work\CellEditorFiles\Connectors\Molex_76850-50x8.pcb
+
+
+                               Autosave log closed
+                               -------------------
+
+                         05:59 PM Monday, July 31, 2023
+Job Name: U:\0_sign\Xpedition_Lib_Sig_LOCAL\Work\CellEditorFiles\Connectors\Molex_76850-50x8.pcb
+

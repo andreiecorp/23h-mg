@@ -1,0 +1,14 @@
+.FILETYPE DXF_IMPORT_SETTINGS
+.VERSION "VB99.1"
+.DATE "08/01/2023 12:32:55"
+
+!  This file contains settings for the most recent DXF import session
+
+.DXF_INPUT_FILE "C:\\WDIR\\MCH23\\signaltec_logo.dxf"
+.UNITS mm
+
+.SCALE 1
+
+.DXF_STYLE "STANDARD"
+ ..USER_FONT ""
+

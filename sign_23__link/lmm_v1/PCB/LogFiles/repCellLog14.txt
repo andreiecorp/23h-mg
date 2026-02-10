@@ -1,0 +1,27 @@
+=======================================================================
+PADS Professional Layout - Version 120.0.1729.7471
+=======================================================================
+
+RELOAD CELLS
+
+Job Directory:  C:\Work_project\BYPASS\CONTROL_PASS_v2.2\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog14.txt
+
+Wed Aug 31 10:48:46 2022
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RELOAD CELLS  Wed Aug 31 10:48:46 2022  ---------------
+
+
+
+
+---------------    Wed Aug 31 10:48:46 2022  ---------------
+
+

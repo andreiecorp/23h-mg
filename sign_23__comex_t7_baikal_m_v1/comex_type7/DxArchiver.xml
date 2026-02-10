@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DxArchiverProject version="1">
+	<DxProject Path="U:\mg\sign_23_xped__comex-type7-baikal-m-v1\comex_type7.prj"/>
+	<TargetDirectory Path="U:\0_sign\sign_23__comexpress-t7-baikal-m-v1\comex_type7"/>
+	<Compression Type="None"/>
+	<PDF Type="0"/>
+	<SetSTATIC Type="0"/>
+	<Import Type="0"/>
+	<ImportFileName Path=""/>
+	<AdditionalFiles>
+	</AdditionalFiles>
+</DxArchiverProject>

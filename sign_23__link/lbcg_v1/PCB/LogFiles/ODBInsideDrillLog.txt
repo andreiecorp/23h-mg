@@ -1,0 +1,39 @@
+ ----------------------------
+|      Drill Engine Log      |
+|          Started           |
+|  Mon Apr 03 11:59:12 2023  |
+ ----------------------------
+
+
+Created drill file ".\Output\ODBpp\ODBPPIns_GN\ThruHolePlated.ncd" for span from 1 to 2
+Total holes, contours in this file 330, 0
+
+    Tool   Size (MM)    Tolerance (MM)     Plated   Count
+    ----   ---------   -----------------   ------   -----
+     06     0.3900        +/- 0.0500        YES     192
+     01     0.4000        +/- 0.0750        YES     64
+     03     1.0000        +/- 0.0750        YES     30
+     04     1.0500        +/- 0.0500        YES     20
+     02     1.0900        +/- 0.0800        YES     12
+     05     2.4500        +/- 0.0500        YES     2
+     09     2.8000        +/- 0.0750        YES     2
+     07     3.2000        +/- 0.0750        YES     8
+
+
+Created drill file ".\Output\ODBpp\ODBPPIns_GN\ThruHoleNonPlated.ncd" for span from 1 to 2
+Total holes, contours in this file 17, 0
+
+    Tool   Size (MM)    Tolerance (MM)     Plated   Count
+    ----   ---------   -----------------   ------   -----
+     10     1.0500        +/- 0.0500        NO      6
+     11     1.5500        +/- 0.0500        NO      4
+     12     1.7000        +/- 0.0500        NO      2
+     08     2.0300        +/- 0.0500        NO      1
+     13     2.4500        +/- 0.0500        NO      4
+
+
+ ----------------------------
+|      Drill Engine Log      |
+|          Finished          |
+|  Mon Apr 03 11:59:12 2023  |
+ ----------------------------

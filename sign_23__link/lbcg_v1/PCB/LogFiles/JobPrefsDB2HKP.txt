@@ -1,0 +1,26 @@
+
+                     PCB Job Preferences to Design Data Log
+                     --------------------------------------
+
+                         11:45 AM Monday, April 03, 2023
+                                   Job Name: 
+
+
+Linear values will be specified in the following units: MM
+
+Creating Job Preferences Design Data file 'U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\Output\ODBpp\designodb\user\layerstackup.usr'.
+
+Job Preferences Design Data file 'U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\Output\ODBpp\designodb\user\layerstackup.usr' was successfully created.
+
+                     PCB Job Preferences to Design Data Log
+                     --------------------------------------
+
+                         11:59 AM Monday, April 03, 2023
+                                   Job Name: 
+
+
+Linear values will be specified in the following units: MM
+
+Creating Job Preferences Design Data file 'U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\Output\ODBpp\designodb\user\layerstackup.usr'.
+
+Job Preferences Design Data file 'U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\Output\ODBpp\designodb\user\layerstackup.usr' was successfully created.

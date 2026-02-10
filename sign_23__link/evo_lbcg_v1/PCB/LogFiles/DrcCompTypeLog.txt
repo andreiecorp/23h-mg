@@ -1,0 +1,183 @@
+
+DRC PROXIMITY COMPONENT TYPE CHECKS
+===================================
+
+Side               = TOP
+Component1CellName = Molex_1704320002
+Component2CellName = Molex_1000147444
+Component1RefDes   = XS9
+Component2RefDes   = XS10
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_1704320002
+Component2CellName = Molex_1000147444
+Component1RefDes   = XS9
+Component2RefDes   = XS10
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_1704320002
+Component2CellName = Molex_1000147444
+Component1RefDes   = XS12
+Component2RefDes   = XS11
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 90.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_1704320002
+Component2CellName = Molex_1000147444
+Component1RefDes   = XS12
+Component2RefDes   = XS11
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 90.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_1000147444
+Component2CellName = Molex_1704320002
+Component1RefDes   = XS2
+Component2RefDes   = XS1
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_1000147444
+Component2CellName = Molex_1704320002
+Component1RefDes   = XS2
+Component2RefDes   = XS1
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_1000147444
+Component2CellName = Molex_1704320002
+Component1RefDes   = XS4
+Component2RefDes   = XS3
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 90.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_1000147444
+Component2CellName = Molex_1704320002
+Component1RefDes   = XS4
+Component2RefDes   = XS3
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 90.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_1000147444
+Component2CellName = Molex_1704320002
+Component1RefDes   = XS6
+Component2RefDes   = XS5
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_1000147444
+Component2CellName = Molex_1704320002
+Component1RefDes   = XS6
+Component2RefDes   = XS5
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_1000147444
+Component2CellName = Molex_1704320002
+Component1RefDes   = XS8
+Component2RefDes   = XS7
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Molex_1000147444
+Component2CellName = Molex_1704320002
+Component1RefDes   = XS8
+Component2RefDes   = XS7
+CompType1Name      = Connector (From Cell)
+CompType2Name      = Connector (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 270.000000
+   "Connector" not found.  CompType1Clearance = Not Defined
+   "Connector" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).

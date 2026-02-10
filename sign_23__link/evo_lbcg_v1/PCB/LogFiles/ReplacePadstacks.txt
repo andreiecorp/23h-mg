@@ -1,0 +1,9 @@
+		-----Replace Padstack Log-----
+		------------------------------
+		09:40:23 AM May 11, 2023
+
+The following Padstacks were replaced because the local padstack DB was updated.
+
+Padstack Name		Old Timestamp		New Timestamp
+-------------		-------------		-------------
+5_1R2_8VIA		<05/10/2023 05:21:01>		<05/11/2023 09:34:06>

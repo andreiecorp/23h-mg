@@ -1,0 +1,53 @@
+
+                         PCB Design Data to Padstack Log
+                         -------------------------------
+
+                         06:43 PM Friday, March 10, 2023
+                                   Job Name: 
+
+
+Checking for file format errors...
+
+No file format errors found.
+
+
+Processing All Custom Drill Symbols...
+
+No Custom Drill Symbols found.
+
+
+Processing All Pads and Holes...
+
+    Current Units : MM
+
+    Processing Pad 'RndRec 0.60 x 0.30'
+    Processing Pad 'RndRec 0.70 x 0.40'
+    Processing Pad 'Square 0.30'
+    Processing Pad 'COMPLEX 3.00 x 3.00 A9.00 S1 V12'
+    Processing Pad 'COMPLEX 1.897 x 1.897 A3.59861 S1 V6'
+    Processing Pad 'COMPLEX 3.10 x 3.10 A9.61 S1 V12'
+
+All Pads and Holes have been processed.
+
+
+Processing All Padstacks...
+
+    Current Units : MM
+
+    Processing Padstack 'r60_30r10m70_40'
+        Processing Technology Padstack '(Default)'
+
+    Processing Padstack 'u300m310ps190cul30r20'
+        Processing Technology Padstack '(Default)'
+
+    Processing Padstack 'u300m310ps190cul30r20-1'
+        Processing Technology Padstack '(Default)'
+
+
+All Padstacks have been processed.
+
+
+Overwriting existing PadstackDB file 'L:\Work\Layout\data file.psk'.
+
+PadstackDB file 'L:\Work\Layout\data file.psk' was created successfully.
+

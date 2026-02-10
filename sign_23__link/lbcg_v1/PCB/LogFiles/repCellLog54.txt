@@ -1,0 +1,41 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+RELOAD CELLS
+
+Job Directory:  U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog54.txt
+
+Mon Jul 10 16:00:36 2023
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RELOAD CELLS  Mon Jul 10 16:00:36 2023  ---------------
+
+
+
+
+---------------  RELOAD CELLS TMP  Mon Jul 10 16:00:36 2023  ---------------
+
+
+VD6                             LEDCAV150P300X250X110R-4N         LEDCAV150P300X250X110R-4N       
+VD7                             LEDCAV150P300X250X110R-4N         LEDCAV150P300X250X110R-4N       
+VD8                             LEDCAV150P300X250X110R-4N         LEDCAV150P300X250X110R-4N       
+VD9                             LEDCAV150P300X250X110R-4N         LEDCAV150P300X250X110R-4N       
+
+
+---------------    Mon Jul 10 16:00:36 2023  ---------------
+
+
+
+
+---------------    Mon Jul 10 16:00:36 2023  ---------------
+
+

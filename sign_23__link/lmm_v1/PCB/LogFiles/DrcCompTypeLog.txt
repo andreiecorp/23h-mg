@@ -1,0 +1,858 @@
+
+DRC PROXIMITY COMPONENT TYPE CHECKS
+===================================
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-8N
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD12
+Component2RefDes   = R57
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 90.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-8N
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD12
+Component2RefDes   = R57
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 90.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-8N
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD12
+Component2RefDes   = R58
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 270.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-8N
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD12
+Component2RefDes   = R58
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 270.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-8N
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD12
+Component2RefDes   = R60
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 270.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-8N
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD12
+Component2RefDes   = R60
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 270.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-8N
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD12
+Component2RefDes   = R59
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 180.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-8N
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD12
+Component2RefDes   = R59
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 180.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD4
+Component2RefDes   = R70
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD4
+Component2RefDes   = R70
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD2
+Component2RefDes   = R69
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD2
+Component2RefDes   = R69
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD6
+Component2RefDes   = R71
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD6
+Component2RefDes   = R71
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD10
+Component2RefDes   = R72
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD10
+Component2RefDes   = R72
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 0.000000
+Component2Rotation = 90.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD2
+Component2RefDes   = R73
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD2
+Component2RefDes   = R73
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD4
+Component2RefDes   = R74
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = SOIC127P600X175-9AN
+Component2CellName = RC0402_own_nominal
+Component1RefDes   = DD4
+Component2RefDes   = R74
+CompType1Name      = IC - SOIC (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "IC - SOIC" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Tyco_3-5353652-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XP3
+Component2RefDes   = C133
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Tyco_3-5353652-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XP3
+Component2RefDes   = C133
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Tyco_3-5353652-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XP3
+Component2RefDes   = C134
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = Tyco_3-5353652-6
+Component2CellName = C0402_own_ nominal
+Component1RefDes   = XP3
+Component2RefDes   = C134
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C137
+Component2RefDes   = DD2
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 270.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C137
+Component2RefDes   = DD2
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 270.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = IND_SRP4030FA
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = L6
+Component2RefDes   = DD2
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 270.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0603_own_nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C100
+Component2RefDes   = DD2
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 270.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C138
+Component2RefDes   = DD4
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 270.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C138
+Component2RefDes   = DD4
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 270.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = IND_SRP4030FA
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = L9
+Component2RefDes   = DD4
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 270.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0603_own_nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C105
+Component2RefDes   = DD4
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 270.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOP65P640X110-16N
+Component1RefDes   = C147
+Component2RefDes   = DD5
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOP65P640X110-16N
+Component1RefDes   = C147
+Component2RefDes   = DD5
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOP65P640X110-16N
+Component1RefDes   = C146
+Component2RefDes   = DD5
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOP65P640X110-16N
+Component1RefDes   = C146
+Component2RefDes   = DD5
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = MENTOR_1271_1000
+Component2CellName = LEDC1608X75N
+Component1RefDes   = E1
+Component2RefDes   = VD1
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 0.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = MENTOR_1271_1000
+Component2CellName = LEDC1608X75N
+Component1RefDes   = E1
+Component2RefDes   = VD1
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 0.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = MENTOR_1271_1000
+Component2CellName = LEDC1608X75N
+Component1RefDes   = E1
+Component2RefDes   = VD1
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 0.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = MENTOR_1271_1000
+Component2CellName = LEDC1608X75N
+Component1RefDes   = E1
+Component2RefDes   = VD1
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 0.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0603_own_nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C106
+Component2RefDes   = DD6
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 0.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = RC0402_own_nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = R27
+Component2RefDes   = DD6
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 0.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = RC0402_own_nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = R27
+Component2RefDes   = DD6
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 0.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C1
+Component2RefDes   = DD6
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C1
+Component2RefDes   = DD6
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = MENTOR_1271_1000
+Component2CellName = LEDC1608X75N
+Component1RefDes   = E2
+Component2RefDes   = VD2
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = MENTOR_1271_1000
+Component2CellName = LEDC1608X75N
+Component1RefDes   = E2
+Component2RefDes   = VD2
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = MENTOR_1271_1000
+Component2CellName = LEDC1608X75N
+Component1RefDes   = E2
+Component2RefDes   = VD2
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = MENTOR_1271_1000
+Component2CellName = LEDC1608X75N
+Component1RefDes   = E2
+Component2RefDes   = VD2
+CompType1Name      = Discrete - Other (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 180.000000
+   "Discrete - Other" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C2
+Component2RefDes   = DD10
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C2
+Component2RefDes   = DD10
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 0.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = RC0402_own_nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = R22
+Component2RefDes   = DD10
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 0.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = RC0402_own_nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = R22
+Component2RefDes   = DD10
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 90.000000
+Component2Rotation = 0.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0603_own_nominal
+Component2CellName = SOIC127P600X175-9AN
+Component1RefDes   = C107
+Component2RefDes   = DD10
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 0.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOIC127P600X175-8N
+Component1RefDes   = C170
+Component2RefDes   = DD12
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 180.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = C0402_own_ nominal
+Component2CellName = SOIC127P600X175-8N
+Component1RefDes   = C170
+Component2RefDes   = DD12
+CompType1Name      = Discrete - Chip (From Cell)
+CompType2Name      = IC - SOIC (From Cell)
+Component1Rotation = 180.000000
+Component2Rotation = 180.000000
+   "Discrete - Chip" not found.  CompType1Clearance = Not Defined
+   "IC - SOIC" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).
+
+Side               = TOP
+Component1CellName = CAPAE830X800N_ALT
+Component2CellName = INDC1608X95N
+Component1RefDes   = C110
+Component2RefDes   = L8
+CompType1Name      = General (From Cell)
+CompType2Name      = Discrete - Chip (From Cell)
+Component1Rotation = 270.000000
+Component2Rotation = 180.000000
+   "General" not found.  CompType1Clearance = Not Defined
+   "Discrete - Chip" not found.  CompType2Clearance = Not Defined
+DefaultClearance   = 0mm (Netclass Component To Component Clearance)
+TypeToType not found.
+Clearance = 0mm (DefaultClearance).

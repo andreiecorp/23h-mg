@@ -1,0 +1,14 @@
+
+                              SILKSCREEN GENERATOR
+                              --------------------
+
+                       04:59 PM Thursday, August 03, 2023
+                   Job Name: C:\WDIR\MCH23\PRJ\PCB\MCH_v.1.pcb
+
+
+
+
+    Silkscreen Generator Parameters file not found.
+
+
+    Silkscreen Generator stopped.

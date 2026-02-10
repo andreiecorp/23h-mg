@@ -1,0 +1,4 @@
+AssemblyFileVersion 4
+Frozen 0
+Assembly	"..\..\..\..\Model\v2.2\old\SWITCHstep.step"	1.000000	TRUE
+	Instance	"Temp name 1"	{9A0A7637-ADEE-4928-8844-49C374B037A9}	 1.5707963268, -0.0000000000, 1.5707963268, 176.200000, -107.450000, -74.720000	Assembly	NoIncludeWithBoard	Placed

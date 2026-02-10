@@ -1,0 +1,7 @@
+============================================================ 
+                   Drawing Setup log file
+============================================================ 
+
+Date: "Tuesday September 06 11:01:17 2022"
+Job Name: "C:\Work_project\BYPASS\CONTROL_PASS_v2.2\PCB\Drawing\Board1\Board1.mdf"
+

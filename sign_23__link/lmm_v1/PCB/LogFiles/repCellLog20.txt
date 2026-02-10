@@ -1,0 +1,47 @@
+=======================================================================
+PADS Professional Layout - Version 120.0.1729.7471
+=======================================================================
+
+RESET CELL
+
+Job Directory:  C:\Work_project\BYPASS\CONTROL_PASS_v2.2_10G_100G\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog20.txt
+
+Wed Oct 19 12:48:33 2022
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RESET CELL  Wed Oct 19 12:48:33 2022  ---------------
+
+
+VD2                             LED_130WCP/2EGW                   LED_130WCP/2EGW                 
+VD3                             LED_130WCP/2EGW                   LED_130WCP/2EGW                 
+VD4                             LED_130WCP/2EGW                   LED_130WCP/2EGW                 
+VD5                             LED_130WCP/2EGW                   LED_130WCP/2EGW                 
+VD6                             LED_130WCP/2EGW                   LED_130WCP/2EGW                 
+
+
+---------------    Wed Oct 19 12:48:33 2022  ---------------
+
+
+
+
+---------------  RESET CELL  Wed Oct 19 12:48:34 2022  ---------------
+
+
+VD2                             LED_130WCP/2EGW                   LED_130WCP/2EGW                 
+VD3                             LED_130WCP/2EGW                   LED_130WCP/2EGW                 
+VD4                             LED_130WCP/2EGW                   LED_130WCP/2EGW                 
+VD5                             LED_130WCP/2EGW                   LED_130WCP/2EGW                 
+VD6                             LED_130WCP/2EGW                   LED_130WCP/2EGW                 
+
+
+---------------    Wed Oct 19 12:48:34 2022  ---------------
+
+

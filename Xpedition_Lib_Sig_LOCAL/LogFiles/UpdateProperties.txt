@@ -1,0 +1,20 @@
+
+                          Update Properties log file.
+
+                          ----------------------------
+
+                        06:41 PM Wednesday, July 06, 2022
+         Job Name: D:\Xpedition\Xpedition_Lib_Sig\Xpedition_Lib_Sig.lmc
+
+The origional .prp file D:\Xpedition\Xpedition_Lib_Sig\CentLib.prp has been backed up in D:\Xpedition\Xpedition_Lib_Sig\CentLib.bak
+
+Updates coming from file C:\MentorGraphics\PADSProVX.2.8\SDD_HOME\standard\config\pcb\DxCentLib.prp.
+
+The "system" property "Manufacturer Name" delivered with the latest software release is not found in the attached "D:\Xpedition\Xpedition_Lib_Sig\CentLib.prp".
+
+The "system" property "Manufacturer Part Number" delivered with the latest software release is not found in the attached "D:\Xpedition\Xpedition_Lib_Sig\CentLib.prp".
+
+The "system" property "Supplier Name" delivered with the latest software release is not found in the attached "D:\Xpedition\Xpedition_Lib_Sig\CentLib.prp".
+
+The "system" property "Supplier Part Number" delivered with the latest software release is not found in the attached "D:\Xpedition\Xpedition_Lib_Sig\CentLib.prp".
+

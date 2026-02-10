@@ -1,0 +1,2 @@
+XPCB message log 2. Started on Thursday, January 26, 2023 13:05:10. Design file is: L:\Projects\xped-come-t7-baikal-m-v1\Project\PCB\Board1.pcb.
+XPCB Client 0 0 SERVER

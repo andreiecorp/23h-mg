@@ -1,0 +1,11 @@
+=======================================================================
+Xpedition Layout PCB Hazards Report
+=======================================================================
+Trace_Width
+File : U:\0_sign\link-2023\xped-sys-lbcg-v1\PCB\LogFiles\Trace_Width.txt
+Thu Jul  6 14:03:37 2023
+
+
+Net Name  From-To Layer Width (mm) Valid Widths (mm) Description                                            Net Class Constraint Class 
+======== ======== ===== ========== ================= ====================================================== ========= ================ 
+GND               6     0.2        0.15,  0.3,  0.5  Path width is between Minimum Width and Typical Width. nc_power  cc_power         

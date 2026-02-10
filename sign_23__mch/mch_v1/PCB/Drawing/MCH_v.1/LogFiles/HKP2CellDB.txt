@@ -1,0 +1,27 @@
+
+                       PCB Design Data to Cell Library Log
+                       -----------------------------------
+
+                       12:08 PM Thursday, August 03, 2023
+       Job Name: C:\WDIR\MCH23\PRJ\PCB\Drawing\MCH_v.1\Work\data file.lmc
+
+
+
+Current Units : MM
+
+Processing cell 'A2_ESKD_Page_1'
+Processing cell 'A2_ESKD_Page_1_Auto'
+Processing cell 'A2_ESKD_Page_2'
+Processing cell 'A2_ESKD_Page_2_Auto'
+Processing cell 'A3_ESKD_Page_1'
+Processing cell 'A3_ESKD_Page_1_Auto'
+Processing cell 'A3_ESKD_Page_2'
+Processing cell 'A3_ESKD_Page_2_Auto'
+Processing cell 'A4_ESKD_Page_1'
+Processing cell 'A4_ESKD_Page_1_Auto'
+Processing cell 'A4_ESKD_Page_2'
+Processing cell 'A4_ESKD_Page_2_Auto'
+
+Successfully converted 12 cells.
+CellDB file 'C:\WDIR\MCH23\PRJ\PCB\Drawing\MCH_v.1\Work\CellDBLibs\data file.cel' was created successfully.
+

@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest version="1">
+	<fileset name="DxDesigner design" file-root="U:\0_sign\sign_23__link\lbxg_v1" project-root="U:\0_sign\sign_23__link\lbxg_v1">
+		<file name = "2023.07.14.txt" path = "database\cdbsvr\dbcheck\2023-07-14 15.12.44-13572" modified = "2023-08-22 08:33:39" checksum = "1647497284"/>
+		<file name = "2023.07.18.txt" path = "database\cdbsvr\dbcheck\2023-07-18 13.07.51-11800" modified = "2023-08-22 08:33:39" checksum = "3669566931"/>
+		<file name = "2023.07.24.txt" path = "database\cdbsvr\dbcheck\2023-07-24 09.17.14-7372" modified = "2023-08-22 08:33:39" checksum = "3589614118"/>
+		<file name = "2023.07.24.txt" path = "database\cdbsvr\dbcheck\2023-07-24 09.42.35-8836" modified = "2023-08-22 08:33:39" checksum = "1444539044"/>
+		<file name = "2023.08.09.txt" path = "database\cdbsvr\dbcheck\2023-08-09 09.45.39-11440" modified = "2023-08-22 08:33:39" checksum = "2717534953"/>
+		<file name = "2023.08.22.txt" path = "database\cdbsvr\dbcheck\2023-08-22 11.29.20-6444" modified = "2023-08-22 08:33:39" checksum = "2384269467"/>
+		<file name = "2023.07.14.upgrade.txt" path = "database\cdbsvr\dbupgrade\2023-07-14 15.12.43-13572" modified = "2023-08-22 08:33:39" checksum = "916976002"/>
+		<file name = "2023.07.24.upgrade.txt" path = "database\cdbsvr\dbupgrade\2023-07-24 09.17.14-7372" modified = "2023-08-22 08:33:39" checksum = "2775909234"/>
+		<file name = "2023.07.24.upgrade.txt" path = "database\cdbsvr\dbupgrade\2023-07-24 09.42.35-8836" modified = "2023-08-22 08:33:39" checksum = "464768820"/>
+		<file name = "2023.08.22.upgrade.txt" path = "database\cdbsvr\dbupgrade\2023-08-22 11.29.19-6444" modified = "2023-08-22 08:33:39" checksum = "2462324108"/>
+		<file name = "2023.07.18.txt" path = "database\cdbsvr\log\2023-07-18 13.07.50-11800" modified = "2023-08-22 08:33:39" checksum = "4055114766"/>
+		<file name = "2023.07.19.txt" path = "database\cdbsvr\log\2023-07-19 09.55.40-12584" modified = "2023-08-22 08:33:39" checksum = "311172091"/>
+		<file name = "2023.07.20.txt" path = "database\cdbsvr\log\2023-07-20 09.35.38-5740" modified = "2023-08-22 08:33:39" checksum = "3757835519"/>
+		<file name = "2023.07.21.txt" path = "database\cdbsvr\log\2023-07-21 09.03.59-11112" modified = "2023-08-22 08:33:39" checksum = "1214328025"/>
+		<file name = "2023.07.24.txt" path = "database\cdbsvr\log\2023-07-24 09.09.09-8348" modified = "2023-08-22 08:33:39" checksum = "327133048"/>
+		<file name = "2023.07.24.txt" path = "database\cdbsvr\log\2023-07-24 09.17.14-7372" modified = "2023-08-22 08:33:39" checksum = "231312169"/>
+		<file name = "2023.07.24.txt" path = "database\cdbsvr\log\2023-07-24 09.42.35-8836" modified = "2023-08-22 08:33:39" checksum = "4073513822"/>
+		<file name = "2023.08.03.txt" path = "database\cdbsvr\log\2023-08-03 09.30.32-7564" modified = "2023-08-22 08:33:39" checksum = "2101776851"/>
+		<file name = "2023.08.04.txt" path = "database\cdbsvr\log\2023-08-04 09.26.33-14296" modified = "2023-08-22 08:33:39" checksum = "3251246857"/>
+		<file name = "2023.08.07.txt" path = "database\cdbsvr\log\2023-08-07 09.16.30-6820" modified = "2023-08-22 08:33:39" checksum = "1563957450"/>
+		<file name = "2023.08.08.txt" path = "database\cdbsvr\log\2023-08-07 09.16.30-6820" modified = "2023-08-22 08:33:39" checksum = "1279092370"/>
+		<file name = "2023.08.09.txt" path = "database\cdbsvr\log\2023-08-09 09.45.39-11440" modified = "2023-08-22 08:33:39" checksum = "4131408396"/>
+		<file name = "2023.08.10.txt" path = "database\cdbsvr\log\2023-08-09 09.45.39-11440" modified = "2023-08-22 08:33:39" checksum = "3976635284"/>
+		<file name = "2023.08.11.txt" path = "database\cdbsvr\log\2023-08-09 09.45.39-11440" modified = "2023-08-22 08:33:39" checksum = "4106891449"/>
+		<file name = "2023.08.11.txt" path = "database\cdbsvr\log\2023-08-11 16.01.16-9140" modified = "2023-08-22 08:33:39" checksum = "3566409909"/>
+		<file name = "2023.08.14.txt" path = "database\cdbsvr\log\2023-08-14 09.02.39-12568" modified = "2023-08-22 08:33:39" checksum = "3576695072"/>
+		<file name = "2023.08.15.txt" path = "database\cdbsvr\log\2023-08-15 12.40.32-1676" modified = "2023-08-22 08:33:39" checksum = "3503583721"/>
+		<file name = "2023.08.16.txt" path = "database\cdbsvr\log\2023-08-16 10.00.08-8032" modified = "2023-08-22 08:33:39" checksum = "2713109352"/>
+		<file name = "2023.08.16.txt" path = "database\cdbsvr\log\2023-08-16 12.55.32-12868" modified = "2023-08-22 08:33:39" checksum = "3035597078"/>
+		<file name = "2023.08.16.txt" path = "database\cdbsvr\log\2023-08-16 12.57.17-8572" modified = "2023-08-22 08:33:39" checksum = "2175954853"/>
+		<file name = "2023.08.17.txt" path = "database\cdbsvr\log\2023-08-17 09.26.05-11380" modified = "2023-08-22 08:33:39" checksum = "2722831320"/>
+		<file name = "2023.08.17.txt" path = "database\cdbsvr\log\2023-08-17 16.31.57-7808" modified = "2023-08-22 08:33:39" checksum = "3947052804"/>
+		<file name = "2023.08.18.txt" path = "database\cdbsvr\log\2023-08-18 09.54.24-8764" modified = "2023-08-22 08:33:39" checksum = "4183443492"/>
+		<file name = "2023.08.21.txt" path = "database\cdbsvr\log\2023-08-21 09.08.45-11424" modified = "2023-08-22 08:33:39" checksum = "2159337279"/>
+		<file name = "2023.08.21.txt" path = "database\cdbsvr\log\2023-08-21 11.42.46-7068" modified = "2023-08-22 08:33:39" checksum = "2555861930"/>
+		<file name = "2023.08.21.txt" path = "database\cdbsvr\log\2023-08-21 11.44.07-6976" modified = "2023-08-22 08:33:39" checksum = "2654957709"/>
+		<file name = "2023.08.21.txt" path = "database\cdbsvr\log\2023-08-21 16.17.15-964" modified = "2023-08-22 08:33:39" checksum = "4200938924"/>
+		<file name = "2023.08.21.txt" path = "database\cdbsvr\log\2023-08-21 16.45.32-11328" modified = "2023-08-22 08:33:39" checksum = "2433767856"/>
+		<file name = "2023.08.21.txt" path = "database\cdbsvr\log\2023-08-21 17.39.57-5028" modified = "2023-08-22 08:33:39" checksum = "2761381661"/>
+		<file name = "2023.08.22.txt" path = "database\cdbsvr\log\2023-08-22 09.02.13-5436" modified = "2023-08-22 08:33:39" checksum = "634677616"/>
+		<file name = "2023.08.22.txt" path = "database\cdbsvr\log\2023-08-22 09.23.28-2996" modified = "2023-08-22 08:33:39" checksum = "3077444689"/>
+		<file name = "2023.08.22.txt" path = "database\cdbsvr\log\2023-08-22 10.30.54-9920" modified = "2023-08-22 08:33:39" checksum = "2400361184"/>
+		<file name = "2023.08.22.txt" path = "database\cdbsvr\log\2023-08-22 11.29.19-6444" modified = "2023-08-22 08:33:39" checksum = "1614387562"/>
+		<file name = "BA_2023-07-24_10.59.07.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "2145648011"/>
+		<file name = "BA_2023-07-24_16.51.59.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "2510354343"/>
+		<file name = "BA_2023-07-26_12.26.34.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "2464012142"/>
+		<file name = "BA_2023-07-26_14.37.41.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "530855528"/>
+		<file name = "BA_2023-07-27_13.30.08.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "941879183"/>
+		<file name = "FA_2023-07-14_15.22.17.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "3335805671"/>
+		<file name = "FA_2023-07-14_15.22.34.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "2837028624"/>
+		<file name = "FA_2023-07-20_17.00.21.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "2667469723"/>
+		<file name = "FA_2023-07-24_10.59.10.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "2853281553"/>
+		<file name = "FA_2023-07-24_16.52.12.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "2986975001"/>
+		<file name = "FA_2023-07-26_12.26.44.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "3143474976"/>
+		<file name = "FA_2023-07-26_14.36.27.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "4007213233"/>
+		<file name = "FA_2023-07-26_14.37.46.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "3403521836"/>
+		<file name = "FA_2023-07-26_14.41.57.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "3258228517"/>
+		<file name = "FA_2023-07-27_13.30.27.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "2953879317"/>
+		<file name = "FA_2023-07-27_13.32.15.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "3015221018"/>
+		<file name = "FA_2023-07-27_16.35.48.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "3519455025"/>
+		<file name = "FA_2023-07-28_15.01.02.log" path = "database\cdbsvr\PIMlog" modified = "2023-08-22 08:33:39" checksum = "2697633545"/>
+		<file name = "2023.07.14.guid.11920.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "1907113487"/>
+		<file name = "2023.07.14.guid.12936.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "2411151999"/>
+		<file name = "2023.07.14.guid.15780.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "1509105631"/>
+		<file name = "2023.07.14.guid.7348.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "2174304482"/>
+		<file name = "2023.07.14.guid.8676.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "1800159367"/>
+		<file name = "2023.07.18.guid.11344.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "1124543472"/>
+		<file name = "2023.07.24.guid.14404.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "3554355750"/>
+		<file name = "2023.07.24.guid.8916.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "3230073043"/>
+		<file name = "2023.07.24.guid.9172.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "771178851"/>
+		<file name = "2023.08.09.guid.11960.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "420294473"/>
+		<file name = "2023.08.11.guid.13892.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "2679937441"/>
+		<file name = "2023.08.16.guid.6592.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "119223999"/>
+		<file name = "2023.08.16.guid.9264.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "1635974988"/>
+		<file name = "2023.08.17.guid.9156.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "2362848786"/>
+		<file name = "2023.08.22.guid.6016.txt" path = "database\cdbsvr\plog" modified = "2023-08-22 08:33:39" checksum = "1219186896"/>
+		<file name = "icdb.dat" path = "database" modified = "2023-08-22 08:33:39" checksum = "3523638603"/>
+		<file name = "CellDB.cel" path = "Integration\Layout" modified = "2023-05-02 14:23:08" checksum = "3880854013"/>
+		<file name = "JobPrefsDB.jpf" path = "Integration\Layout" modified = "2023-05-02 14:23:08" checksum = "2960454115"/>
+		<file name = "NetClassDB.ncl" path = "Integration\Layout" modified = "2023-05-02 14:23:08" checksum = "4154841426"/>
+		<file name = "NetPropsDB.npr" path = "Integration\Layout" modified = "2023-05-02 14:23:08" checksum = "3036942140"/>
+		<file name = "PadstackDB.psk" path = "Integration\Layout" modified = "2023-08-21 13:07:00" checksum = "2047431862"/>
+		<file name = "PartsDB.pdb" path = "Integration\Layout" modified = "2023-07-28 12:01:04" checksum = "2117784549"/>
+		<file name = "RtdPlane.caf" path = "Integration\Layout" modified = "2023-05-02 14:23:08" checksum = "1483674826"/>
+		<file name = "AugmentedPins.txt" path = "Integration" modified = "2023-07-28 12:01:02" checksum = "3561374068"/>
+		<file name = "CDBBackAnno.bam" path = "Integration" modified = "2023-07-28 12:01:02" checksum = "1"/>
+		<file name = "kyntpref.caf" path = "Integration" modified = "2023-07-28 12:01:02" checksum = "2046493869"/>
+		<file name = "LocalPartsDB.pdb" path = "Integration" modified = "2023-07-28 12:01:02" checksum = "1291645538"/>
+		<file name = "PartPkg.log" path = "Integration" modified = "2023-07-28 12:01:02" checksum = "2711700034"/>
+		<file name = "UnusedGates.txt" path = "Integration" modified = "2023-07-28 12:01:02" checksum = "4281407429"/>
+		<file name = "UnusedPins.txt" path = "Integration" modified = "2023-07-28 12:01:02" checksum = "2084160295"/>
+		<file name = "VariantMgr.log" path = "Integration" modified = "2023-07-28 12:01:02" checksum = "1"/>
+		<file name = "Graphics Settings.hkp" path = "PCB\Config\a.kondratenko" modified = "2023-08-22 08:32:03" checksum = "1007122432"/>
+		<file name = "user- trace-Expedition PCB.wsp" path = "PCB\Config\a.kondratenko" modified = "2023-05-02 14:23:08" checksum = "769885823"/>
+		<file name = "user- trace.dcs" path = "PCB\Config\a.kondratenko" modified = "2023-05-02 14:23:08" checksum = "254993522"/>
+		<file name = "UserSettings.upf" path = "PCB\Config\a.kondratenko" modified = "2023-08-22 08:32:03" checksum = "3563646545"/>
+		<file name = "OutgassingVoidsAssignments.oga" path = "PCB\Config\bak" modified = "2023-07-27 07:40:30" checksum = "3673906259"/>
+		<file name = "PlanesAssignments.paf" path = "PCB\Config\bak" modified = "2023-08-22 06:24:10" checksum = "1124680796"/>
+		<file name = "PlanesClass.pcd" path = "PCB\Config\bak" modified = "2023-08-17 07:27:38" checksum = "3840672959"/>
+		<file name = "PlanesClassTH.pcd" path = "PCB\Config\bak" modified = "2023-05-02 14:23:08" checksum = "1263074790"/>
+		<file name = "PlanesProcDlg.dat" path = "PCB\Config\bak" modified = "2023-08-22 06:24:10" checksum = "4278042910"/>
+		<file name = "_default.ogd" path = "PCB\Config\bak" modified = "2023-05-02 14:23:08" checksum = "303478685"/>
+		<file name = "Graphics Settings.hkp" path = "PCB\Config\eipatova" modified = "2023-08-22 08:10:56" checksum = "2739935185"/>
+		<file name = "UserSettings.upf" path = "PCB\Config\eipatova" modified = "2023-08-22 08:10:56" checksum = "825099468"/>
+		<file name = "UserSettings.upf" path = "PCB\Config\root" modified = "2023-05-02 14:23:08" checksum = "2321925093"/>
+		<file name = "(Final DRC).drc" path = "PCB\Config" modified = "2023-08-21 06:36:24" checksum = "3677759338"/>
+		<file name = "(Final DRC).e2e" path = "PCB\Config" modified = "2023-08-21 06:36:24" checksum = "602350735"/>
+		<file name = "All Off.dcs" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "3532959074"/>
+		<file name = "All On.dcs" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "1304184071"/>
+		<file name = "AllowLoopsOnNets.txt" path = "PCB\Config" modified = "2023-08-22 08:10:30" checksum = "760480864"/>
+		<file name = "Assembly Bottom.dcs" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "2574240131"/>
+		<file name = "Assembly Top.dcs" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "3519843881"/>
+		<file name = "BatchDrc.dat" path = "PCB\Config" modified = "2023-08-22 08:10:38" checksum = "125772768"/>
+		<file name = "BatchDrcE2E.dat" path = "PCB\Config" modified = "2023-08-22 08:10:38" checksum = "602350735"/>
+		<file name = "BOMSettings.bcf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "2484595116"/>
+		<file name = "BOMSettings.bsf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "4048423889"/>
+		<file name = "CurrentPushLayerMapState.chs" path = "PCB\Config" modified = "2023-08-21 08:57:24" checksum = "943060459"/>
+		<file name = "Default.dsf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "2840530026"/>
+		<file name = "Default.edxf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "3242442232"/>
+		<file name = "Default.moa" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "1971870063"/>
+		<file name = "Drill.dsf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "3432519640"/>
+		<file name = "DrillPreferences.ext" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "84345165"/>
+		<file name = "DrillPreferences.hkp" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "1770003645"/>
+		<file name = "DrillSymbols.hkp" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "1"/>
+		<file name = "DXFImport.txt" path = "PCB\Config" modified = "2023-08-21 08:45:02" checksum = "3723854141"/>
+		<file name = "DXFSettings.txt" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "3213759044"/>
+		<file name = "GerberMachineFile1.gmf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "1401184510"/>
+		<file name = "GerberPlot.egpf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "419414050"/>
+		<file name = "GerberPlot.ext" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "84476242"/>
+		<file name = "GerberPlot.gpf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "13123228"/>
+		<file name = "Graphics Settings.bak" path = "PCB\Config" modified = "2023-07-14 12:11:06" checksum = "3059535322"/>
+		<file name = "Graphics Settings.hkp" path = "PCB\Config" modified = "2023-08-22 08:32:03" checksum = "1007122432"/>
+		<file name = "kyntpref.caf" path = "PCB\Config" modified = "2023-07-28 12:01:04" checksum = "2262369453"/>
+		<file name = "LayoutUserSettings.bak" path = "PCB\Config" modified = "2023-08-22 07:18:54" checksum = "2844331914"/>
+		<file name = "Licensing.cfg" path = "PCB\Config" modified = "2023-08-22 07:31:04" checksum = "1030229290"/>
+		<file name = "MOASettings.txt" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "1408882797"/>
+		<file name = "ODBPPInsDrlPrefs.hkp" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "3722389836"/>
+		<file name = "ODBPPInsGerbMachineFormat.gmf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "1881105933"/>
+		<file name = "ODBPPInside.gpf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "4180167041"/>
+		<file name = "ODBSetup.eocf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "2146451559"/>
+		<file name = "ODBSetup.ocf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "2696227872"/>
+		<file name = "OutgassingVoidsAssignments.oga" path = "PCB\Config" modified = "2023-07-27 07:40:30" checksum = "3673906259"/>
+		<file name = "Placement.dcs" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "3976456683"/>
+		<file name = "PlanesAssignments.paf" path = "PCB\Config" modified = "2023-08-22 06:24:10" checksum = "1124680796"/>
+		<file name = "PlanesClass.pcd" path = "PCB\Config" modified = "2023-08-17 07:27:38" checksum = "3840672959"/>
+		<file name = "PlanesClassTH.pcd" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "1263074790"/>
+		<file name = "PlanesProcDlg.dat" path = "PCB\Config" modified = "2023-08-22 06:24:10" checksum = "4278042910"/>
+		<file name = "PlotSetup.gpf" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "744794897"/>
+		<file name = "Routing.dcs" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "93556825"/>
+		<file name = "SAVE_FROM_TOS.dat" path = "PCB\Config" modified = "2023-08-14 11:51:58" checksum = "1"/>
+		<file name = "SilkGenDlg.hkp" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "4153640604"/>
+		<file name = "user- trace-Expedition PCB.wsp" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "769885823"/>
+		<file name = "user- trace.dcs" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "254993522"/>
+		<file name = "UserSettings.bak" path = "PCB\Config" modified = "2023-07-14 12:11:06" checksum = "802594318"/>
+		<file name = "_default.ogd" path = "PCB\Config" modified = "2023-05-02 14:23:08" checksum = "303478685"/>
+		<file name = "lbxg_v1.xtda" path = "PCB\Layout\3D" modified = "2023-08-22 08:10:34" checksum = "2171572898"/>
+		<file name = "CellDB.cel" path = "PCB\Layout" modified = "2023-08-21 08:45:02" checksum = "2004714253"/>
+		<file name = "Design.llm" path = "PCB\Layout" modified = "2023-08-21 13:05:58" checksum = "140647442"/>
+		<file name = "DiffPairs.dpc" path = "PCB\Layout" modified = "2023-08-22 08:10:32" checksum = "3432672642"/>
+		<file name = "extras.jpf" path = "PCB\Layout" modified = "2023-08-22 08:10:32" checksum = "877932746"/>
+		<file name = "fissmo.fsc" path = "PCB\Layout" modified = "2023-05-02 14:23:08" checksum = "1"/>
+		<file name = "GenDataDB.gdt" path = "PCB\Layout" modified = "2023-08-22 08:10:30" checksum = "1395548140"/>
+		<file name = "HLFS.cah" path = "PCB\Layout" modified = "2023-08-22 08:32:04" checksum = "1288275813"/>
+		<file name = "JobPrefsDB.jpf" path = "PCB\Layout" modified = "2023-08-22 08:10:32" checksum = "4129022241"/>
+		<file name = "layer.fsc" path = "PCB\Layout" modified = "2023-05-02 14:23:08" checksum = "1"/>
+		<file name = "LayoutDB.lyt" path = "PCB\Layout" modified = "2023-08-22 08:10:32" checksum = "3438489224"/>
+		<file name = "LogicDB.lgc" path = "PCB\Layout" modified = "2023-08-22 08:10:32" checksum = "3580147835"/>
+		<file name = "NetClassDB.ncl" path = "PCB\Layout" modified = "2023-05-02 14:23:08" checksum = "4154841426"/>
+		<file name = "NetPropsDB.npr" path = "PCB\Layout" modified = "2023-05-02 14:23:08" checksum = "3036942140"/>
+		<file name = "PadstackDB.psk" path = "PCB\Layout" modified = "2023-08-21 13:07:00" checksum = "2047431862"/>
+		<file name = "PartsDB.pdb" path = "PCB\Layout" modified = "2023-07-28 12:01:04" checksum = "2117784549"/>
+		<file name = "SysIndex.cbf" path = "PCB\Layout" modified = "2023-05-02 14:23:08" checksum = "1048580"/>
+		<file name = "3DModels.log" path = "PCB\LogFiles" modified = "2023-08-22 07:31:26" checksum = "299427299"/>
+		<file name = "AfterBakAnnoNetlist.txt" path = "PCB\LogFiles" modified = "2023-08-22 08:10:32" checksum = "2932758591"/>
+		<file name = "BackAnnotation.txt" path = "PCB\LogFiles" modified = "2023-08-22 08:10:32" checksum = "4249376662"/>
+		<file name = "Drc.txt" path = "PCB\LogFiles" modified = "2023-08-22 08:10:44" checksum = "4104894899"/>
+		<file name = "DrcCompTypeLog.txt" path = "PCB\LogFiles" modified = "2023-08-22 08:10:42" checksum = "482406722"/>
+		<file name = "DXFImportLog.txt" path = "PCB\LogFiles" modified = "2023-08-21 08:45:04" checksum = "4198803190"/>
+		<file name = "FormulaErr.txt" path = "PCB\LogFiles" modified = "2023-08-21 09:28:58" checksum = "2637544869"/>
+		<file name = "ForwardAnnotation.txt" path = "PCB\LogFiles" modified = "2023-07-28 12:01:10" checksum = "178379250"/>
+		<file name = "KeyinNetList.txt" path = "PCB\LogFiles" modified = "2023-08-22 08:10:32" checksum = "636956039"/>
+		<file name = "LayerStackupSettings.log" path = "PCB\LogFiles" modified = "2023-07-14 15:02:54" checksum = "1875410818"/>
+		<file name = "MVO_rules_log.txt" path = "PCB\LogFiles" modified = "2023-08-22 08:30:01" checksum = "3135788961"/>
+		<file name = "PartPkg.log" path = "PCB\LogFiles" modified = "2023-07-28 12:01:02" checksum = "2711700034"/>
+		<file name = "PasteCircuit.txt" path = "PCB\LogFiles" modified = "2023-08-22 07:46:50" checksum = "4109298288"/>
+		<file name = "PCBAutoSave.txt" path = "PCB\LogFiles" modified = "2023-08-22 08:32:04" checksum = "3341510981"/>
+		<file name = "PCBLogFile.txt" path = "PCB\LogFiles" modified = "2023-08-22 08:30:03" checksum = "1792098566"/>
+		<file name = "PCBVersion.txt" path = "PCB\LogFiles" modified = "2023-08-22 08:30:01" checksum = "602150318"/>
+		<file name = "repCellLog00.txt" path = "PCB\LogFiles" modified = "2023-07-14 12:22:44" checksum = "3312963827"/>
+		<file name = "repCellLog01.txt" path = "PCB\LogFiles" modified = "2023-07-24 07:59:18" checksum = "531342567"/>
+		<file name = "repCellLog02.txt" path = "PCB\LogFiles" modified = "2023-07-24 13:52:20" checksum = "586917099"/>
+		<file name = "repCellLog03.txt" path = "PCB\LogFiles" modified = "2023-07-26 09:26:52" checksum = "107979965"/>
+		<file name = "repCellLog04.txt" path = "PCB\LogFiles" modified = "2023-07-26 11:37:54" checksum = "340174034"/>
+		<file name = "repCellLog05.txt" path = "PCB\LogFiles" modified = "2023-07-26 11:42:06" checksum = "123053243"/>
+		<file name = "repCellLog06.txt" path = "PCB\LogFiles" modified = "2023-07-27 10:30:36" checksum = "701736175"/>
+		<file name = "repCellLog07.txt" path = "PCB\LogFiles" modified = "2023-07-27 10:32:24" checksum = "668378347"/>
+		<file name = "repCellLog08.txt" path = "PCB\LogFiles" modified = "2023-07-27 13:35:56" checksum = "1080468754"/>
+		<file name = "repCellLog09.txt" path = "PCB\LogFiles" modified = "2023-07-28 12:01:10" checksum = "333554891"/>
+		<file name = "SchematicNetlist.txt" path = "PCB\LogFiles" modified = "2023-07-28 12:01:06" checksum = "2932758591"/>
+		<file name = "SetupParameters_LayerTechLog.txt" path = "PCB\LogFiles" modified = "2023-08-10 13:53:30" checksum = "4060759693"/>
+		<file name = "SimErr.log" path = "PCB\LogFiles" modified = "2023-07-28 14:58:54" checksum = "871589013"/>
+		<file name = "Netlist.aug" path = "PCB\Logic" modified = "2023-08-22 08:10:32" checksum = "636956039"/>
+		<file name = "NetlistBackAnno.txt" path = "PCB\Logic" modified = "2023-08-22 08:10:32" checksum = "1"/>
+		<file name = "RenumberRef.txt" path = "PCB\Logic" modified = "2023-08-22 08:10:32" checksum = "576836820"/>
+		<file name = "RoomsAndClusters.txt" path = "PCB\Logic" modified = "2023-08-22 08:10:32" checksum = "1364461268"/>
+		<file name = "rtdplane.caf" path = "PCB\Logic" modified = "2023-08-22 08:10:32" checksum = "1483674826"/>
+		<file name = "CellDB.cel" path = "PCB\Work\BackupDatabase" modified = "2023-08-21 08:45:02" checksum = "2004714253"/>
+		<file name = "Design.llm" path = "PCB\Work\BackupDatabase" modified = "2023-08-21 13:05:58" checksum = "140647442"/>
+		<file name = "DiffPairs.dpc" path = "PCB\Work\BackupDatabase" modified = "2023-08-22 08:10:32" checksum = "3432672642"/>
+		<file name = "extras.jpf" path = "PCB\Work\BackupDatabase" modified = "2023-08-22 08:10:32" checksum = "877932746"/>
+		<file name = "fissmo.fsc" path = "PCB\Work\BackupDatabase" modified = "2023-05-02 14:23:08" checksum = "1"/>
+		<file name = "GenDataDB.gdt" path = "PCB\Work\BackupDatabase" modified = "2023-08-22 08:10:30" checksum = "1395548140"/>
+		<file name = "HLFS.cah" path = "PCB\Work\BackupDatabase" modified = "2023-08-22 08:10:58" checksum = "1288275813"/>
+		<file name = "JobPrefsDB.jpf" path = "PCB\Work\BackupDatabase" modified = "2023-08-22 08:10:32" checksum = "4129022241"/>
+		<file name = "layer.fsc" path = "PCB\Work\BackupDatabase" modified = "2023-05-02 14:23:08" checksum = "1"/>
+		<file name = "LayoutDB.lyt" path = "PCB\Work\BackupDatabase" modified = "2023-08-22 08:10:32" checksum = "3438489224"/>
+		<file name = "LogicDB.lgc" path = "PCB\Work\BackupDatabase" modified = "2023-08-22 08:10:32" checksum = "3580147835"/>
+		<file name = "NetClassDB.ncl" path = "PCB\Work\BackupDatabase" modified = "2023-05-02 14:23:08" checksum = "4154841426"/>
+		<file name = "NetPropsDB.npr" path = "PCB\Work\BackupDatabase" modified = "2023-05-02 14:23:08" checksum = "3036942140"/>
+		<file name = "PadstackDB.psk" path = "PCB\Work\BackupDatabase" modified = "2023-08-21 13:07:00" checksum = "2047431862"/>
+		<file name = "PartsDB.pdb" path = "PCB\Work\BackupDatabase" modified = "2023-07-28 12:01:04" checksum = "2117784549"/>
+		<file name = "SysIndex.cbf" path = "PCB\Work\BackupDatabase" modified = "2023-05-02 14:23:08" checksum = "1048580"/>
+		<file name = "CellDB.cel" path = "PCB\Work\Layout_Temp" modified = "2023-08-21 08:45:02" checksum = "2004714253"/>
+		<file name = "Design.llm" path = "PCB\Work\Layout_Temp" modified = "2023-08-21 13:05:58" checksum = "140647442"/>
+		<file name = "DiffPairs.dpc" path = "PCB\Work\Layout_Temp" modified = "2023-08-22 08:10:32" checksum = "3432672642"/>
+		<file name = "extras.jpf" path = "PCB\Work\Layout_Temp" modified = "2023-08-22 08:30:02" checksum = "877932746"/>
+		<file name = "fissmo.fsc" path = "PCB\Work\Layout_Temp" modified = "2023-05-02 14:23:08" checksum = "1"/>
+		<file name = "GenDataDB.gdt" path = "PCB\Work\Layout_Temp" modified = "2023-08-22 08:10:30" checksum = "1395548140"/>
+		<file name = "HLFS.cah" path = "PCB\Work\Layout_Temp" modified = "2023-08-22 08:10:58" checksum = "1288275813"/>
+		<file name = "JobPrefsDB.jpf" path = "PCB\Work\Layout_Temp" modified = "2023-08-22 08:10:32" checksum = "4129022241"/>
+		<file name = "layer.fsc" path = "PCB\Work\Layout_Temp" modified = "2023-05-02 14:23:08" checksum = "1"/>
+		<file name = "LayoutDB.lyt" path = "PCB\Work\Layout_Temp" modified = "2023-08-22 08:10:32" checksum = "3438489224"/>
+		<file name = "LogicDB.lgc" path = "PCB\Work\Layout_Temp" modified = "2023-08-22 08:10:32" checksum = "3580147835"/>
+		<file name = "NetClassDB.ncl" path = "PCB\Work\Layout_Temp" modified = "2023-05-02 14:23:08" checksum = "4154841426"/>
+		<file name = "NetPropsDB.npr" path = "PCB\Work\Layout_Temp" modified = "2023-05-02 14:23:08" checksum = "3036942140"/>
+		<file name = "PadstackDB.psk" path = "PCB\Work\Layout_Temp" modified = "2023-08-21 13:07:00" checksum = "2047431862"/>
+		<file name = "PartsDB.pdb" path = "PCB\Work\Layout_Temp" modified = "2023-07-28 12:01:04" checksum = "2117784549"/>
+		<file name = "SysIndex.cbf" path = "PCB\Work\Layout_Temp" modified = "2023-05-02 14:23:08" checksum = "1048580"/>
+		<file name = "BatchHzdDeleteList.dat" path = "PCB\Work" modified = "2023-08-22 07:42:50" checksum = "714067780"/>
+		<file name = "DrcViolations.dat" path = "PCB\Work" modified = "2023-08-22 08:10:44" checksum = "3410779364"/>
+		<file name = "JobPrefsDB.bak" path = "PCB\Work" modified = "2023-08-22 08:10:32" checksum = "4129022241"/>
+		<file name = "PCBIndicators.caf" path = "PCB\Work" modified = "2023-08-22 08:30:01" checksum = "1125203242"/>
+		<file name = "lbxg_v1.pcb" path = "PCB" modified = "2023-08-22 08:33:40" checksum = "4212230274"/>
+		<file name = "template.prj" path = "PCB" modified = "2023-05-02 14:23:08" checksum = "203106734"/>
+		<file name = "tmpChangedRefs.tmp" path = "PCB" modified = "2023-05-02 14:23:08" checksum = "1364465266"/>
+		<file name = "borders.ini" path = "." modified = "2023-07-24 08:01:54" checksum = "2042570400"/>
+		<file name = "busconts.ini" path = "." modified = "2023-05-02 14:23:08" checksum = "1"/>
+		<file name = "DxArchiver.xml" path = "." modified = "2023-08-22 08:33:40" checksum = "2587392286"/>
+		<file name = "lbxg_v1.prj" path = "." modified = "2023-08-22 08:33:40" checksum = "3008573996"/>
+		<file name = "speccomp.ini" path = "." modified = "2023-05-02 14:23:08" checksum = "2753321617"/>
+	</fileset>
+</manifest>

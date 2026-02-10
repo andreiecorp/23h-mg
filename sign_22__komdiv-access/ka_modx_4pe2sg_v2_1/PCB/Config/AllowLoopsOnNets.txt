@@ -1,0 +1,3 @@
+GND
+P_USB
+P_1V0_PH0

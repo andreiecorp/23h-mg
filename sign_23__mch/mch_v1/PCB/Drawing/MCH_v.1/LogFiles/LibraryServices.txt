@@ -1,0 +1,29 @@
+
+                                Library Services
+                                ----------------
+
+                       12:07 PM Thursday, August 03, 2023
+   Job Name: C:\WDIR\MCH23\PRJ\PCB\Drawing\MCH_v.1\Work\Layout_Temp\Design.llm
+
+
+
+Operation: Import Cells from ASCII file
+Source:    D:\WORK\MG_formats\ESKD_formats_expedition.hkp
+Target:    C:\WDIR\MCH23\PRJ\PCB\Drawing\MCH_v.1\Work\Layout_Temp\Design.llm,
+         Cell partition 'CellDB'
+Cell 'A2_ESKD_Page_1' was copied because it didn't exist.
+Cell 'A2_ESKD_Page_1_Auto' was copied because it didn't exist.
+Cell 'A2_ESKD_Page_2' was copied because it didn't exist.
+Cell 'A2_ESKD_Page_2_Auto' was copied because it didn't exist.
+Cell 'A3_ESKD_Page_1' was copied because it didn't exist.
+Cell 'A3_ESKD_Page_1_Auto' was copied because it didn't exist.
+Cell 'A3_ESKD_Page_2' was copied because it didn't exist.
+Cell 'A3_ESKD_Page_2_Auto' was copied because it didn't exist.
+Cell 'A4_ESKD_Page_1' was copied because it didn't exist.
+Cell 'A4_ESKD_Page_1_Auto' was copied because it didn't exist.
+Cell 'A4_ESKD_Page_2' was copied because it didn't exist.
+Cell 'A4_ESKD_Page_2_Auto' was copied because it didn't exist.
+
+
+Operation completed successfully.
+---------------------------------

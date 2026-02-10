@@ -1,0 +1,45 @@
+.FILETYPE DXF_EXPORT_SETTINGS
+.VERSION "VB99.1"
+.DATE "03/31/2023 16:38:20"
+
+!  This file contains settings for the most recent DXF export session
+
+.UNITS mm
+
+.SCHEME "Default"
+ ..SCHEME_LOCATION Local
+
+.FILL_PADS 0
+
+.BOARD_CONTENTS 0
+
+.MIRROR_OUTPUT 0
+
+.ITEM "Assembly Outlines Top"
+ ..LAYER "Assembly_Outlines_Top"
+ ..EXPORT 1
+
+.ITEM "Board Outline"
+ ..LAYER "Board_Outline"
+ ..EXPORT 1
+
+.ITEM "Manufacturing Outlines"
+ ..LAYER "Manufacturing_Outlines"
+ ..EXPORT 1
+
+.ITEM "Mounting Holes Layer 1"
+ ..LAYER "Mounting_Holes_Layer_Top"
+ ..EXPORT 1
+
+.ITEM "Mounting Holes Layer 2"
+ ..LAYER "Mounting_Holes_Layer_Bottom"
+ ..EXPORT 1
+
+.ITEM "Part Holes Layer 1"
+ ..LAYER "Part_Holes_Layer_Top"
+ ..EXPORT 1
+
+.ITEM "Part Holes Layer 2"
+ ..LAYER "Part_Holes_Layer_Bottom"
+ ..EXPORT 1
+

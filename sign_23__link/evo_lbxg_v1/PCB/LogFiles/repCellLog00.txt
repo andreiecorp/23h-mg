@@ -1,0 +1,43 @@
+=======================================================================
+Xpedition Layout - Version 121.0.1786.2348
+=======================================================================
+
+RELOAD CELLS
+
+Job Directory:  U:\git\xped-LBXG\xped-lbxg-v1\PCB\
+
+
+Design Units:(mm)
+
+Replace Cell Log:   repCellLog00.txt
+
+Fri Mar 24 10:32:47 2023
+
+Reference Designator            Cell Name                         New Cell Name
+===============================================================================
+
+
+---------------  RELOAD CELLS  Fri Mar 24 10:32:47 2023  ---------------
+
+
+
+
+---------------  RELOAD CELLS TMP  Fri Mar 24 10:32:47 2023  ---------------
+
+
+XS2                             Molex_74441-0010                  Molex_74441-0010                
+XS3                             Molex_74441-0010                  Molex_74441-0010                
+XS4                             Tyco_2227303                      Tyco_2227303                    
+XS5                             Tyco_2227303                      Tyco_2227303                    
+XS6                             Tyco_2227303                      Tyco_2227303                    
+XS1                             Molex_74441-0010                  Molex_74441-0010                
+
+
+---------------    Fri Mar 24 10:32:47 2023  ---------------
+
+
+
+
+---------------    Fri Mar 24 10:32:47 2023  ---------------
+
+

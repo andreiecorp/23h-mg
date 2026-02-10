@@ -1,0 +1,58 @@
+.FILETYPE BATCH_DRC_E2E_FILE
+.VERSION "2.02"
+.CREATOR BatchDRC.exe
+
+.BASE_UNITS 0
+
+.SCHEME_NAME "(Final)"
+.SCHEME_LOCATION JOB
+
+! Element to Element Clearances
+
+.PROGRAMDEFINEDMATRIXENTRY "Copper Balancing"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Board Outline"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Shearing Hole"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Tooling Hole"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Contour"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Panel Obstruct"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Panel Border"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Panel Outline"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Route Border"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Manuf. Outline"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Sky Hook"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Panel Stiffener"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Solder Palette"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Bad Board Identifier"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Electrical Test Identifier"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Panel Identifier"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Test Coupon"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Fiducial Pads"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Conductive Text"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Registration Pin"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "Break Away Tab"
+..PDME "Test Coupon" "" "NONE"
+.PROGRAMDEFINEDMATRIXENTRY "General"
+..PDME "Test Coupon" "" "NONE"
+
+! End Element to Element Clearances
+

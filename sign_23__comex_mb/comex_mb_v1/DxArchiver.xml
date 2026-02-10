@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DxArchiverProject version="1">
+	<DxProject Path="U:\mg\sign_23_comex_xped__comex_mb_v1\comex_mb_v1.prj"/>
+	<TargetDirectory Path="U:\0_sign\sign_23__comex_mb\comex_mb_v1"/>
+	<Compression Type="None"/>
+	<PDF Type="0"/>
+	<SetSTATIC Type="0"/>
+	<Import Type="0"/>
+	<ImportFileName Path=""/>
+	<AdditionalFiles>
+	</AdditionalFiles>
+</DxArchiverProject>

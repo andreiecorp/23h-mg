@@ -1,0 +1,13 @@
+=======================================================================
+Xpedition FabLink - Version 121.0.1786.2348
+=======================================================================
+
+Job Directory:        U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\Panel\xped-sys-lbcg-v1\
+
+ Panel Validation Log: U:\git\xped-sys-lbcg\xped-sys-lbcg-v1\PCB\Panel\xped-sys-lbcg-v1\LogFiles\PanelValidation.txt
+
+Mon Apr  3 12:02:58 2023
+
+==============================================================================================================================================
+
+Validating design: ..\..\xped-sys-lbcg-v1.pcb
